@@ -579,6 +579,71 @@ var StockSignal = (function () {
     return { key: key, label: label + tag, color: color };
   }
 
+  /* ------------------------------------------------------- 신호 급변 알림 판정
+     점수가 기준선을 '통과'한 순간만 알린다.
+       · 매수 기준 70↑ : 직전 점수 < 70 이고 이번 점수 >= 70
+       · 매도 기준 30↓ : 직전 점수 > 30 이고 이번 점수 <= 30
+     처음 계산된 종목(직전 점수 없음)은 알림이 아니라 기준선으로만 저장한다.
+     같은 방향 알림은 쿨다운(기본 12시간) 안에서 한 번만 낸다. */
+  var ALERT_BUY = 70;
+  var ALERT_SELL = 30;
+  var ALERT_COOLDOWN_MS = 12 * 60 * 60 * 1000;
+
+  function evaluateAlerts(items, state, opts) {
+    opts = opts || {};
+    var buy = num(opts.buy) === null ? ALERT_BUY : num(opts.buy);
+    var sell = num(opts.sell) === null ? ALERT_SELL : num(opts.sell);
+    var now = num(opts.now) === null ? Date.now() : num(opts.now);
+    var cooldown = num(opts.cooldownMs) === null ? ALERT_COOLDOWN_MS : num(opts.cooldownMs);
+    var prevScores = (state && state.scores) || {};
+    var prevAlerts = (state && state.alerts) || {};
+    var scores = {};
+    var alerts = [];
+    var baseline = [];
+    var held = [];
+
+    (items || []).forEach(function (it) {
+      if (!it || !it.code) return;
+      var score = num(it.score);
+      if (score === null) return;
+      scores[it.code] = round(score, 1);
+      var before = num(prevScores[it.code]);
+      if (before === null) {
+        baseline.push({ code: it.code, name: it.name || it.code, score: scores[it.code] });
+        return;
+      }
+      var dir = null;
+      if (before < buy && score >= buy) dir = 'buy';
+      else if (before > sell && score <= sell) dir = 'sell';
+      if (!dir) return;
+      var last = prevAlerts[it.code];
+      if (last && last.dir === dir && (now - (num(last.at) || 0)) < cooldown) {
+        held.push({ code: it.code, name: it.name || it.code, score: scores[it.code], dir: dir, reason: 'cooldown' });
+        return;
+      }
+      alerts.push({
+        code: it.code,
+        name: it.name || it.code,
+        score: scores[it.code],
+        prev: round(before, 1),
+        dir: dir,
+        threshold: dir === 'buy' ? buy : sell,
+        grade: dir === 'buy' ? '매수우위' : '매도우위',
+        at: now
+      });
+    });
+
+    return { alerts: alerts, scores: scores, baseline: baseline, held: held };
+  }
+
+  function alertText(alert) {
+    if (!alert) return '';
+    var mark = alert.dir === 'sell' ? '🔻 매도' : '🔔 매수';
+    var cmp = alert.dir === 'sell' ? '↓' : '↑';
+    return mark + ' 신호 · ' + alert.name + ' ' + alert.score + '점 (' +
+      alert.grade + ', 기준 ' + alert.threshold + cmp + ')';
+  }
+
   function compute(inputs, settings) {
     settings = normalizeSettings(settings);
     inputs = inputs || {};
@@ -682,30 +747,83 @@ var StockSignal = (function () {
   /* ------------------------------------------------------------------ data */
   var recordCache = {};
 
-  function dataUrl(path) {
+  /* 오프라인(APK assets, file://)에서는 앱에 동봉된 data/signal 을 먼저 읽고,
+     없으면 원격(GitHub Pages)을 시도한다. */
+  function dataUrls(path) {
     var stamp = '?t=' + Date.now();
+    var sep = path.indexOf('?') === -1 ? '?' : '&';
+    var local = path + sep + stamp;
+    var remote = 'https://kthink79.github.io/stock-briefing-app/' + path + sep + stamp;
     if (typeof location !== 'undefined' && location.protocol === 'file:') {
-      return 'https://kthink79.github.io/stock-briefing-app/' + path + stamp;
+      return [local, remote];
     }
-    return path + stamp;
+    return [local, remote];
+  }
+
+  /* file:// 에서는 fetch()가 막히므로 XMLHttpRequest 로 읽는다(WebView 설정
+     allowFileAccessFromFileURLs=true 필요). */
+  function xhrJSON(url, ms) {
+    return new Promise(function (resolve, reject) {
+      var xhr = new XMLHttpRequest();
+      var done = false;
+      var timer = setTimeout(function () {
+        if (done) return;
+        done = true;
+        try { xhr.abort(); } catch (e) {}
+        reject(new Error('timeout'));
+      }, ms || 12000);
+      xhr.onreadystatechange = function () {
+        if (done || xhr.readyState !== 4) return;
+        done = true;
+        clearTimeout(timer);
+        if (xhr.status === 200 || xhr.status === 0) {
+          try { resolve(JSON.parse(xhr.responseText)); }
+          catch (e) { reject(new Error('JSON 파싱 실패')); }
+        } else {
+          reject(new Error('HTTP ' + xhr.status));
+        }
+      };
+      xhr.onerror = function () { if (done) return; done = true; clearTimeout(timer); reject(new Error('network')); };
+      try { xhr.open('GET', url, true); xhr.send(); }
+      catch (e) { if (!done) { done = true; clearTimeout(timer); reject(e); } }
+    });
   }
 
   function fetchJSON(url, ms) {
     var timeout = ms || 12000;
+    var isFile = (typeof location !== 'undefined' && location.protocol === 'file:') &&
+      String(url).indexOf('http') !== 0;
+    if (isFile && typeof XMLHttpRequest !== 'undefined') return xhrJSON(url, timeout);
     return new Promise(function (resolve, reject) {
       var ctrl = (typeof AbortController !== 'undefined') ? new AbortController() : null;
       var timer = setTimeout(function () { if (ctrl) { try { ctrl.abort(); } catch (e) {} } reject(new Error('timeout')); }, timeout);
       fetch(url, { cache: 'no-store', signal: ctrl ? ctrl.signal : undefined })
         .then(function (res) { if (!res.ok) throw new Error('HTTP ' + res.status); return res.json(); })
         .then(function (json) { clearTimeout(timer); resolve(json); })
-        .catch(function (err) { clearTimeout(timer); reject(err); });
+        .catch(function (err) {
+          clearTimeout(timer);
+          if (typeof location !== 'undefined' && location.protocol === 'file:' &&
+              typeof XMLHttpRequest !== 'undefined' && String(url).indexOf('http') !== 0) {
+            xhrJSON(url, timeout).then(resolve, reject);
+            return;
+          }
+          reject(err);
+        });
+    });
+  }
+
+  function fetchFirst(urls, idx) {
+    idx = idx || 0;
+    return fetchJSON(urls[idx]).catch(function (err) {
+      if (idx + 1 < urls.length) return fetchFirst(urls, idx + 1);
+      throw err;
     });
   }
 
   function loadRecord(code, force) {
     if (!force && recordCache[code]) return Promise.resolve(recordCache[code]);
     var safe = String(code).replace(/[^0-9A-Za-z._-]/g, '_');
-    return fetchJSON(dataUrl(HISTORY_BASE + safe + '.json')).then(function (rec) {
+    return fetchFirst(dataUrls(HISTORY_BASE + safe + '.json')).then(function (rec) {
       recordCache[code] = rec;
       return rec;
     });
@@ -1030,7 +1148,7 @@ var StockSignal = (function () {
   }
 
   function loadManifest() {
-    return fetchJSON(dataUrl(MANIFEST_PATH)).then(function (m) { return m; });
+    return fetchFirst(dataUrls(MANIFEST_PATH));
   }
 
   /* ------------------------------------------------------------- public */
@@ -1054,6 +1172,10 @@ var StockSignal = (function () {
     resetSettings: resetSettings,
     loadManifest: loadManifest,
     loadRecord: loadRecord,
+    evaluateAlerts: evaluateAlerts,
+    alertText: alertText,
+    ALERT: { buy: ALERT_BUY, sell: ALERT_SELL, cooldownMs: ALERT_COOLDOWN_MS },
+    VERSION: VERSION,
     __cardHtml: cardHtml,
     __settingsHtml: function () { return settingsHtml(loadSettings()); },
     RULES: RULES,

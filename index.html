@@ -204,6 +204,35 @@
       .input-row { flex-wrap: wrap; }
       .input-row > .input-text { flex-basis: 100%; }
     }
+
+    /* v3.6 상단 3줄 요약 · D-Day · 신호 알림 */
+    .home-summary { padding: 12px 14px; margin-bottom: 12px; }
+    .home-summary-lines { list-style: none; margin: 0; padding: 0; }
+    .home-summary-lines li { display: flex; gap: 6px; align-items: baseline; font-size: 0.84rem; line-height: 1.6; color: #c9d1d9; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .home-summary-lines li .k { flex: none; font-size: 0.71rem; color: #8b949e; font-weight: 700; }
+    .home-summary-lines li .v { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+    .home-summary-lines li.alert .v { color: #3fb950; font-weight: 800; }
+    .home-summary-lines li.alert-sell .v { color: #f85149; font-weight: 800; }
+    .dday-main { display: flex; align-items: center; gap: 10px; background: #0d1117; border: 1px solid #30363d; border-radius: 8px; padding: 10px 12px; }
+    .dday-badge { flex: none; min-width: 58px; text-align: center; font-size: 0.88rem; font-weight: 800; color: #fff; background: #1f6feb; border-radius: 6px; padding: 6px 8px; }
+    .dday-badge.hot { background: #da3633; }
+    .dday-main-title { font-size: 0.88rem; font-weight: 700; color: #f0f6fc; line-height: 1.35; }
+    .dday-main-sub { font-size: 0.72rem; color: #8b949e; margin-top: 3px; }
+    .dday-list { margin-top: 8px; }
+    .dday-row { display: flex; align-items: center; gap: 8px; font-size: 0.78rem; padding: 6px 2px; border-bottom: 1px solid #21262d; color: #c9d1d9; }
+    .dday-row:last-child { border-bottom: none; }
+    .dday-row .dday-row-label { flex: none; width: 56px; font-weight: 700; color: #58a6ff; }
+    .dday-row .dday-row-title { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .dday-row .dday-row-when { margin-left: auto; flex: none; font-size: 0.7rem; color: #8b949e; }
+    .perm-banner { display: none; align-items: center; gap: 10px; background: #3d2b00; border: 1px solid #9e6a03; color: #f0d48a; font-size: 0.8rem; line-height: 1.4; padding: 10px 14px; border-radius: 8px; margin: 12px 16px 0; }
+    .perm-banner .perm-text { flex: 1; min-width: 0; }
+    .signal-alert-live { display: none; margin: 0 0 12px 0; background: #0f2f1a; border: 1px solid #2ea043; border-radius: 10px; padding: 10px 14px; font-size: 0.84rem; color: #7ee787; font-weight: 700; line-height: 1.45; }
+    .signal-alert-live.sell { background: #2d1114; border-color: #da3633; color: #ffa198; }
+    @media (max-width: 480px) {
+      .home-summary { padding: 10px 12px; }
+      .home-summary-lines li { font-size: 0.78rem; }
+      .home-summary-lines li .k { font-size: 0.67rem; }
+    }
   </style>
 </head>
 <body>
@@ -212,10 +241,16 @@
     <strong>🔔 알림</strong> <span id="notif-text">모닝 브리핑이 도착했습니다.</span>
   </div>
 
+  <!-- v3.6 알림 권한 안내 배너(권한이 꺼진 경우에만 표시) -->
+  <div id="notif-perm-banner" class="perm-banner" role="alert">
+    <span class="perm-text" id="notif-perm-text">🔔 알림 권한이 꺼져 있어 매수·매도 신호 알림을 받을 수 없습니다.</span>
+    <button class="btn btn-blue" style="font-size: 0.75rem; padding: 6px 10px;" onclick="requestNotificationPermission()">알림 켜기</button>
+  </div>
+
   <header style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
     <div>
       <h1 style="margin: 0; font-size: 1.5rem;">📈 Stock Briefing</h1>
-      <span class="badge" id="app-version-badge" style="background: #1f6feb;">v3.5 (키워드 3중 필터)</span>
+      <span class="badge" id="app-version-badge" style="background: #1f6feb;">v3.6 (알림·오프라인·D-Day)</span>
       <div id="live-status" style="font-size: 0.72rem; color: #8b949e; margin-top: 6px;">🔄 실시간 데이터 연결 중…</div>
     </div>
     <div style="text-align: right;">
@@ -233,6 +268,31 @@
 
   <!-- Tab 1: Daily Briefing -->
   <div id="tab-report" class="content-section active">
+    <!-- v3.6: 모바일에서도 스크롤 없이 보이는 상단 3줄 요약 -->
+    <div class="card home-summary" id="home-summary">
+      <div class="card-title" style="margin-bottom: 6px;">
+        <span>⚡ 오늘의 핵심 3줄</span>
+        <span id="home-summary-at" style="font-size: 0.71rem; color: #8b949e;">불러오는 중…</span>
+      </div>
+      <ol class="home-summary-lines" id="home-summary-lines">
+        <li><span class="k">시장</span><span class="v">실시간 데이터를 불러오는 중…</span></li>
+        <li><span class="k">신호</span><span class="v">관심종목 신호를 계산하는 중…</span></li>
+        <li><span class="k">일정</span><span class="v">주요 이벤트 일정을 확인하는 중…</span></li>
+      </ol>
+    </div>
+
+    <div id="signal-alert-live" class="signal-alert-live"></div>
+
+    <!-- v3.6: 주요 이벤트 D-Day 카운트다운 -->
+    <div class="card" id="dday-card" style="display: none;">
+      <div class="card-title">
+        <span>🗓 주요 이벤트 D-Day</span>
+        <span id="dday-source" style="font-size: 0.71rem; color: #8b949e;">SAVE 경제 캘린더</span>
+      </div>
+      <div class="dday-main" id="dday-main"></div>
+      <div class="dday-list" id="dday-list"></div>
+    </div>
+
     <div class="card">
       <div class="card-title">
         <span>글로벌 핵심 지표 마감</span>
@@ -583,6 +643,29 @@
       <div id="sig-settings-saved" style="font-size: 0.8rem; margin-top: 8px; min-height: 18px;"></div>
     </div>
 
+    <!-- v3.6: 관심종목 신호 급변 알림 -->
+    <div class="card">
+      <div class="card-title">🔔 관심종목 매수·매도 신호 알림</div>
+      <div class="setting-row">
+        <div>
+          <div class="setting-label">신호 급변 알림</div>
+          <div class="setting-desc">관심종목 점수가 <strong>70점 이상(매수)</strong> 또는 <strong>30점 이하(매도)</strong>를 통과할 때 한 번 알립니다.</div>
+        </div>
+        <label style="position: relative; display: inline-flex; align-items: center; cursor: pointer;">
+          <input type="checkbox" id="signal-alert-toggle" checked onchange="toggleSignalAlerts()" style="width: 20px; height: 20px; accent-color: #238636;">
+          <span style="font-size: 0.8rem; margin-left: 6px; color: var(--text-sub);">사용</span>
+        </label>
+      </div>
+      <div id="signal-alert-status" style="font-size: 0.78rem; color: #8b949e; line-height: 1.5; background: var(--tag-bg); padding: 10px; border-radius: 6px; margin-top: 10px;">
+        신호 알림 상태를 확인하는 중…
+      </div>
+      <div style="margin-top: 10px; display: flex; gap: 8px;">
+        <button class="btn btn-blue" style="flex: 1;" onclick="runSignalCheck(true)">🔍 지금 신호 검사</button>
+        <button class="btn" style="background: #30363d; color: #c9d1d9;" onclick="resetSignalAlertBaseline()">기준선 초기화</button>
+      </div>
+      <div class="sig-note" style="margin-top: 8px;">처음 검사한 종목은 기준선만 저장하고 알리지 않습니다. 알림은 같은 방향 기준을 12시간 안에 한 번만 보냅니다. 투자 판단과 책임은 본인에게 있습니다.</div>
+    </div>
+
     <!-- Security & Password Management Card -->
     <div class="card" style="margin-top: 16px;">
       <div class="card-title">🔒 보안 및 비밀번호 관리</div>
@@ -826,7 +909,8 @@
     }
 
   </script>
-  <script src="signal-engine.js?v=1.0.0"></script>
-  <script src="app.js?v=3.3.3"></script>
+  <script src="dday.js?v=3.6.0"></script>
+  <script src="signal-engine.js?v=3.6.0"></script>
+  <script src="app.js?v=3.6.0"></script>
 </body>
 </html>

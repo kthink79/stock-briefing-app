@@ -1,0 +1,85 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+}
+
+/*
+ * v3.6: 웹앱(루트)과 APK assets 동기화
+ * 루트의 index.html·app.js·signal-engine.js·dday.js·sw.js 와 data/*.json,
+ * data/signal/*.json 을 빌드할 때마다 APK assets(src/main/assets)로 복사한다.
+ */
+def webRoot = rootProject.projectDir.parentFile
+
+def syncWebApp = tasks.register('syncWebApp', Copy) {
+    group = 'build'
+    description = '루트의 index.html·app.js·signal-engine.js·dday.js·sw.js 를 APK assets 로 복사'
+    from(webRoot) {
+        include 'index.html', 'app.js', 'signal-engine.js', 'dday.js', 'sw.js'
+    }
+    into 'src/main/assets'
+}
+
+def syncWebData = tasks.register('syncWebData', Copy) {
+    group = 'build'
+    description = '루트 data/*.json 과 data/signal/*.json 을 APK assets/data 로 복사'
+    from(new File(webRoot, 'data')) {
+        include '*.json'
+        include 'signal/*.json'
+        include 'signal/h/*.json'
+        into 'data'
+    }
+    into 'src/main/assets'
+}
+
+android {
+    namespace 'com.kthink79.stockbriefing'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.kthink79.stockbriefing'
+        minSdk 26
+        targetSdk 34
+        versionCode 36
+        versionName '3.6.0'
+    }
+
+    signingConfigs {
+        // 고정 디버그 키(SHA-256 1CDB4F63…) — 기기가 바뀌어도 같은 키로 서명해 업데이트 설치가 된다.
+        debug {
+            storeFile file('debug.keystore')
+            storePassword 'android'
+            keyAlias 'androiddebugkey'
+            keyPassword 'android'
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+        debug {
+            applicationIdSuffix ''
+            debuggable true
+            signingConfig signingConfigs.debug
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    kotlinOptions {
+        jvmTarget = '17'
+    }
+    buildFeatures {
+        buildConfig true
+    }
+}
+
+afterEvaluate {
+    preBuild.dependsOn(syncWebApp, syncWebData)
+}
+
+dependencies {
+    implementation 'androidx.core:core-ktx:1.12.0'
+    testImplementation 'junit:junit:4.13.2'
+}

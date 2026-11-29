@@ -9,7 +9,7 @@
             임의의 가짜 시세·기사로 채우지 않는다.
    ========================================================================== */
 
-const APP_VERSION = 'v3.5 (키워드 3중 필터)';
+const APP_VERSION = 'v3.6 (알림·오프라인·D-Day)';
 const MARKET_PATH = 'data/market_latest.json';
 const NEWS_PATH = 'data/news_latest.json';
 const REMOTE_BASE = 'https://kthink79.github.io/stock-briefing-app/';
@@ -140,8 +140,42 @@ function fetchJSON(url, ms) {
         if (settled) return;
         settled = true;
         clearTimeout(timer);
+        // APK 오프라인 폴백(file://)에서는 fetch가 막히므로 XHR로 다시 읽는다.
+        if (typeof location !== 'undefined' && location.protocol === 'file:' &&
+            typeof XMLHttpRequest !== 'undefined' && String(url).indexOf('http') !== 0) {
+          xhrJSON(url, timeout).then(resolve, reject);
+          return;
+        }
         reject(err);
       });
+  });
+}
+
+/* file:// 전용 JSON 리더 — WebView의 allowFileAccessFromFileURLs 설정이 필요하다. */
+function xhrJSON(url, ms) {
+  return new Promise(function (resolve, reject) {
+    const xhr = new XMLHttpRequest();
+    let done = false;
+    const timer = setTimeout(function () {
+      if (done) return;
+      done = true;
+      try { xhr.abort(); } catch (e) {}
+      reject(new Error('timeout'));
+    }, ms || 9000);
+    xhr.onreadystatechange = function () {
+      if (done || xhr.readyState !== 4) return;
+      done = true;
+      clearTimeout(timer);
+      if (xhr.status === 200 || xhr.status === 0) {
+        try { resolve(JSON.parse(xhr.responseText)); }
+        catch (e) { reject(new Error('JSON 파싱 실패')); }
+      } else {
+        reject(new Error('HTTP ' + xhr.status));
+      }
+    };
+    xhr.onerror = function () { if (done) return; done = true; clearTimeout(timer); reject(new Error('network')); };
+    try { xhr.open('GET', url, true); xhr.send(); }
+    catch (e) { if (!done) { done = true; clearTimeout(timer); reject(e); } }
   });
 }
 
@@ -2831,6 +2865,8 @@ async function refreshAll(opts) {
     await loadNewsData({});
     await refreshTraces({ force: !!opts.force });
     renderSaveStrip();
+    renderDdayCard();
+    renderHomeSummary();
     if (currentSelectedCompany) renderCompanyDetails(currentSelectedCompany, false);
 
     const parts = [];
@@ -2865,6 +2901,357 @@ function runIntervalSyncAll(isAuto) {
   refreshAll({ force: !!isAuto });
 }
 
+/* ==========================================================================
+   v3.6 — 알림 · 상단 3줄 요약 · D-Day · 오프라인
+   ========================================================================== */
+const ALERT_STATE_KEY = 'stock_signal_alert_state_v1';
+const ALERT_ENABLED_KEY = 'stock_signal_alert_enabled';
+const SIGNAL_SCAN_MS = 30 * 60 * 1000;   // 앱을 오래 열어 둘 때 30분마다 재검사
+
+const signalScan = { at: 0, running: false, items: [], error: null };
+let currentAlert = null;
+
+/* ----------------------------------------------------------- 신호 알림 상태 */
+function signalAlertsEnabled() {
+  return localStorage.getItem(ALERT_ENABLED_KEY) !== 'false';
+}
+
+function readAlertState() {
+  try {
+    const raw = JSON.parse(localStorage.getItem(ALERT_STATE_KEY) || '{}') || {};
+    return { scores: raw.scores || {}, alerts: raw.alerts || {}, at: raw.at || 0 };
+  } catch (e) { return { scores: {}, alerts: {}, at: 0 }; }
+}
+
+function writeAlertState(s) {
+  try { localStorage.setItem(ALERT_STATE_KEY, JSON.stringify(s)); } catch (e) { /* 용량 초과 등 무시 */ }
+}
+
+function toggleSignalAlerts() {
+  const el = document.getElementById('signal-alert-toggle');
+  const on = el ? !!el.checked : true;
+  localStorage.setItem(ALERT_ENABLED_KEY, on ? 'true' : 'false');
+  if (on) refreshNotificationBanner();
+  renderSignalStatus();
+  showNotif(on ? '관심종목 신호 알림을 켰습니다.' : '관심종목 신호 알림을 껐습니다.');
+}
+
+function resetSignalAlertBaseline() {
+  writeAlertState({ scores: {}, alerts: {}, at: 0 });
+  signalScan.items = [];
+  signalScan.at = 0;
+  currentAlert = null;
+  const box = document.getElementById('signal-alert-live');
+  if (box) { box.style.display = 'none'; box.innerHTML = ''; }
+  showNotif('신호 기준선을 초기화했습니다. 다음 검사는 알림 대신 기준선만 저장합니다.');
+  renderSignalStatus();
+  renderHomeSummary();
+  runSignalCheck(true);
+}
+
+/* ------------------------------------------------------- 기기 알림 권한·전송 */
+function hasAndroidBridge() {
+  return !!(typeof window !== 'undefined' && window.AndroidApp);
+}
+
+function notificationPermission() {
+  if (hasAndroidBridge() && typeof window.AndroidApp.notificationPermission === 'function') {
+    try { return String(window.AndroidApp.notificationPermission()); } catch (e) { /* 아래로 */ }
+  }
+  if (typeof Notification === 'undefined') return 'unsupported';
+  return Notification.permission || 'default';
+}
+
+function requestNotificationPermission() {
+  if (hasAndroidBridge() && typeof window.AndroidApp.requestNotificationPermission === 'function') {
+    try { window.AndroidApp.requestNotificationPermission(); } catch (e) { /* 아래로 */ }
+    setTimeout(refreshNotificationBanner, 900);
+    return;
+  }
+  if (typeof Notification !== 'undefined' && typeof Notification.requestPermission === 'function') {
+    const p = Notification.requestPermission();
+    if (p && typeof p.then === 'function') p.then(refreshNotificationBanner).catch(function () {});
+    else setTimeout(refreshNotificationBanner, 500);
+    return;
+  }
+  if (hasAndroidBridge() && typeof window.AndroidApp.openNotificationSettings === 'function') {
+    try { window.AndroidApp.openNotificationSettings(); } catch (e) { /* 무시 */ }
+    return;
+  }
+  showNotif('이 환경에서는 시스템 알림을 지원하지 않습니다.');
+}
+
+function refreshNotificationBanner() {
+  const banner = document.getElementById('notif-perm-banner');
+  if (!banner) return;
+  const perm = notificationPermission();
+  const text = document.getElementById('notif-perm-text');
+  if (perm === 'granted' || perm === 'unsupported') {
+    banner.style.display = 'none';
+    renderSignalStatus();
+    return;
+  }
+  banner.style.display = 'flex';
+  if (text) {
+    text.innerText = perm === 'denied'
+      ? '🔔 알림이 꺼져 있어 매수·매도 신호 알림을 받을 수 없습니다. 기기 설정에서 알림을 허용해 주세요.'
+      : '🔔 알림을 켜면 관심종목 매수·매도 신호를 바로 받을 수 있습니다.';
+  }
+  renderSignalStatus();
+}
+
+/* 웹 Notification 또는 안드로이드 브릿지로 기기 알림을 보낸다. */
+function sendSystemNotification(title, body) {
+  if (hasAndroidBridge() && typeof window.AndroidApp.notifySignal === 'function') {
+    try {
+      if (window.AndroidApp.notifySignal(String(title), String(body))) return 'android';
+    } catch (e) { /* 웹으로 대체 */ }
+  }
+  try {
+    if (typeof Notification !== 'undefined' && Notification.permission === 'granted') {
+      new Notification(String(title), { body: String(body), tag: 'stock-signal' });
+      return 'web';
+    }
+  } catch (e) { /* 무시 */ }
+  return 'none';
+}
+
+/* ---------------------------------------------------------- 관심종목 신호 검사 */
+function signalContextFor(code) {
+  const d = companiesDB[code] || predefinedCompaniesDB[code];
+  if (!d) return null;
+  const isKr = /^\d{6}$/.test(code);
+  let articles = [];
+  try {
+    if (typeof companyArticlesFor === 'function' && typeof saveNewsList === 'function' && typeof mergeArticles === 'function') {
+      const server = companyArticlesFor(code, d.name) || [];
+      const tagged = saveNewsList().filter(function (a) { return (a.companies || []).indexOf(code) !== -1; });
+      articles = mergeArticles([server, tagged]) || [];
+    }
+  } catch (e) { articles = []; }
+  return {
+    code: code,
+    name: resolveCompanyName(code, d),
+    market: isKr ? 'KR' : 'US',
+    price: (typeof d.livePrice === 'number') ? d.livePrice : null,
+    currency: d.currency || (isKr ? 'KRW' : 'USD'),
+    articles: articles
+  };
+}
+
+async function runSignalCheck(manual) {
+  if (!window.StockSignal || typeof StockSignal.analyze !== 'function') return;
+  if (signalScan.running) return;
+  if (!manual && !signalAlertsEnabled()) return;
+  if (!manual && signalScan.at && (Date.now() - signalScan.at) < SIGNAL_SCAN_MS) return;
+
+  signalScan.running = true;
+  renderSignalStatus();
+  try {
+    const codes = (userCompanyList || []).slice(0, 8);
+    const items = [];
+    for (let i = 0; i < codes.length; i++) {
+      const ctx = signalContextFor(codes[i]);
+      if (!ctx) continue;
+      try {
+        const res = await StockSignal.analyze(ctx);
+        if (res && res.result && res.result.score !== null && res.result.score !== undefined) {
+          items.push({
+            code: codes[i], name: ctx.name, score: res.result.score,
+            gradeLabel: (res.result.grade && res.result.grade.label) || ''
+          });
+        }
+      } catch (e) { /* 종목 하나가 실패해도 나머지는 계속 */ }
+    }
+
+    const now = Date.now();
+    signalScan.items = items;
+    signalScan.at = now;
+    signalScan.error = items.length ? null : '신호를 계산할 종목 데이터가 없습니다.';
+
+    const state = readAlertState();
+    const result = StockSignal.evaluateAlerts(items, state, { now: now });
+    const alerts = Object.assign({}, state.alerts || {});
+    result.alerts.forEach(function (a) { alerts[a.code] = { dir: a.dir, at: a.at, score: a.score }; });
+    writeAlertState({ scores: result.scores, alerts: alerts, at: now });
+
+    if (result.alerts.length && signalAlertsEnabled()) announceSignalAlerts(result.alerts);
+    renderHomeSummary();
+    renderSignalStatus();
+  } catch (e) {
+    signalScan.error = (e && e.message) ? e.message : String(e);
+    renderSignalStatus();
+  } finally {
+    signalScan.running = false;
+  }
+}
+
+function announceSignalAlerts(alerts) {
+  if (!alerts || !alerts.length) return;
+  const buy = alerts.filter(function (a) { return a.dir === 'buy'; });
+  const sell = alerts.filter(function (a) { return a.dir === 'sell'; });
+  const title = (buy.length && sell.length) ? '📈 관심종목 신호 급변'
+    : (sell.length ? '🔻 관심종목 매도 신호' : '🔔 관심종목 매수 신호');
+  const body = alerts.map(function (a) { return StockSignal.alertText(a); }).join(' / ');
+  currentAlert = { title: title, body: body, dir: sell.length && !buy.length ? 'sell' : 'buy', at: Date.now() };
+
+  const box = document.getElementById('signal-alert-live');
+  if (box) {
+    box.className = 'signal-alert-live' + (currentAlert.dir === 'sell' ? ' sell' : '');
+    box.innerHTML = '<div>' + escapeHtml(title) + '</div>' +
+      '<div style="font-weight: 600; font-size: 0.8rem; margin-top: 4px; line-height: 1.45;">' + escapeHtml(body) + '</div>';
+    box.style.display = 'block';
+  }
+  showNotif(body);
+  sendSystemNotification(title, body);
+}
+
+function renderSignalStatus() {
+  const el = document.getElementById('signal-alert-status');
+  if (!el) return;
+  const perm = notificationPermission();
+  const permText = perm === 'granted' ? '허용됨'
+    : (perm === 'denied' ? '꺼짐 (기기 설정에서 허용 필요)' : (perm === 'unsupported' ? '미지원' : '아직 허용 전'));
+  const lines = [];
+  lines.push('알림 권한: ' + permText + ' · 신호 알림: ' + (signalAlertsEnabled() ? '사용' : '꺼짐'));
+  if (signalScan.running) lines.push('관심종목 신호를 검사하는 중…');
+  else if (signalScan.at) lines.push('마지막 검사: ' + fmtStamp(new Date(signalScan.at).toISOString()) + ' · 관심종목 ' + (signalScan.items || []).length + '개');
+  else lines.push('아직 검사하지 않았습니다. 앱을 열면 자동으로 검사합니다.');
+  if (signalScan.error) lines.push('⚠ ' + signalScan.error);
+  if (currentAlert) lines.push('최근 알림: ' + currentAlert.body);
+  el.innerHTML = lines.map(escapeHtml).join('<br>');
+}
+
+/* ------------------------------------------------------------- 상단 3줄 요약 */
+function renderHomeSummary() {
+  const listEl = document.getElementById('home-summary-lines');
+  if (!listEl) return;
+
+  /* 1줄 — 시장 */
+  const market = (LIVE.market && LIVE.market.market) ? LIVE.market.market : null;
+  const indices = (market && market.indices) || {};
+  const parts = [];
+  [['SOX', 'SOX'], ['NASDAQ', '나스닥'], ['KOSPI', '코스피']].forEach(function (pair) {
+    const q = indices[pair[0]];
+    if (q && typeof q.pct === 'number') parts.push(pair[1] + ' ' + fmtPct(q.pct));
+  });
+  const stateText = LIVE.state === 'live' ? '실시간' : (LIVE.state === 'snapshot' ? '스냅샷' : '');
+  const marketText = (parts.length ? parts.join(' · ') : '시세 데이터 없음') + (stateText ? ' · ' + stateText : '');
+
+  /* 2줄 — 신호 */
+  const items = (signalScan.items || []).slice().sort(function (a, b) { return b.score - a.score; });
+  let signalText, signalCls = '';
+  if (currentAlert) {
+    signalText = currentAlert.body;
+    signalCls = currentAlert.dir === 'sell' ? 'alert-sell' : 'alert';
+  } else if (items.length) {
+    signalText = items.slice(0, 2).map(function (it) {
+      return it.name + ' ' + it.score + '점' + (it.gradeLabel ? ' ' + it.gradeLabel : '');
+    }).join(' · ');
+    if (items[0].score >= 70) signalCls = 'alert';
+    else if (items[0].score <= 30) signalCls = 'alert-sell';
+  } else if (signalScan.running) {
+    signalText = '관심종목 신호를 계산하는 중…';
+  } else {
+    signalText = '신호 검사 전 (기업 탭을 열거나 앱을 다시 열면 계산합니다)';
+  }
+
+  /* 3줄 — 가장 가까운 주요 일정 */
+  let ddayText = '주요 일정 없음';
+  let ddayCls = '';
+  try {
+    const save = savePayload();
+    const cal = (save && save.calendar) || [];
+    if (window.StockDday && cal.length) {
+      const list = StockDday.upcoming(cal, { limit: 20 });
+      const main = StockDday.pickMain(list);
+      if (main) {
+        ddayText = StockDday.summary(main);
+        if (main.days <= 1) ddayCls = 'alert';
+      }
+    }
+  } catch (e) { /* 일정 없이 진행 */ }
+
+  listEl.innerHTML = [
+    '<li><span class="k">시장</span><span class="v">' + escapeHtml(marketText) + '</span></li>',
+    '<li class="' + signalCls + '"><span class="k">신호</span><span class="v">' + escapeHtml(signalText) + '</span></li>',
+    '<li class="' + ddayCls + '"><span class="k">일정</span><span class="v">' + escapeHtml(ddayText) + '</span></li>'
+  ].join('');
+
+  const atEl = document.getElementById('home-summary-at');
+  if (atEl) atEl.innerText = LIVE.marketAt ? '기준 ' + fmtStamp(LIVE.marketAt) : '—';
+}
+
+/* -------------------------------------------------------------- D-Day 카드 */
+function renderDdayCard() {
+  const card = document.getElementById('dday-card');
+  const mainEl = document.getElementById('dday-main');
+  const listEl = document.getElementById('dday-list');
+  if (!card || !mainEl || !listEl) return;
+  if (!window.StockDday) { card.style.display = 'none'; return; }
+
+  let cal = [];
+  try {
+    const save = savePayload();
+    cal = (save && save.calendar) || [];
+  } catch (e) { cal = []; }
+  if (!cal.length) { card.style.display = 'none'; return; }
+
+  const list = StockDday.upcoming(cal, { limit: 30 });
+  const main = StockDday.pickMain(list);
+  if (!main) { card.style.display = 'none'; return; }
+
+  card.style.display = 'block';
+  const srcEl = document.getElementById('dday-source');
+  if (srcEl) srcEl.innerText = 'SAVE 경제 캘린더 · ' + cal.length + '건';
+
+  mainEl.innerHTML =
+    '<div class="dday-badge' + (main.days <= 1 ? ' hot' : '') + '">' + escapeHtml(main.dday) + '</div>' +
+    '<div style="min-width: 0;">' +
+      '<div class="dday-main-title">' + escapeHtml(main.icon + ' ' + main.title) + '</div>' +
+      '<div class="dday-main-sub">' + escapeHtml(StockDday.summary(main) + (main.note ? ' · ' + main.note : '')) + '</div>' +
+    '</div>';
+
+  const rest = list.filter(function (ev) {
+    return !(ev.ms === main.ms && ev.title === main.title);
+  }).slice(0, 4);
+
+  listEl.innerHTML = rest.map(function (ev) {
+    return '<div class="dday-row">' +
+      '<span class="dday-row-label">' + escapeHtml(ev.dday) + '</span>' +
+      '<span class="dday-row-title">' + escapeHtml(ev.icon + ' ' + ev.title) + '</span>' +
+      '<span class="dday-row-when">' + escapeHtml((ev.date || '').slice(5).replace('-', '/') + (ev.time ? ' ' + ev.time : '')) + '</span>' +
+    '</div>';
+  }).join('');
+}
+
+/* ------------------------------------------------------- 서비스 워커(오프라인) */
+function registerServiceWorker() {
+  if (typeof navigator === 'undefined' || !('serviceWorker' in navigator)) return;
+  if (typeof location === 'undefined' || location.protocol !== 'https:') return;
+  try {
+    navigator.serviceWorker.register('sw.js').catch(function () { /* 등록 실패는 무시 */ });
+  } catch (e) { /* 무시 */ }
+}
+
+function initV36() {
+  registerServiceWorker();
+  refreshNotificationBanner();
+  const toggle = document.getElementById('signal-alert-toggle');
+  if (toggle) toggle.checked = signalAlertsEnabled();
+  renderSignalStatus();
+  renderDdayCard();
+  renderHomeSummary();
+
+  document.addEventListener('visibilitychange', function () {
+    if (document.visibilityState === 'visible') {
+      refreshNotificationBanner();
+      runSignalCheck(false);
+    }
+  });
+  setInterval(function () { runSignalCheck(false); }, SIGNAL_SCAN_MS);
+}
+
 /* ------------------------------------------------------------------ 시작 */
 async function initApp() {
   const badge = document.getElementById('app-version-badge');
@@ -2881,7 +3268,9 @@ async function initApp() {
 
   if (currentSelectedCompany) renderCompanyDetails(currentSelectedCompany, false);
 
+  initV36();
   await refreshAll({ initial: true });
+  runSignalCheck(false);
   setupMarketWatch();
 }
 

@@ -7,3 +7,7 @@ build/
 *.iml
 .DS_Store
 data/.last_run.json
+android/local.properties
+android/app/src/main/assets/
+android/\?/
+android/.gradle/

@@ -352,8 +352,16 @@ class TestPolicyRates(unittest.TestCase):
         self.assertTrue(live.significant_change(a, c))
 
     def test_html_has_no_hardcoded_policy_rates(self):
-        """카드에 하드코딩된 5.25~5.50 / 3.25 가 남아 있으면 실시간화가 아니다."""
-        for rel in ("index.html", os.path.join("android", "app", "src", "main", "assets", "index.html")):
+        """카드에 하드코딩된 5.25~5.50 / 3.25 가 남아 있으면 실시간화가 아니다.
+
+        v3.6부터 APK assets 는 Gradle `syncWebApp` 이 빌드 때마다 루트에서 복사한다.
+        복사본이 아직 없으면(빌드 전) 루트 index.html 만 검사한다.
+        """
+        paths = ["index.html"]
+        asset_rel = os.path.join("android", "app", "src", "main", "assets", "index.html")
+        if os.path.exists(os.path.join(ROOT, asset_rel)):
+            paths.append(asset_rel)
+        for rel in paths:
             with open(os.path.join(ROOT, rel), encoding="utf-8") as f:
                 html = f.read()
             self.assertNotIn("5.25 ~ 5.50%", html, rel)
