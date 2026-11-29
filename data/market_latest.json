@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-11-29T21:14:00+09:00",
- "generated_at_kst": "2026-11-29(일) 21:14",
+ "generated_at": "2026-11-30T05:42:18+09:00",
+ "generated_at_kst": "2026-11-30(월) 05:42",
  "source": "네이버 금융 실시간 (polling.finance.naver.com)",
  "market": {
   "indices": {
@@ -478,7 +478,7 @@
     "url": "https://markets.newyorkfed.org/api/rates/unsecured/effr/last/1.json",
     "status": "ok",
     "stale": false,
-    "checked_at": "2026-11-29T21:12:30+09:00"
+    "checked_at": "2026-11-30T05:40:35+09:00"
    },
    "KR": {
     "rate": 3.25,
@@ -487,7 +487,7 @@
     "url": "https://www.bok.or.kr/portal/singl/baseRate/list.do?dataSeCd=01&menuNo=200643",
     "status": "ok",
     "stale": false,
-    "checked_at": "2026-11-29T21:12:30+09:00"
+    "checked_at": "2026-11-30T05:40:35+09:00"
    }
   },
   "session": {
@@ -858,24 +858,24 @@
   "sector_news": [
    {
     "tag": "반도체",
-    "text": "반도체는 호황, 서민은 한숨…두 얼굴의 대한민국 경제",
-    "date": "2026-11-29",
-    "source": "용인신문",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HTUdWUHVGZGdPZ0xIZGN6QkFQYTNkZ3pHZmFsbkZGZVRaRnY4bG9pc0M5UDdabko1SkZWX3RoZllSRzF2LTM0dTNBRGlzaXA4YVdpMjJtNFZmeTctZDNHYlFCdFg?oc=5"
+    "text": "韓 수출 97% 급증 전망…52년 만의 최대 증가율에도 ‘반도체 쏠림’ 경고등",
+    "date": "2026-11-30",
+    "source": "지이코노미",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Vel9GLWR4cnFMcU50Q2lieWZHSjM2NkYyT01Vc2o3YjE1d0Z4YTlFZG9Fa2tVM2NveGZzd1NrQjVxMDVhU2h4TDVCbkxuVGpqb1JJY2VkQy01UXJKTEItT3pSX2g?oc=5"
    },
    {
     "tag": "국내증시",
-    "text": "증안펀드 실탄 투입되나…급등락 끝 반등한 코스피 향배 주목",
+    "text": "외국인 매도 압력에 뒷심 부족 '코스피'…증안펀드 수급 돌파구 될까",
     "date": "2026-11-29",
-    "source": "연합뉴스",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zUVJsMGZiRW90OV9kLVNzQWFnaUpPVUU1N3FKVG52WUpfd2Q4TEZpcEYyR2w0RERmWlZFT3FjV2J3bldyLUxiODdZbGZhVzFZWWc2S1NaUGJPMknSAWBBVV95cUxQajJ2a2diRlV6ekZ5UHpPRmkzRmx0ZU1vdUFyU04tMWUtd2dLMzNELWxfdWE2N1NSN0kzclgzcHdrQTFJdEZZSjFCQWFsR1BoREt5OHFXTEgyd2JiS2pzU1I?oc=5"
+    "source": "뉴시스",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DTkdWU0JJS3dZRmduUEhmWVQ4MDVXX2FMeUo2T05kS2ZtcXVFT05VWUItN3RLSDVfLUVFVDdndkJRMlZka2FxS0kyVVBfRWp3eHhEWW1vYmNHaDhxNVlUStIBeEFVX3lxTFBVWG05Wk5FSzMtM3NNOF93V2t3ZEhIZ2ktY0xINy1OMERHMnBSRjc4WnFOOTk2elQyYTUxZnNHLWQzNUlqVi1BM1Z0b3BFNmZtNnRMTHFvYUZ2YjBPcEw0VkRsM1VpVWxuRWNmMEYtRTl0cGxqa3F2NQ?oc=5"
    },
    {
     "tag": "AI",
-    "text": "GS, 동해에 15조 투자… \"AI 시대 글로벌 허브 만들자\"",
-    "date": "2026-11-29",
-    "source": "파이낸셜뉴스",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Ka3g4ZFNrR0Q1eFRqZHJ1MVJfYmZLaUZYVk1YSUd6bXMyTUhMVVloWGNxZWJWT3NzM0hobFhXU0lrRzg2RnZkSzFJTFNMTTF6cFRLUzd4NlZjdw?oc=5"
+    "text": "AI 부정적 이미지 지우려는 트럼프…반도체·데이터센터 투자 불씨",
+    "date": "2026-11-30",
+    "source": "핀포인트뉴스",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1RWUlIVEhTdmc2ZUw3eGt3cHFoSGgteTFQQU14TzBzSmVSMTNCcDRucDZKQnRUeVZnVURaNGFBZ0hxVU5sUW5WQm9mUi1vVUFReUdwekl0ZXJlMHc3T1dINlR0NXhYWGthMzhsQzFXXzV0b2fSAXdBVV95cUxPM2xuckYxcHhHaHB5NC1vaDEyaFU3ZmFRaGlEQVNuamN2VW5wenE1aFBiejdFWnhRRmR3ZGFNZU5vNHFJb3FWdV9TSjNGTVFQZjVoVXBqYXBBV1dlSzNQWGZraVBDZFFfM2hYVTRjMG1nMkt4MHJiaw?oc=5"
    }
   ]
  }
