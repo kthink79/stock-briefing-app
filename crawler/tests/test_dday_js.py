@@ -91,9 +91,9 @@ class DDayTest(unittest.TestCase):
     def test_pick_main_is_nearest_within_a_day(self):
         out = self.call("JSON.stringify(StockDday.upcoming(__cal, {now: __now}))")
         main = self.call("JSON.stringify(StockDday.pickMain(" + json.dumps(out, ensure_ascii=False) + "))")
-        self.assertEqual("1", main["id"], "대표는 가장 가까운 날짜(하루 뒤까지)에서 골라야 한다")
+        self.assertEqual("1", main["id"], "대표는 가장 가까운 날짜에서 골라야 한다")
 
-    def test_pick_main_prefers_important_on_same_or_next_day(self):
+    def test_pick_main_prefers_important_on_same_day(self):
         cal = [
             {"id": "a", "title": "단순 일정", "date": "2026-11-30", "importance": 0},
             {"id": "b", "title": "FOMC 금리 결정 ★★★", "date": "2026-11-30", "importance": 3},

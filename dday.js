@@ -160,14 +160,14 @@ var StockDday = (function () {
     return limit > 0 ? list.slice(0, limit) : list;
   }
 
-  /* 대표 일정: 가장 가까운 날짜를 기준으로, 그날과 하루 뒤까지의 일정 중 중요도가 가장 높은 것.
-     (목록은 날짜순으로 보여 주므로 대표도 가까운 날짜에서 고른다. 없으면 가장 가까운 일정) */
+  /* 대표 일정: 가장 가까운 날짜의 일정 중 중요도가 가장 높은 것.
+     (목록이 날짜순이므로 카드 배지와 목록 첫 줄이 같은 날짜를 가리키게 한다) */
   function pickMain(list) {
     if (!list || !list.length) return null;
     var nearestDay = list[0].days;
     var best = null;
     for (var i = 0; i < list.length; i++) {
-      if (list[i].days > nearestDay + 1) break;
+      if (list[i].days > nearestDay) break;
       if (!best || list[i].importance > best.importance) best = list[i];
     }
     return best || list[0];
