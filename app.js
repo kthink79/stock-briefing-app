@@ -3148,6 +3148,7 @@ function renderHomeSummary() {
     signalText = items.slice(0, 2).map(function (it) {
       return it.name + ' ' + it.score + '점' + (it.gradeLabel ? ' ' + it.gradeLabel : '');
     }).join(' · ');
+    if (items[0].stale) signalText += ' (지난 검사)';
     if (items[0].score >= 70) signalCls = 'alert';
     else if (items[0].score <= 30) signalCls = 'alert-sell';
   } else if (signalScan.running) {
@@ -3208,7 +3209,9 @@ function renderDdayCard() {
   mainEl.innerHTML =
     '<div class="dday-badge' + (main.days <= 1 ? ' hot' : '') + '">' + escapeHtml(main.dday) + '</div>' +
     '<div style="min-width: 0;">' +
-      '<div class="dday-main-title">' + escapeHtml(main.icon + ' ' + main.title) + '</div>' +
+      '<div class="dday-main-title">' + escapeHtml(main.icon + ' ' + main.title) +
+        (main.importance ? ' <span style="color: #d29922; font-size: 0.72rem; font-weight: 700;">' + '★'.repeat(main.importance) + '</span>' : '') +
+      '</div>' +
       '<div class="dday-main-sub">' + escapeHtml(StockDday.summary(main) + (main.note ? ' · ' + main.note : '')) + '</div>' +
     '</div>';
 
@@ -3239,6 +3242,8 @@ function initV36() {
   refreshNotificationBanner();
   const toggle = document.getElementById('signal-alert-toggle');
   if (toggle) toggle.checked = signalAlertsEnabled();
+  // 새로 검사하기 전에도, 지난번 점수를 바로 보여 준다(3줄 요약이 '검사 전'으로 비어 보이지 않도록).
+  seedLastSignalScores();
   renderSignalStatus();
   renderDdayCard();
   renderHomeSummary();
@@ -3250,6 +3255,19 @@ function initV36() {
     }
   });
   setInterval(function () { runSignalCheck(false); }, SIGNAL_SCAN_MS);
+}
+
+function seedLastSignalScores() {
+  if ((signalScan.items || []).length) return;
+  try {
+    const state = readAlertState();
+    const seeded = Object.keys(state.scores || {}).map(function (code) {
+      const d = companiesDB[code] || predefinedCompaniesDB[code];
+      if (!d) return null;
+      return { code: code, name: resolveCompanyName(code, d), score: state.scores[code], gradeLabel: '', stale: true };
+    }).filter(Boolean);
+    if (seeded.length) signalScan.items = seeded;
+  } catch (e) { /* 저장된 점수가 없으면 그냥 새로 계산한다 */ }
 }
 
 /* ------------------------------------------------------------------ 시작 */

@@ -160,13 +160,17 @@ var StockDday = (function () {
     return limit > 0 ? list.slice(0, limit) : list;
   }
 
-  /* 대표 일정: 중요도 2 이상 중 가장 가까운 것, 없으면 가장 가까운 일정 */
+  /* 대표 일정: 가장 가까운 날짜를 기준으로, 그날과 하루 뒤까지의 일정 중 중요도가 가장 높은 것.
+     (목록은 날짜순으로 보여 주므로 대표도 가까운 날짜에서 고른다. 없으면 가장 가까운 일정) */
   function pickMain(list) {
     if (!list || !list.length) return null;
+    var nearestDay = list[0].days;
+    var best = null;
     for (var i = 0; i < list.length; i++) {
-      if (list[i].importance >= 2) return list[i];
+      if (list[i].days > nearestDay + 1) break;
+      if (!best || list[i].importance > best.importance) best = list[i];
     }
-    return list[0];
+    return best || list[0];
   }
 
   function weekdayKo(ms) {

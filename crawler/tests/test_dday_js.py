@@ -88,10 +88,22 @@ class DDayTest(unittest.TestCase):
         out = self.call("JSON.stringify(StockDday.upcoming(__cal, {now: __now, limit: 50}))")
         self.assertNotIn("6", [e["id"] for e in out])
 
-    def test_pick_main_prefers_important_event_nearby(self):
+    def test_pick_main_is_nearest_within_a_day(self):
         out = self.call("JSON.stringify(StockDday.upcoming(__cal, {now: __now}))")
         main = self.call("JSON.stringify(StockDday.pickMain(" + json.dumps(out, ensure_ascii=False) + "))")
-        self.assertEqual("3", main["id"], "중요도 2 이상 중 가장 가까운 일정이 대표가 되어야 한다")
+        self.assertEqual("1", main["id"], "대표는 가장 가까운 날짜(하루 뒤까지)에서 골라야 한다")
+
+    def test_pick_main_prefers_important_on_same_or_next_day(self):
+        cal = [
+            {"id": "a", "title": "단순 일정", "date": "2026-11-30", "importance": 0},
+            {"id": "b", "title": "FOMC 금리 결정 ★★★", "date": "2026-11-30", "importance": 3},
+        ]
+        out = self.call(
+            "JSON.stringify(StockDday.upcoming(" + json.dumps(cal, ensure_ascii=False) +
+            ", {now: __now}))"
+        )
+        main = self.call("JSON.stringify(StockDday.pickMain(" + json.dumps(out, ensure_ascii=False) + "))")
+        self.assertEqual("b", main["id"])
 
     def test_summary_line(self):
         out = self.call("JSON.stringify(StockDday.upcoming(__cal, {now: __now}))")
