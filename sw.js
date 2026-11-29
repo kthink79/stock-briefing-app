@@ -3,11 +3,12 @@
    ----------------------------------------------------------------------------
    · 목적 : 웹(GitHub Pages)·모바일 웹앱에서 네트워크가 끊겨도 마지막으로 받은
             화면(셸)과 데이터(JSON)를 그대로 보여 준다.
-   · 전략 : 데이터·화면 문서는 네트워크 우선(6초 뒤 캐시), 정적 셸 파일은
-            캐시 우선. 외부 도메인 요청은 가로채지 않는다.
+   · 전략 : 모두 네트워크 우선(6초 뒤 캐시). 오프라인일 때만 캐시를 쓴다.
+            스크립트를 캐시 우선으로 두면 앱을 고쳐 배포해도 예전 파일이 계속
+            보이므로(2026-11-29 확인), 셸 파일도 네트워크 우선으로 바꿨다.
    · 버전이 바뀌면 이전 캐시는 activate 단계에서 지운다.
    ========================================================================== */
-const VERSION = 'v3.6.0';
+const VERSION = 'v3.6.0+r2';
 const SHELL_CACHE = 'stock-briefing-shell-' + VERSION;
 const DATA_CACHE = 'stock-briefing-data-' + VERSION;
 const SHELL_FILES = ['./', './index.html', './app.js', './signal-engine.js', './dday.js'];
@@ -68,18 +69,6 @@ function networkFirst(request, cacheName, fallbackUrl) {
     });
 }
 
-function cacheFirst(request, cacheName) {
-  return caches.open(cacheName).then(function (cache) {
-    return cache.match(request, { ignoreSearch: true }).then(function (hit) {
-      if (hit) return hit;
-      return fetch(request).then(function (response) {
-        if (response && response.ok) cache.put(request, response.clone()).catch(function () {});
-        return response;
-      });
-    });
-  });
-}
-
 self.addEventListener('fetch', function (event) {
   const request = event.request;
   if (request.method !== 'GET') return;
@@ -97,5 +86,6 @@ self.addEventListener('fetch', function (event) {
     event.respondWith(networkFirst(request, SHELL_CACHE, './index.html'));
     return;
   }
-  event.respondWith(cacheFirst(request, SHELL_CACHE));
+  // 스크립트·스타일도 네트워크 우선 — 배포한 새 코드가 바로 반영되고, 오프라인에서만 캐시를 쓴다.
+  event.respondWith(networkFirst(request, SHELL_CACHE));
 });
