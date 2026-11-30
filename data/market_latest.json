@@ -1,20 +1,20 @@
 {
  "schema": 1,
- "generated_at": "2026-11-30T11:16:14+09:00",
- "generated_at_kst": "2026-11-30(월) 11:16",
+ "generated_at": "2026-11-30T20:52:25+09:00",
+ "generated_at_kst": "2026-11-30(월) 20:52",
  "source": "네이버 금융 실시간 (polling.finance.naver.com)",
  "market": {
   "indices": {
    "KOSPI": {
     "name": "코스피",
-    "price": 5077.86,
+    "price": 5221.17,
     "prev_close": 4915.68,
-    "change": 162.18,
-    "pct": 3.3,
+    "change": 305.49,
+    "pct": 6.21,
     "currency": "KRW",
-    "market_status": "OPEN",
-    "as_of": "2026-11-30T11:12:45+09:00",
-    "high": 5122.92,
+    "market_status": "CLOSE",
+    "as_of": "2026-11-30T20:15:00+09:00",
+    "high": 5221.17,
     "low": 5012.87,
     "open": 5012.87,
     "volume": null,
@@ -22,14 +22,14 @@
    },
    "KOSDAQ": {
     "name": "코스닥",
-    "price": 729.95,
+    "price": 736.55,
     "prev_close": 708.99,
-    "change": 20.96,
-    "pct": 2.96,
+    "change": 27.56,
+    "pct": 3.89,
     "currency": "KRW",
-    "market_status": "OPEN",
-    "as_of": "2026-11-30T11:12:45+09:00",
-    "high": 731.0,
+    "market_status": "CLOSE",
+    "as_of": "2026-11-30T20:15:00+09:00",
+    "high": 736.55,
     "low": 716.02,
     "open": 721.9,
     "volume": null,
@@ -99,66 +99,82 @@
   "rates": {
    "US10Y": {
     "name": "미국 국채 10년",
-    "price": 4.941,
-    "change": 0.0075,
-    "pct": 0.15,
+    "price": 4.923,
+    "change": -0.0105,
+    "pct": -0.21,
     "currency": null,
     "market_status": "OPEN",
-    "as_of": "2026-11-29T21:09:49-05:00",
-    "bp": 0.75
+    "as_of": "2026-11-30T06:49:55-05:00",
+    "bp": -1.05
    },
    "US2Y": {
     "name": "미국 국채 2년",
-    "price": 4.71,
-    "change": 0.0059,
-    "pct": 0.13,
+    "price": 4.716,
+    "change": 0.0121,
+    "pct": 0.26,
     "currency": null,
     "market_status": "OPEN",
-    "as_of": "2026-11-29T21:09:58-05:00",
-    "bp": 0.59
+    "as_of": "2026-11-30T06:39:46-05:00",
+    "bp": 1.21
    }
   },
   "fx": {
    "USDKRW": {
     "name": "미국 USD",
-    "price": 1338.3,
-    "change": 0.8,
-    "pct": 0.06,
+    "price": 1329.2,
+    "change": -8.3,
+    "pct": -0.62,
     "currency": null,
     "market_status": "OPEN",
-    "as_of": "2026-11-30T11:11:53+09:00"
+    "as_of": "2026-11-30T20:46:55+09:00"
    }
   },
   "stocks": {
    "005930": {
     "name": "삼성전자",
-    "price": 184200.0,
+    "price": 191100.0,
     "prev_close": 179100.0,
-    "change": 5100.0,
-    "pct": 2.85,
+    "change": 12000.0,
+    "pct": 6.7,
     "currency": "KRW",
-    "market_status": "OPEN",
-    "as_of": "2026-11-30T11:12:44.284433+09:00",
-    "high": 186900.0,
+    "market_status": "CLOSE",
+    "as_of": "2026-11-30T20:00:00+09:00",
+    "high": 191700.0,
     "low": 181200.0,
     "open": 182500.0,
-    "volume": 7030230.0,
-    "market_value": 1076884519593600.0
+    "volume": 22969968.0,
+    "market_value": 1117223841988800.0,
+    "extended": {
+     "session": "AFTER_MARKET",
+     "price": 191100.0,
+     "pct": 6.7,
+     "change": 12000.0,
+     "as_of": "2026-11-30T20:00:00.000000+09:00",
+     "volume": 11320952.0
+    }
    },
    "000660": {
     "name": "SK하이닉스",
-    "price": 1182000.0,
+    "price": 1249000.0,
     "prev_close": 1110000.0,
-    "change": 72000.0,
-    "pct": 6.49,
+    "change": 139000.0,
+    "pct": 12.52,
     "currency": "KRW",
-    "market_status": "OPEN",
-    "as_of": "2026-11-30T11:12:44.284448+09:00",
-    "high": 1201000.0,
+    "market_status": "CLOSE",
+    "as_of": "2026-11-30T20:00:00+09:00",
+    "high": 1250000.0,
     "low": 1153000.0,
     "open": 1165000.0,
-    "volume": 1946038.0,
-    "market_value": 835436527926000.0
+    "volume": 6352079.0,
+    "market_value": 882792067157000.0,
+    "extended": {
+     "session": "AFTER_MARKET",
+     "price": 1249000.0,
+     "pct": 12.52,
+     "change": 139000.0,
+     "as_of": "2026-11-30T20:00:00.000000+09:00",
+     "volume": 2610684.0
+    }
    },
    "012450": {
     "name": "한화에어로스페이스",
@@ -167,103 +183,151 @@
     "change": 13000.0,
     "pct": 1.96,
     "currency": "KRW",
-    "market_status": "OPEN",
-    "as_of": "2026-11-30T11:12:44.284457+09:00",
-    "high": 681000.0,
+    "market_status": "CLOSE",
+    "as_of": "2026-11-30T20:00:00+09:00",
+    "high": 683000.0,
     "low": 660000.0,
     "open": 664000.0,
-    "volume": 39990.0,
-    "market_value": 34856859076000.0
+    "volume": 158754.0,
+    "market_value": 34856859076000.0,
+    "extended": {
+     "session": "AFTER_MARKET",
+     "price": 676000.0,
+     "pct": 1.96,
+     "change": 13000.0,
+     "as_of": "2026-11-30T20:00:00.000000+09:00",
+     "volume": 29418.0
+    }
    },
    "005380": {
     "name": "현대차",
-    "price": 277500.0,
+    "price": 281000.0,
     "prev_close": 269000.0,
-    "change": 8500.0,
-    "pct": 3.16,
+    "change": 12000.0,
+    "pct": 4.46,
     "currency": "KRW",
-    "market_status": "OPEN",
-    "as_of": "2026-11-30T11:12:44.284466+09:00",
+    "market_status": "CLOSE",
+    "as_of": "2026-11-30T20:00:00+09:00",
     "high": 282500.0,
     "low": 273500.0,
     "open": 273500.0,
-    "volume": 189133.0,
-    "market_value": 56461951530000.0
+    "volume": 711294.0,
+    "market_value": 57174084252000.0,
+    "extended": {
+     "session": "AFTER_MARKET",
+     "price": 281000.0,
+     "pct": 4.46,
+     "change": 12000.0,
+     "as_of": "2026-11-30T20:00:00.000000+09:00",
+     "volume": 321261.0
+    }
    },
    "035420": {
     "name": "NAVER",
-    "price": 161200.0,
+    "price": 164400.0,
     "prev_close": 163400.0,
-    "change": -2200.0,
-    "pct": -1.35,
+    "change": 1000.0,
+    "pct": 0.61,
     "currency": "KRW",
-    "market_status": "OPEN",
-    "as_of": "2026-11-30T11:12:44.284477+09:00",
+    "market_status": "CLOSE",
+    "as_of": "2026-11-30T20:00:00+09:00",
     "high": 165000.0,
     "low": 161100.0,
     "open": 164100.0,
-    "volume": 256950.0,
-    "market_value": 25580018614800.0
+    "volume": 1132017.0,
+    "market_value": 26087810547600.0,
+    "extended": {
+     "session": "AFTER_MARKET",
+     "price": 164400.0,
+     "pct": 0.61,
+     "change": 1000.0,
+     "as_of": "2026-11-30T20:00:00.000000+09:00",
+     "volume": 438994.0
+    }
    },
    "042700": {
     "name": "한미반도체",
-    "price": 161500.0,
+    "price": 168400.0,
     "prev_close": 161200.0,
-    "change": 300.0,
-    "pct": 0.19,
+    "change": 7200.0,
+    "pct": 4.47,
     "currency": "KRW",
-    "market_status": "OPEN",
-    "as_of": "2026-11-30T11:12:44.284486+09:00",
-    "high": 165400.0,
+    "market_status": "CLOSE",
+    "as_of": "2026-11-30T20:00:00+09:00",
+    "high": 168600.0,
     "low": 160700.0,
     "open": 163200.0,
-    "volume": 363811.0,
-    "market_value": 15392920300000.0
+    "volume": 896604.0,
+    "market_value": 16050574480000.0,
+    "extended": {
+     "session": "AFTER_MARKET",
+     "price": 168500.0,
+     "pct": 4.53,
+     "change": 7300.0,
+     "as_of": "2026-11-30T20:00:00.000000+09:00",
+     "volume": 502351.0
+    }
    },
    "034020": {
     "name": "두산에너빌리티",
-    "price": 46100.0,
+    "price": 47200.0,
     "prev_close": 43900.0,
-    "change": 2200.0,
-    "pct": 5.01,
+    "change": 3300.0,
+    "pct": 7.52,
     "currency": "KRW",
-    "market_status": "OPEN",
-    "as_of": "2026-11-30T11:12:44.284495+09:00",
-    "high": 46400.0,
+    "market_status": "CLOSE",
+    "as_of": "2026-11-30T20:00:00+09:00",
+    "high": 47400.0,
     "low": 45100.0,
     "open": 45650.0,
-    "volume": 935452.0,
-    "market_value": 29529868830600.0
+    "volume": 3514735.0,
+    "market_value": 30234486091200.0,
+    "extended": {
+     "session": "AFTER_MARKET",
+     "price": 47200.0,
+     "pct": 7.52,
+     "change": 3300.0,
+     "as_of": "2026-11-30T20:00:00.000000+09:00",
+     "volume": 2876099.0
+    }
    },
    "035720": {
     "name": "카카오",
-    "price": 30725.0,
+    "price": 31450.0,
     "prev_close": 31050.0,
-    "change": -325.0,
-    "pct": -1.05,
+    "change": 400.0,
+    "pct": 1.29,
     "currency": "KRW",
-    "market_status": "OPEN",
-    "as_of": "2026-11-30T11:12:44.284505+09:00",
+    "market_status": "CLOSE",
+    "as_of": "2026-11-30T20:00:00+09:00",
     "high": 32100.0,
     "low": 30700.0,
     "open": 31400.0,
-    "volume": 582638.0,
-    "market_value": 13611190669750.0
+    "volume": 1869392.0,
+    "market_value": 13932366039500.0
    },
    "068270": {
     "name": "셀트리온",
-    "price": 220500.0,
+    "price": 222000.0,
     "prev_close": 221000.0,
-    "change": -500.0,
-    "pct": -0.23,
+    "change": 1000.0,
+    "pct": 0.45,
     "currency": "KRW",
-    "market_status": "OPEN",
-    "as_of": "2026-11-30T11:12:44.284515+09:00",
-    "high": 222500.0,
+    "market_status": "CLOSE",
+    "as_of": "2026-11-30T20:00:00+09:00",
+    "high": 223000.0,
     "low": 217000.0,
     "open": 220500.0,
-    "volume": 197601.0,
-    "market_value": 51184486174500.0
+    "volume": 622164.0,
+    "market_value": 51532679958000.0,
+    "extended": {
+     "session": "AFTER_MARKET",
+     "price": 222000.0,
+     "pct": 0.45,
+     "change": 1000.0,
+     "as_of": "2026-11-30T20:00:00.000000+09:00",
+     "volume": 244255.0
+    }
    },
    "NVDA": {
     "name": "엔비디아",
@@ -280,11 +344,11 @@
     "volume": 185759641.0,
     "market_value": 3626809000000.0,
     "extended": {
-     "session": "AFTER_MARKET",
-     "price": 149.8,
-     "pct": -0.46,
-     "change": -0.69,
-     "as_of": "2026-11-27T20:00:00-05:00",
+     "session": "PRE_MARKET",
+     "price": 148.93,
+     "pct": -1.04,
+     "change": -1.56,
+     "as_of": "2026-11-30T06:50:27-05:00",
      "volume": null
     }
    },
@@ -303,11 +367,11 @@
     "volume": 26634592.0,
     "market_value": 1581103178400.0,
     "extended": {
-     "session": "AFTER_MARKET",
-     "price": 398.85,
-     "pct": -0.29,
-     "change": -1.15,
-     "as_of": "2026-11-27T20:00:00-05:00",
+     "session": "PRE_MARKET",
+     "price": 408.79,
+     "pct": 2.2,
+     "change": 8.79,
+     "as_of": "2026-11-30T06:49:56-05:00",
      "volume": null
     }
    },
@@ -326,11 +390,11 @@
     "volume": 22683910.0,
     "market_value": 5210368534280.0,
     "extended": {
-     "session": "AFTER_MARKET",
-     "price": 359.29,
-     "pct": 0.21,
-     "change": 0.75,
-     "as_of": "2026-11-27T20:00:00-05:00",
+     "session": "PRE_MARKET",
+     "price": 357.49,
+     "pct": -0.29,
+     "change": -1.05,
+     "as_of": "2026-11-30T06:50:15-05:00",
      "volume": null
     }
    },
@@ -347,13 +411,13 @@
     "low": 398.59,
     "open": 420.27,
     "volume": 22329180.0,
-    "market_value": 696282641540.0,
+    "market_value": 696282641539.0,
     "extended": {
-     "session": "AFTER_MARKET",
-     "price": 422.9,
-     "pct": -0.39,
-     "change": -1.64,
-     "as_of": "2026-11-27T20:00:00-05:00",
+     "session": "PRE_MARKET",
+     "price": 436.04,
+     "pct": 2.71,
+     "change": 11.5,
+     "as_of": "2026-11-30T06:48:54-05:00",
      "volume": null
     }
    },
@@ -372,11 +436,11 @@
     "volume": 17091992.0,
     "market_value": 1490995552034.0,
     "extended": {
-     "session": "AFTER_MARKET",
-     "price": 311.67,
-     "pct": -0.21,
-     "change": -0.67,
-     "as_of": "2026-11-27T20:00:00-05:00",
+     "session": "PRE_MARKET",
+     "price": 320.18,
+     "pct": 2.51,
+     "change": 7.84,
+     "as_of": "2026-11-30T06:49:46-05:00",
      "volume": null
     }
    },
@@ -395,11 +459,11 @@
     "volume": 26904909.0,
     "market_value": 828700453795.0,
     "extended": {
-     "session": "AFTER_MARKET",
-     "price": 645.66,
-     "pct": -0.2,
-     "change": -1.29,
-     "as_of": "2026-11-27T20:00:00-05:00",
+     "session": "PRE_MARKET",
+     "price": 675.79,
+     "pct": 4.46,
+     "change": 28.84,
+     "as_of": "2026-11-30T06:50:22-05:00",
      "volume": null
     }
    }
@@ -414,7 +478,7 @@
     "url": "https://markets.newyorkfed.org/api/rates/unsecured/effr/last/1.json",
     "status": "ok",
     "stale": false,
-    "checked_at": "2026-11-30T11:12:49+09:00"
+    "checked_at": "2026-11-30T20:50:33+09:00"
    },
    "KR": {
     "rate": 3.25,
@@ -423,11 +487,11 @@
     "url": "https://www.bok.or.kr/portal/singl/baseRate/list.do?dataSeCd=01&menuNo=200643",
     "status": "ok",
     "stale": false,
-    "checked_at": "2026-11-30T11:12:49+09:00"
+    "checked_at": "2026-11-30T20:50:33+09:00"
    }
   },
   "session": {
-   "kr": "OPEN",
+   "kr": "CLOSE",
    "us": "CLOSE"
   },
   "errors": []
@@ -435,33 +499,49 @@
  "stocks": {
   "005930": {
    "name": "삼성전자",
-   "price": 184200.0,
+   "price": 191100.0,
    "prev_close": 179100.0,
-   "change": 5100.0,
-   "pct": 2.85,
+   "change": 12000.0,
+   "pct": 6.7,
    "currency": "KRW",
-   "market_status": "OPEN",
-   "as_of": "2026-11-30T11:12:44.284433+09:00",
-   "high": 186900.0,
+   "market_status": "CLOSE",
+   "as_of": "2026-11-30T20:00:00+09:00",
+   "high": 191700.0,
    "low": 181200.0,
    "open": 182500.0,
-   "volume": 7030230.0,
-   "market_value": 1076884519593600.0
+   "volume": 22969968.0,
+   "market_value": 1117223841988800.0,
+   "extended": {
+    "session": "AFTER_MARKET",
+    "price": 191100.0,
+    "pct": 6.7,
+    "change": 12000.0,
+    "as_of": "2026-11-30T20:00:00.000000+09:00",
+    "volume": 11320952.0
+   }
   },
   "000660": {
    "name": "SK하이닉스",
-   "price": 1182000.0,
+   "price": 1249000.0,
    "prev_close": 1110000.0,
-   "change": 72000.0,
-   "pct": 6.49,
+   "change": 139000.0,
+   "pct": 12.52,
    "currency": "KRW",
-   "market_status": "OPEN",
-   "as_of": "2026-11-30T11:12:44.284448+09:00",
-   "high": 1201000.0,
+   "market_status": "CLOSE",
+   "as_of": "2026-11-30T20:00:00+09:00",
+   "high": 1250000.0,
    "low": 1153000.0,
    "open": 1165000.0,
-   "volume": 1946038.0,
-   "market_value": 835436527926000.0
+   "volume": 6352079.0,
+   "market_value": 882792067157000.0,
+   "extended": {
+    "session": "AFTER_MARKET",
+    "price": 1249000.0,
+    "pct": 12.52,
+    "change": 139000.0,
+    "as_of": "2026-11-30T20:00:00.000000+09:00",
+    "volume": 2610684.0
+   }
   },
   "012450": {
    "name": "한화에어로스페이스",
@@ -470,103 +550,151 @@
    "change": 13000.0,
    "pct": 1.96,
    "currency": "KRW",
-   "market_status": "OPEN",
-   "as_of": "2026-11-30T11:12:44.284457+09:00",
-   "high": 681000.0,
+   "market_status": "CLOSE",
+   "as_of": "2026-11-30T20:00:00+09:00",
+   "high": 683000.0,
    "low": 660000.0,
    "open": 664000.0,
-   "volume": 39990.0,
-   "market_value": 34856859076000.0
+   "volume": 158754.0,
+   "market_value": 34856859076000.0,
+   "extended": {
+    "session": "AFTER_MARKET",
+    "price": 676000.0,
+    "pct": 1.96,
+    "change": 13000.0,
+    "as_of": "2026-11-30T20:00:00.000000+09:00",
+    "volume": 29418.0
+   }
   },
   "005380": {
    "name": "현대차",
-   "price": 277500.0,
+   "price": 281000.0,
    "prev_close": 269000.0,
-   "change": 8500.0,
-   "pct": 3.16,
+   "change": 12000.0,
+   "pct": 4.46,
    "currency": "KRW",
-   "market_status": "OPEN",
-   "as_of": "2026-11-30T11:12:44.284466+09:00",
+   "market_status": "CLOSE",
+   "as_of": "2026-11-30T20:00:00+09:00",
    "high": 282500.0,
    "low": 273500.0,
    "open": 273500.0,
-   "volume": 189133.0,
-   "market_value": 56461951530000.0
+   "volume": 711294.0,
+   "market_value": 57174084252000.0,
+   "extended": {
+    "session": "AFTER_MARKET",
+    "price": 281000.0,
+    "pct": 4.46,
+    "change": 12000.0,
+    "as_of": "2026-11-30T20:00:00.000000+09:00",
+    "volume": 321261.0
+   }
   },
   "035420": {
    "name": "NAVER",
-   "price": 161200.0,
+   "price": 164400.0,
    "prev_close": 163400.0,
-   "change": -2200.0,
-   "pct": -1.35,
+   "change": 1000.0,
+   "pct": 0.61,
    "currency": "KRW",
-   "market_status": "OPEN",
-   "as_of": "2026-11-30T11:12:44.284477+09:00",
+   "market_status": "CLOSE",
+   "as_of": "2026-11-30T20:00:00+09:00",
    "high": 165000.0,
    "low": 161100.0,
    "open": 164100.0,
-   "volume": 256950.0,
-   "market_value": 25580018614800.0
+   "volume": 1132017.0,
+   "market_value": 26087810547600.0,
+   "extended": {
+    "session": "AFTER_MARKET",
+    "price": 164400.0,
+    "pct": 0.61,
+    "change": 1000.0,
+    "as_of": "2026-11-30T20:00:00.000000+09:00",
+    "volume": 438994.0
+   }
   },
   "042700": {
    "name": "한미반도체",
-   "price": 161500.0,
+   "price": 168400.0,
    "prev_close": 161200.0,
-   "change": 300.0,
-   "pct": 0.19,
+   "change": 7200.0,
+   "pct": 4.47,
    "currency": "KRW",
-   "market_status": "OPEN",
-   "as_of": "2026-11-30T11:12:44.284486+09:00",
-   "high": 165400.0,
+   "market_status": "CLOSE",
+   "as_of": "2026-11-30T20:00:00+09:00",
+   "high": 168600.0,
    "low": 160700.0,
    "open": 163200.0,
-   "volume": 363811.0,
-   "market_value": 15392920300000.0
+   "volume": 896604.0,
+   "market_value": 16050574480000.0,
+   "extended": {
+    "session": "AFTER_MARKET",
+    "price": 168500.0,
+    "pct": 4.53,
+    "change": 7300.0,
+    "as_of": "2026-11-30T20:00:00.000000+09:00",
+    "volume": 502351.0
+   }
   },
   "034020": {
    "name": "두산에너빌리티",
-   "price": 46100.0,
+   "price": 47200.0,
    "prev_close": 43900.0,
-   "change": 2200.0,
-   "pct": 5.01,
+   "change": 3300.0,
+   "pct": 7.52,
    "currency": "KRW",
-   "market_status": "OPEN",
-   "as_of": "2026-11-30T11:12:44.284495+09:00",
-   "high": 46400.0,
+   "market_status": "CLOSE",
+   "as_of": "2026-11-30T20:00:00+09:00",
+   "high": 47400.0,
    "low": 45100.0,
    "open": 45650.0,
-   "volume": 935452.0,
-   "market_value": 29529868830600.0
+   "volume": 3514735.0,
+   "market_value": 30234486091200.0,
+   "extended": {
+    "session": "AFTER_MARKET",
+    "price": 47200.0,
+    "pct": 7.52,
+    "change": 3300.0,
+    "as_of": "2026-11-30T20:00:00.000000+09:00",
+    "volume": 2876099.0
+   }
   },
   "035720": {
    "name": "카카오",
-   "price": 30725.0,
+   "price": 31450.0,
    "prev_close": 31050.0,
-   "change": -325.0,
-   "pct": -1.05,
+   "change": 400.0,
+   "pct": 1.29,
    "currency": "KRW",
-   "market_status": "OPEN",
-   "as_of": "2026-11-30T11:12:44.284505+09:00",
+   "market_status": "CLOSE",
+   "as_of": "2026-11-30T20:00:00+09:00",
    "high": 32100.0,
    "low": 30700.0,
    "open": 31400.0,
-   "volume": 582638.0,
-   "market_value": 13611190669750.0
+   "volume": 1869392.0,
+   "market_value": 13932366039500.0
   },
   "068270": {
    "name": "셀트리온",
-   "price": 220500.0,
+   "price": 222000.0,
    "prev_close": 221000.0,
-   "change": -500.0,
-   "pct": -0.23,
+   "change": 1000.0,
+   "pct": 0.45,
    "currency": "KRW",
-   "market_status": "OPEN",
-   "as_of": "2026-11-30T11:12:44.284515+09:00",
-   "high": 222500.0,
+   "market_status": "CLOSE",
+   "as_of": "2026-11-30T20:00:00+09:00",
+   "high": 223000.0,
    "low": 217000.0,
    "open": 220500.0,
-   "volume": 197601.0,
-   "market_value": 51184486174500.0
+   "volume": 622164.0,
+   "market_value": 51532679958000.0,
+   "extended": {
+    "session": "AFTER_MARKET",
+    "price": 222000.0,
+    "pct": 0.45,
+    "change": 1000.0,
+    "as_of": "2026-11-30T20:00:00.000000+09:00",
+    "volume": 244255.0
+   }
   },
   "NVDA": {
    "name": "엔비디아",
@@ -583,11 +711,11 @@
    "volume": 185759641.0,
    "market_value": 3626809000000.0,
    "extended": {
-    "session": "AFTER_MARKET",
-    "price": 149.8,
-    "pct": -0.46,
-    "change": -0.69,
-    "as_of": "2026-11-27T20:00:00-05:00",
+    "session": "PRE_MARKET",
+    "price": 148.93,
+    "pct": -1.04,
+    "change": -1.56,
+    "as_of": "2026-11-30T06:50:27-05:00",
     "volume": null
    }
   },
@@ -606,11 +734,11 @@
    "volume": 26634592.0,
    "market_value": 1581103178400.0,
    "extended": {
-    "session": "AFTER_MARKET",
-    "price": 398.85,
-    "pct": -0.29,
-    "change": -1.15,
-    "as_of": "2026-11-27T20:00:00-05:00",
+    "session": "PRE_MARKET",
+    "price": 408.79,
+    "pct": 2.2,
+    "change": 8.79,
+    "as_of": "2026-11-30T06:49:56-05:00",
     "volume": null
    }
   },
@@ -629,11 +757,11 @@
    "volume": 22683910.0,
    "market_value": 5210368534280.0,
    "extended": {
-    "session": "AFTER_MARKET",
-    "price": 359.29,
-    "pct": 0.21,
-    "change": 0.75,
-    "as_of": "2026-11-27T20:00:00-05:00",
+    "session": "PRE_MARKET",
+    "price": 357.49,
+    "pct": -0.29,
+    "change": -1.05,
+    "as_of": "2026-11-30T06:50:15-05:00",
     "volume": null
    }
   },
@@ -650,13 +778,13 @@
    "low": 398.59,
    "open": 420.27,
    "volume": 22329180.0,
-   "market_value": 696282641540.0,
+   "market_value": 696282641539.0,
    "extended": {
-    "session": "AFTER_MARKET",
-    "price": 422.9,
-    "pct": -0.39,
-    "change": -1.64,
-    "as_of": "2026-11-27T20:00:00-05:00",
+    "session": "PRE_MARKET",
+    "price": 436.04,
+    "pct": 2.71,
+    "change": 11.5,
+    "as_of": "2026-11-30T06:48:54-05:00",
     "volume": null
    }
   },
@@ -675,11 +803,11 @@
    "volume": 17091992.0,
    "market_value": 1490995552034.0,
    "extended": {
-    "session": "AFTER_MARKET",
-    "price": 311.67,
-    "pct": -0.21,
-    "change": -0.67,
-    "as_of": "2026-11-27T20:00:00-05:00",
+    "session": "PRE_MARKET",
+    "price": 320.18,
+    "pct": 2.51,
+    "change": 7.84,
+    "as_of": "2026-11-30T06:49:46-05:00",
     "volume": null
    }
   },
@@ -698,17 +826,17 @@
    "volume": 26904909.0,
    "market_value": 828700453795.0,
    "extended": {
-    "session": "AFTER_MARKET",
-    "price": 645.66,
-    "pct": -0.2,
-    "change": -1.29,
-    "as_of": "2026-11-27T20:00:00-05:00",
+    "session": "PRE_MARKET",
+    "price": 675.79,
+    "pct": 4.46,
+    "change": 28.84,
+    "as_of": "2026-11-30T06:50:22-05:00",
     "volume": null
    }
   }
  },
  "briefing": {
-  "headline": "미국 증시 마감: 다우 50,774.94 (+1.18%), 나스닥 24,129.50 (+2.31%), S&P500 7,297.49 (+1.60%), SOX 9,186.71 (+4.69%) / 코스피 5,077.86 (+3.30%), 코스닥 729.95 (+2.96%)",
+  "headline": "미국 증시 마감: 다우 50,774.94 (+1.18%), 나스닥 24,129.50 (+2.31%), S&P500 7,297.49 (+1.60%), SOX 9,186.71 (+4.69%) / 코스피 5,221.17 (+6.21%), 코스닥 736.55 (+3.89%)",
   "checkpoints": [
    {
     "title": "반도체·기술주 흐름",
@@ -720,34 +848,34 @@
    },
    {
     "title": "금리·환율",
-    "detail": "미 10년물 4.941% (+0.75bp), 미 2년물 4.710%, 원/달러 1,338.30원 (+0.06%)."
+    "detail": "미 10년물 4.923% (-1.05bp), 미 2년물 4.716%, 원/달러 1,329.20원 (-0.62%)."
    },
    {
     "title": "국내 증시",
-    "detail": "국내 추적 종목 낙폭 최대는 NAVER -1.35%."
+    "detail": "국내 추적 종목 낙폭 최대는 셀트리온 +0.45%, 장전 시간외 삼성전자 +6.70%, SK하이닉스 +12.52%, 한화에어로스페이스 +1.96%."
    }
   ],
   "sector_news": [
    {
     "tag": "반도체",
-    "text": "中 AI 반도체 숨통 조이는 美…TSMC·삼성·엔비디아까지 규제 파장",
+    "text": "EU, 美 '매치법' 추진에 반발…\"유럽 기업에 과도한 개입 말라\"",
     "date": "2026-11-30",
-    "source": "테크월드",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1Yk94SEYtd2dpc1NnY1NmN3F2d0V0eGZIOElEMWdXQzQ4VWpLaEt2RXZUd3hqQlc0YkhNNXhXVnNkWlA0OWVhTk5QQU0xVVlYcjltYV9vQjI5Mm5kOHMtSDRETlVTeWhw?oc=5"
+    "source": "뉴스1",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1fU05HNXl1SU02UEpOQktZcGExMERiT3RQT3hVR3BtZUE2dld2ZkFOU2NDN09DSnVRU3BJSlRDX0wzSUxwWnNvSzdyMDMwWlRaYmlj?oc=5"
    },
    {
     "tag": "국내증시",
-    "text": "코스피 3%대 급등…외국인 매수에 5000선 회복",
+    "text": "‘증안펀드 효과’ 코스피 5200선 회복⋯ 외국인 2조8000억 쓸어 담았다",
     "date": "2026-11-30",
-    "source": "애드뉴스인천",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9US0VKNzFLckpjMFJmaEswMHNNbnFsWTJ0UEZHeFdxc3VHV2U3Q09veHpJbXZZTjVyRnF4VGZnX1QwTG5hR2w4OEozV09TUVp1R2xDY2E0eDEyTUxNUnE5ZE1Cb2FOejdiSFA4?oc=5"
+    "source": "국민일보",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Iemw0Y3lVNFNucHliNk1SMUx6aG9oUGdyaWtPUk9ZdFZleFNKV2ZNVGtWaDlfLTVnb2lWLVNtZ21uYXJ5QmIzbXhfRzJFQU01N0dKTkVqZWw?oc=5"
    },
    {
     "tag": "AI",
-    "text": "이재명 “강원, 대한민국 AI 산업 새 거점”…동해 GS 데이터센터 착공, 최대 120조원 규모",
+    "text": "‘강릉 AI 데이터센터 유치 성공’... 우상호 강원지사, 공직선거법 위반 혐의 송치",
     "date": "2026-11-30",
-    "source": "창업일보",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40SnR6X3VqZGhGUWRBaEpiWlNyNkpBYUxfTG5va0loazBhZFVYdUNoVmMxNHhuNXJMQzBRSjg0N3NJcVRzbnlDdVkxWFBQekZXcThreWl3TzJ1QlI3Sy1GeUR0b0VPTWIz?oc=5"
+    "source": "조선일보",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUmNaNmVOcUFES0k5ZUpfRmpFaG9mTG93YlhtTXZXY3RMM1IzZEdWYWs3aDBZYzdpTmJwVC1zaTR5ZzVPTHBqR0xNbW1weHpQYW55ZHZHUXllbkNtNHFhNXppQi1IZHNkOUFJUHpRd0liZmIxa2NmX1ZPR215bW5hZEtaSkRsZw?oc=5"
    }
   ]
  }
