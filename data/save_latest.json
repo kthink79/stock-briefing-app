@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "source": "SAVE(세이브티커) saveticker.com",
- "fetched_at": "2026-11-30T08:37:00+09:00",
+ "fetched_at": "2026-11-30T21:37:50+09:00",
  "fetched_via": "browser-session",
  "interests": {
   "keywords": [
@@ -17,23 +17,633 @@
    "NVDA"
   ]
  },
- "count": 39,
+ "count": 40,
  "news": [
   {
    "keyword": "",
-   "title": "[칼럼] OPEC+, 존재하지 않는 석유 시장을 어떻게 다룰지 합의 실패: 러셀",
+   "title": "[귀금속] 금값 상승세지만 금리 베팅으로 3개월 연속 하락할 전망",
    "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_eqM3mYdXO9kx",
+   "url": "https://www.saveticker.com/news/news_OtajZ2hiqeRe",
    "date": "2026-11-30",
-   "time": "08:28",
-   "published_at": "2026-11-30T08:28:17+09:00",
+   "time": "21:21",
+   "published_at": "2026-11-30T21:21:32+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [
+    "시황/분석"
+   ],
+   "view_count": 65,
+   "summary": "유럽 시장 거래 세션 관련 수정 현물 금, 이달 5.7% 하락 위험 선호가 강했던 한 주에 주식 반등 셰린 샌스 11월 30일 (...",
+   "keywords": [],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "엔비디아",
+   "title": "커세어·엔비디아, 기업용 XR·AI 서버 분야 협력",
+   "source": "SAVE PICK",
+   "url": "https://www.saveticker.com/news/news_JMAZlbIwBWPo",
+   "date": "2026-11-30",
+   "time": "21:07",
+   "published_at": "2026-11-30T21:07:27+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "속보"
+   ],
+   "view_count": 1781,
+   "summary": "커세어는 엔비디아와 기업용 확장현실(XR) 및 AI 하드웨어 분야에서 협력한다고 발표함 - 양사는 엔비디아의 RTX PRO 서버 기반 XR ...",
+   "keywords": [
+    "엔비디아"
+   ],
+   "companies": [
+    "NVDA"
+   ],
+   "is_top_story": false
+  },
+  {
+   "keyword": "엔비디아",
+   "title": "커세어와 엔비디아, 엔터프라이즈 XR 및 AI 제공 협약 발표",
+   "source": "financial-juice",
+   "url": "https://www.saveticker.com/news/news_Qd7lr7UyDvPb",
+   "date": "2026-11-30",
+   "time": "21:01",
+   "published_at": "2026-11-30T21:01:10+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [
+    "속보"
+   ],
+   "view_count": 258,
+   "summary": "",
+   "keywords": [
+    "엔비디아"
+   ],
+   "companies": [
+    "NVDA"
+   ],
+   "is_top_story": false
+  },
+  {
+   "keyword": "엔비디아",
+   "title": "[분석] 구인: 상사에게 맞설 의지가 있는 엔비디아 컴플라이언스 책임자",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_0rRp1ojpH4vA",
+   "date": "2026-11-30",
+   "time": "21:00",
+   "published_at": "2026-11-30T21:00:16+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [
+    "시황/분석"
+   ],
+   "view_count": 164,
+   "summary": "임명될 인사는 젠슨 황과 이사회에 충분히 맞설 수 있을 만큼 독립적이어야 한다고 전문가들은 말한다 정치적 감시와 법적 책임 위험이 후보자들을...",
+   "keywords": [
+    "엔비디아"
+   ],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "",
+   "title": "[모닝브리핑 미주] 스페인이 우파로 기운다",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_lulUSonMdeoE",
+   "date": "2026-11-30",
+   "time": "20:37",
+   "published_at": "2026-11-30T20:37:36+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [
+    "시황/분석"
+   ],
+   "view_count": 64,
+   "summary": "여기에 표현된 의견은 로이터 칼럼니스트인 저자의 의견이다. 마이크 돌런 11월 30일 (로이터) - 긴 연휴 주말을 보내고 많은 미국인이...",
+   "keywords": [],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "트럼프",
+   "title": "[2보] 유럽에서 극우의 부상이 파장을 일으키는 가운데 스페인 보수파 선거 승리",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_xcMj-Pxchps5",
+   "date": "2026-11-30",
+   "time": "20:26",
+   "published_at": "2026-11-30T20:26:11+09:00",
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 51,
-   "summary": "여기에 표현된 견해는 로이터 칼럼니스트인 필자의 견해다. 클라이드 러셀 호주 론서스턴, 11월 30일 (로이터) - OPEC+는 아직 존...",
+   "view_count": 58,
+   "summary": "국민당 선거 승리, 복스와 연립정부 구성 예상 유럽 우파 정당 지도자들, 국민당과 복스에 축하 트럼프 대통령, 사회당 총리 산체스의 패배...",
+   "keywords": [
+    "트럼프"
+   ],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "",
+   "title": "[로이터 뉴스 스케줄] 그리니치 표준시 오전 11시/미 동부시간 오전 6시",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_RKLn0so8s2zX",
+   "date": "2026-11-30",
+   "time": "20:06",
+   "published_at": "2026-11-30T20:06:32+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [
+    "종합"
+   ],
+   "view_count": 46,
+   "summary": "로이터 텍스트 서비스의 주요 뉴스와 향후 취재 계획을 그리니치표준시 오전 11시/미 동부시간 오전 6시 기준으로 전한다. 뉴스와 행사 전체 일정...",
    "keywords": [],
    "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "미국 이란 전쟁",
+   "title": "토이플레이션? 미국 연말연시 쇼핑객들, 장난감 가격의 드문 상승에 직면",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_HxxIlq-in_US",
+   "date": "2026-11-30",
+   "time": "20:00",
+   "published_at": "2026-11-30T20:00:39+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [],
+   "view_count": 61,
+   "summary": "올해 들어 장난감 가격 13.2% 상승…전체 물가 상승률의 3배 1990년대 이후 거의 매년 가격 하락…자료에 나타나 이란 전쟁에 따른 ...",
+   "keywords": [
+    "미국 이란 전쟁"
+   ],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "",
+   "title": "[단독] 미국의 영향력 확대에 대한 우려가 커지는 가운데 루비오, 외교관들에게 미국 데이터 접근법 옹호 지시",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_P3-2B8enRJXN",
+   "date": "2026-11-30",
+   "time": "20:00",
+   "published_at": "2026-11-30T20:00:27+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [],
+   "view_count": 72,
+   "summary": "루비오, 상대국 외교관들과의 대화에서 미국 클라우드법 옹호하라고 외교관들에게 지시 메모에 따르면 프랑스와 유럽 관리들은 미국 기업을 배제하기...",
+   "keywords": [],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "미국 이란 전쟁",
+   "title": "트럼프, 이스라엘의 이란 추가 공격에 반대…공격 승인 부인",
+   "source": "Axios",
+   "url": "https://www.saveticker.com/news/news_mvZ8qj7Yu1sl",
+   "date": "2026-11-30",
+   "time": "19:45",
+   "published_at": "2026-11-30T19:45:27+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "속보"
+   ],
+   "view_count": 14576,
+   "summary": "트럼프 대통령은 일요일 저녁(현지시간) Axios와의 인터뷰에서 이스라엘에 명확한 권한을 갖춘 안정적인 새 정부가 들어서기 전까지는 이란에 대한...",
+   "keywords": [
+    "미국 이란 전쟁",
+    "트럼프"
+   ],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "",
+   "title": "[미국증시] 변동성 큰 흐름 이후 AI 거래가 안정되면서 월가 선물 상승",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_vKxak_qWwCQk",
+   "date": "2026-11-30",
+   "time": "19:33",
+   "published_at": "2026-11-30T19:33:12+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [
+    "종합"
+   ],
+   "view_count": 240,
+   "summary": "미국, 영국 및 유럽 주식시장에 관한 로이터 라이브 블로그를 보려면 LIVE/를 클릭하거나 뉴스 창에 LIVE/를 입력하십시오. 선물 상승:...",
+   "keywords": [],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "트럼프",
+   "title": "금일 백악관 일정",
+   "source": "SAVE PICK",
+   "url": "https://www.saveticker.com/news/news_HAcPBGMTwOK5",
+   "date": "2026-11-30",
+   "time": "19:14",
+   "published_at": "2026-11-30T19:14:56+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "정보"
+   ],
+   "view_count": 4576,
+   "summary": "26년 12월 01일 (화) - 한국시간 06:30 - 미국 - 트럼프 대통령 '서명식' (비공개)",
+   "keywords": [
+    "트럼프"
+   ],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "",
+   "title": "암호화폐 주요 소식 [11/28 00시~11/30 19시]",
+   "source": "코인니스",
+   "url": "https://www.saveticker.com/news/news_cBlMIpzcuFO0",
+   "date": "2026-11-30",
+   "time": "19:11",
+   "published_at": "2026-11-30T19:11:25+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "암호화폐"
+   ],
+   "view_count": 3667,
+   "summary": "- 지난 금요일 ETH 현물 ETF 약 6927만 달러 순유출 - 지난 금요일 BTC 현물 ETF 약 3.89억 달러 순유출 - 바이낸스, 12...",
+   "keywords": [],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "엔비디아",
+   "title": "[글로벌] 위험 부담이 큰 한 주에 주식 반등, 엔비디아 다시 주목받아",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_8cRmz08Tp4Zw",
+   "date": "2026-11-30",
+   "time": "19:06",
+   "published_at": "2026-11-30T19:06:21+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [
+    "종합"
+   ],
+   "view_count": 199,
+   "summary": "MSCI 전세계 지수는 월요일 0.5% 상승했지만 11월에는 3.5% 하락할 전망이다 엔비디아 CEO 젠슨 황은 목요일 상원 은행위원회 청문...",
+   "keywords": [
+    "엔비디아"
+   ],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "트럼프",
+   "title": "유럽 전역에 반향을 일으키는 극우 급부상 속 스페인 보수파 선거 승리",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_92UTGAfFDhdM",
+   "date": "2026-11-30",
+   "time": "19:05",
+   "published_at": "2026-11-30T19:05:23+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [],
+   "view_count": 59,
+   "summary": "인민당 선거 승리, 복스와 연립정부 구성할 것으로 예상 유럽 우파 정당 지도자들, 국민당과 복스에 축하 인사 트럼프 대통령, 사회당 총리...",
+   "keywords": [
+    "트럼프"
+   ],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "",
+   "title": "[분석] 베이징이 주가 하락을 걱정하기 시작하는 이유",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_PuXmtoMTeB0_",
+   "date": "2026-11-30",
+   "time": "18:16",
+   "published_at": "2026-11-30T18:16:30+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [
+    "시황/분석"
+   ],
+   "view_count": 318,
+   "summary": "주가 하락에 중국, 시장 매도세 진정에 나서 매도 압력, 자산관리 상품과 채권으로 확산 투자자들 “신호만이 아니라 경기부양책 필요” ...",
+   "keywords": [],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "엔비디아",
+   "title": "모건스탠리, 반도체 최선호주 엔비디아에서 브로드컴으로 교체",
+   "source": "SAVE PICK",
+   "url": "https://www.saveticker.com/news/news_-9OW4_RxE6g1",
+   "date": "2026-11-30",
+   "time": "17:56",
+   "published_at": "2026-11-30T17:56:09+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "분석"
+   ],
+   "view_count": 11254,
+   "summary": "모건스탠리의 조셉 무어 등 애널리스트들은 보고서에서 단기 데이터센터 업황은 견조하지만 미 주 정부의 건설 속도 조절과 까다로운 BIS 허가 요...",
+   "keywords": [
+    "엔비디아"
+   ],
+   "companies": [
+    "AVGO",
+    "NVDA",
+    "MU"
+   ],
+   "is_top_story": false
+  },
+  {
+   "keyword": "엔비디아",
+   "title": "젠슨 황, 이번 주 미 의회 출석…첨단칩 중국 밀반출 의혹 검증대",
+   "source": "블룸버그",
+   "url": "https://www.saveticker.com/news/news_6y8l5DHA76dd",
+   "date": "2026-11-30",
+   "time": "17:46",
+   "published_at": "2026-11-30T17:46:23+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "정보"
+   ],
+   "view_count": 10533,
+   "summary": "젠슨 황 엔비디아 CEO와 팀 테터 법무총괄이 화요일부터 미국 상·하원 위원회에 총 세 차례 출석해 첨단 반도체의 중국 밀반출 의혹과 황 CEO...",
+   "keywords": [
+    "엔비디아"
+   ],
+   "companies": [
+    "NVDA"
+   ],
+   "is_top_story": true
+  },
+  {
+   "keyword": "",
+   "title": "[2보] 중국, 미국산 대두 약 100만 톤 매입…트레이더들 전언",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_YJhGf_1F-pmS",
+   "date": "2026-11-30",
+   "time": "17:43",
+   "published_at": "2026-11-30T17:43:13+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [],
+   "view_count": 100,
+   "summary": "전면 재작성; 세부 내용과 맥락 추가 엘라 차오·나빈 투크랄 베이징/싱가포르, 11월 30일 (로이터) - 중국이 지난주 미국산 대두 약...",
+   "keywords": [],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "엔비디아",
+   "title": "(카더라) 젠슨 황, 미 의회 브리핑에 워싱턴 GTC 공개 행사 불참 전망",
+   "source": "월스트리트저널",
+   "url": "https://www.saveticker.com/news/news_AigL7VZOt6jP",
+   "date": "2026-11-30",
+   "time": "17:37",
+   "published_at": "2026-11-30T17:37:11+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "정보"
+   ],
+   "view_count": 8418,
+   "summary": "월스트리트저널(WSJ)은 소식통을 인용해 최근 복귀한 젠슨 황 엔비디아 CEO가 이번 주 워싱턴 GTC의 공개 행사에 모습을 드러내지 않을 전...",
+   "keywords": [
+    "엔비디아"
+   ],
+   "companies": [
+    "NVDA"
+   ],
+   "is_top_story": false
+  },
+  {
+   "keyword": "엔비디아",
+   "title": "[수정] 엔비디아가 지원하는 영국 양자 스타트업 리버레인, 자금 조달 후 기업가치 12억 달러 평가",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_Yff6gY0YaT2W",
+   "date": "2026-11-30",
+   "time": "17:32",
+   "published_at": "2026-11-30T17:32:27+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [],
+   "view_count": 224,
+   "summary": "제목과 첫 문단의 오탈자를 수정하기 위해 기사를 다시 송고 런던, 11월 30일 (로이터) - 오류 수정 전문 영국 양자컴퓨팅 스타트업 리버...",
+   "keywords": [
+    "엔비디아"
+   ],
+   "companies": [
+    "NVDA"
+   ],
+   "is_top_story": false
+  },
+  {
+   "keyword": "",
+   "title": "테이크 파이브: 기억에 남을 12월",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_w81eeKv0vQbh",
+   "date": "2026-11-30",
+   "time": "17:25",
+   "published_at": "2026-11-30T17:25:13+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [],
+   "view_count": 187,
+   "summary": "주말 상황을 반영해 금요일 기사 중 스페인 관련 3절과 OPEC+ 관련 5절 업데이트 11월 27일(로이터) - 2026년 마지막 달이 다가...",
+   "keywords": [],
+   "companies": [
+    "NVDA"
+   ],
+   "is_top_story": false
+  },
+  {
+   "keyword": "",
+   "title": "(카더라) SK하이닉스, 미국 오하이오주 D램 공장 12월 착공 추진",
+   "source": "매일경제",
+   "url": "https://www.saveticker.com/news/news_38z_3kq8rdnM",
+   "date": "2026-11-30",
+   "time": "17:23",
+   "published_at": "2026-11-30T17:23:37+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "정보"
+   ],
+   "view_count": 15108,
+   "summary": "매일경제는 업계 관계자들을 인용해 SK하이닉스가 인텔이 조성 중인 미국 오하이오주 반도체 단지에 오는 12월 D램 공장을 착공하는 방안을 추진하...",
+   "keywords": [],
+   "companies": [
+    "000660"
+   ],
+   "is_top_story": true
+  },
+  {
+   "keyword": "",
+   "title": "SK하이닉스, 12월 미국 DRAM 팹 건설 시작 추진 - Maeil",
+   "source": "financial-juice",
+   "url": "https://www.saveticker.com/news/news_OILOrKyzzP2K",
+   "date": "2026-11-30",
+   "time": "17:18",
+   "published_at": "2026-11-30T17:18:10+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [
+    "속보"
+   ],
+   "view_count": 1150,
+   "summary": "",
+   "keywords": [],
+   "companies": [
+    "000660"
+   ],
+   "is_top_story": false
+  },
+  {
+   "keyword": "",
+   "title": "AI·내수주 강세에 일본 닛케이 2주 만의 최고치로 마감",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_1KDPZkhXye1-",
+   "date": "2026-11-30",
+   "time": "16:27",
+   "published_at": "2026-11-30T16:27:13+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [],
+   "view_count": 187,
+   "summary": "종가 반영해 업데이트 준코 후지타 기자 도쿄, 11월 30일 (로이터) - 일본 닛케이 .N225 지수는 월요일 2주 만의 최고치로 마감...",
+   "keywords": [],
+   "companies": [
+    "NVDA"
+   ],
+   "is_top_story": false
+  },
+  {
+   "keyword": "",
+   "title": "[칼럼] 당신의 채권 펀드가 AI 붐에 크게 베팅하고 있다: 알타프 카삼",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_IIALHnFQSXN6",
+   "date": "2026-11-30",
+   "time": "16:00",
+   "published_at": "2026-11-30T16:00:12+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [],
+   "view_count": 283,
+   "summary": "여기에 표현된 견해는 Reference Portfolio Partners의 창립자이자 투자 컨설턴트이며 State Street Investmen...",
+   "keywords": [],
+   "companies": [
+    "NVDA"
+   ],
+   "is_top_story": false
+  },
+  {
+   "keyword": "",
+   "title": "식물성 기름-다롄 올레인유와 원유 가격 약세에 팜유 하락",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_qPQN1uMOAzpW",
+   "date": "2026-11-30",
+   "time": "12:02",
+   "published_at": "2026-11-30T12:02:13+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [],
+   "view_count": 100,
+   "summary": "드위 쿠르니아와티 기자 자카르타, 11월 30일 (로이터) - 말레이시아 팜유 선물은 지난주 2.13% 주간 상승을 기록한 뒤 월요일 다롄 ...",
+   "keywords": [],
+   "companies": [
+    "NVDA"
+   ],
+   "is_top_story": false
+  },
+  {
+   "keyword": "",
+   "title": "AI주와 내수주가 랠리를 펼치면서 일본 닛케이 상승",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_8wqmx2bHSRu8",
+   "date": "2026-11-30",
+   "time": "11:54",
+   "published_at": "2026-11-30T11:54:20+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [],
+   "view_count": 227,
+   "summary": "후지타 준코 기자 도쿄, 11월 30일 (로이터) - 일본 닛케이 .N225 지수는 월요일 상승했다. AI 관련주가 지난주 말 월가의 상승세...",
+   "keywords": [],
+   "companies": [
+    "NVDA"
+   ],
+   "is_top_story": false
+  },
+  {
+   "keyword": "엔비디아",
+   "title": "[3보] 대만 기가바이트, 중국에 있는 것으로 보도된 금지된 엔비디아 칩의 경로를 말레이시아 고객까지 추적",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_zxZ1JucJZ6eG",
+   "date": "2026-11-30",
+   "time": "11:43",
+   "published_at": "2026-11-30T11:43:18+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [],
+   "view_count": 446,
+   "summary": "기가바이트, 상하이의 앨리스 황 연계 시설에 들어간 서버가 말레이시아 고객에게 공급된 경위를 추적 로이터, 앞서 기가바이트 계열사를 메가스피...",
+   "keywords": [
+    "엔비디아"
+   ],
+   "companies": [
+    "NVDA"
+   ],
+   "is_top_story": false
+  },
+  {
+   "keyword": "",
+   "title": "[4보] 시장 급락 후 한국, 주식시장 안정화 펀드 규모 확대 예정",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_z2UUtsHxmFSp",
+   "date": "2026-11-30",
+   "time": "11:36",
+   "published_at": "2026-11-30T11:36:22+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [],
+   "view_count": 645,
+   "summary": "업데이트 3-한국, 시장 급락 후 주식시장 안정화 기금 규모 확대… 4~5문단 회의 세부 내용, 9~10문단 및 13~14문단 애널리스트 발언 ...",
+   "keywords": [],
+   "companies": [
+    "005930",
+    "000660"
+   ],
+   "is_top_story": false
+  },
+  {
+   "keyword": "엔비디아",
+   "title": "대만 기가바이트, 앨리스 황을 엔비디아 CEO에게 소개하지 않았다고 밝혀",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_MsK8stGYbQ8R",
+   "date": "2026-11-30",
+   "time": "09:32",
+   "published_at": "2026-11-30T09:32:16+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [],
+   "view_count": 582,
+   "summary": "대만 신베이, 11월 30일 (로이터) - 대만 컴퓨터 하드웨어 제조업체 기가바이트 테크놀로지(2376.TW)는 월요일, 젠슨 황 엔비디아(NV...",
+   "keywords": [
+    "엔비디아"
+   ],
+   "companies": [
+    "NVDA"
+   ],
    "is_top_story": false
   },
   {
@@ -49,29 +659,12 @@
    "labels": [
     "정보"
    ],
-   "view_count": 4437,
+   "view_count": 12095,
    "summary": "아마존은 그동안 AWS 데이터센터를 통해 임대 방식으로만 제공해 온 자체 AI 반도체를 외부 기업에 직접 판매하기로 했으며, 월요일 열리는 ...",
    "keywords": [],
    "companies": [
     "NVDA"
    ],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "마이크로칩, 데이터센터 솔루션 사업부(DCS)를 독립 사업체로 분리할 의향 발표하고 2026년 12월 분기 매출 전망 상향",
-   "source": "globenewswire",
-   "url": "https://www.saveticker.com/news/news_3m8PzGUPpRIG",
-   "date": "2026-11-30",
-   "time": "06:15",
-   "published_at": "2026-11-30T06:15:00+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [],
-   "view_count": 362,
-   "summary": "애리조나주 챈들러, 2026년 11월 29일 (글로브 뉴스와이어) -- (NASDAQ: MCHP) - 스마트하고 연결되며 안전한 임베디드 제어 ...",
-   "keywords": [],
-   "companies": [],
    "is_top_story": false
   },
   {
@@ -87,7 +680,7 @@
    "labels": [
     "정보"
    ],
-   "view_count": 12680,
+   "view_count": 13941,
    "summary": "케빈 해싯 백악관 경제고문은 CNN 인터뷰에서 엔비디아 사안과 관련해 메가스피드의 블랙리스트 등재가 고의로 지연된 것이 아니며, 문제가 제기되자...",
    "keywords": [
     "엔비디아"
@@ -95,63 +688,6 @@
    "companies": [
     "NVDA"
    ],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "[주간전망] 변동성 큰 주식시장, 다음 시험대로 고용 데이터와 금리 전망에 직면",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_lfse4a98MuQO",
-   "date": "2026-11-29",
-   "time": "23:01",
-   "published_at": "2026-11-29T23:01:09+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [
-    "시황/분석"
-   ],
-   "view_count": 707,
-   "summary": "문구 변경 없이 기사 반복 11월 비농업 고용보고서, 12월 4일 발표 예정…일자리 9만 개 증가 전망 12월 8~9일 연준 회의 임박…...",
-   "keywords": [],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "[로이터 뉴스 스케줄] 그리니치 표준시 오전 11시/미 동부시간 오전 6시",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_aWbeuRBuEyTe",
-   "date": "2026-11-29",
-   "time": "20:01",
-   "published_at": "2026-11-29T20:01:12+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [
-    "종합"
-   ],
-   "view_count": 263,
-   "summary": "다음은 그리니치 표준시 오전 11시/미 동부시간 오전 6시 기준 로이터 텍스트 서비스의 주요 기사와 예정된 취재 계획이다. 뉴스와 행사 전체 일...",
-   "keywords": [],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "[로이터 뉴스 스케줄] 그리니치 표준시 오전 6시/미 동부시간 오전 2시",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_uo9GBl7sTSnK",
-   "date": "2026-11-29",
-   "time": "16:01",
-   "published_at": "2026-11-29T16:01:10+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [
-    "종합"
-   ],
-   "view_count": 211,
-   "summary": "로이터 텍스트 서비스의 주요 뉴스와 예정된 취재 계획을 그리니치 표준시 오전 6시/미 동부시간 오전 2시 기준으로 전한다. 전체 뉴스 및 행사 ...",
-   "keywords": [],
-   "companies": [],
    "is_top_story": false
   },
   {
@@ -167,7 +703,7 @@
    "labels": [
     "정보"
    ],
-   "view_count": 23884,
+   "view_count": 25269,
    "summary": "로이터는 소식통을 인용해 삼성전자가 지난주 이사회에 휴머노이드 로봇 시제품을 선보였으며, 내년 1월 라스베이거스 CES에서 일반에 공개할 계획이...",
    "keywords": [],
    "companies": [
@@ -187,7 +723,7 @@
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 2734,
+   "view_count": 2776,
    "summary": "진현주 기자 서울, 11월 29일 (로이터) - 메모리 칩과 스마트폰 제조업체인 삼성전자 005930.KS가 새로운 성장 동력을 모색하는 가...",
    "keywords": [],
    "companies": [
@@ -195,80 +731,6 @@
     "TSLA",
     "005380"
    ],
-   "is_top_story": false
-  },
-  {
-   "keyword": "트럼프",
-   "title": "트럼프 일가 WLFI 토큰 50% 폭락…‘후원자’ 저스틴 선, 상폐 촉구",
-   "source": "블룸버그",
-   "url": "https://www.saveticker.com/news/news_vQTCQsvWM4PE",
-   "date": "2026-11-29",
-   "time": "07:33",
-   "published_at": "2026-11-29T07:33:02+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE PICK",
-   "labels": [
-    "암호화폐"
-   ],
-   "view_count": 18879,
-   "summary": "트럼프 일가의 가상자산 사업체인 월드 리버티 파이낸셜이 자체 토큰 가격이 급락하고 스테이블코인의 달러 연동이 일시적으로 깨지면서 다시 혼란을 겪...",
-   "keywords": [
-    "트럼프"
-   ],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "로이터 뉴스 일정 그리니치 표준시 오후 10시/싱가포르 표준시 오전 6시",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_TeKPcbPQ-0Lv",
-   "date": "2026-11-29",
-   "time": "07:01",
-   "published_at": "2026-11-29T07:01:10+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [],
-   "view_count": 164,
-   "summary": "다음은 GMT 오후 10시/SGT 오전 6시 기준 로이터 텍스트 서비스의 주요 뉴스와 향후 취재 계획이다. 뉴스와 행사 전체 일정은 로이터 커넥...",
-   "keywords": [],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "트럼프",
-   "title": "트럼프 대통령이 지지하는 월드 리버티 암호화폐 토큰, 밤사이 약 50% 하락",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_pPj59xAwO4hv",
-   "date": "2026-11-29",
-   "time": "01:41",
-   "published_at": "2026-11-29T01:41:11+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [],
-   "view_count": 1639,
-   "summary": "로빈 레스포트 11월 28일 (로이터) - 트럼프 대통령 가족의 지원을 받는 월드 리버티 파이낸셜의 암호화폐 토큰이 밤사이 가치의 약 50%...",
-   "keywords": [
-    "트럼프"
-   ],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "[5보] 포클랜드 인근 영국의 석유 활동을 중단시키려는 아르헨티나의 시도, 국제 법원에서 기각",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_ZzqX3_Ms0VAz",
-   "date": "2026-11-28",
-   "time": "21:12",
-   "published_at": "2026-11-28T21:12:12+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [],
-   "view_count": 123,
-   "summary": "아르헨티나, 신규 시추를 중단시키기 위한 조치 요청 영국, 판결 환영하며 아르헨티나에 ‘경제적 압박’ 중단 촉구 아르헨티나, 석유 프로젝...",
-   "keywords": [],
-   "companies": [],
    "is_top_story": false
   },
   {
@@ -284,142 +746,11 @@
    "labels": [
     "일정"
    ],
-   "view_count": 22492,
+   "view_count": 28734,
    "summary": "",
    "keywords": [],
    "companies": [],
    "is_top_story": true
-  },
-  {
-   "keyword": "",
-   "title": "머스크 “구글, 스페이스X 컴퓨팅 용량 추가 임차에 관심”",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_tEEpuxM3zAkr",
-   "date": "2026-11-28",
-   "time": "20:32",
-   "published_at": "2026-11-28T20:32:26+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE PICK",
-   "labels": [
-    "정보"
-   ],
-   "view_count": 13416,
-   "summary": "일론 머스크는 구글이 스페이스X의 컴퓨팅 용량을 추가로 임차하는 데 관심을 보이고 있다고 밝힘 - 구글은 이미 스페이스X와 다년간의 클라우드...",
-   "keywords": [],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "이란 최고지도자 고문, 국경 통행 폐쇄 후 이라크에 ‘트럼프 대통령의 도구’가 되지 말라고 경고 - X 게시물",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_bTS-93kYWLHv",
-   "date": "2026-11-28",
-   "time": "20:20",
-   "published_at": "2026-11-28T20:20:16+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [
-    "속보"
-   ],
-   "view_count": 1570,
-   "summary": "",
-   "keywords": [],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "이란 최고지도자의 고문, 국경 통행로 폐쇄 후 이라크에 ‘트럼프 대통령의 도구’가 되지 말라고 경고 - X 게시물",
-   "source": "financial-juice",
-   "url": "https://www.saveticker.com/news/news_KFNVCKLVsL2_",
-   "date": "2026-11-28",
-   "time": "20:20",
-   "published_at": "2026-11-28T20:20:13+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [
-    "속보"
-   ],
-   "view_count": 1144,
-   "summary": "",
-   "keywords": [],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "[수정] [3보] 호주 보수파, 노동당 축출하고 빅토리아주에서 원 네이션 물리쳐",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_aLJA-iT8TGKn",
-   "date": "2026-11-28",
-   "time": "19:47",
-   "published_at": "2026-11-28T19:47:09+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [],
-   "view_count": 144,
-   "summary": "3문단에 빠진 단어 “선출된” 추가 호주 주 노동당 정부, 압도적인 표차로 선거에서 패배 중도우파 연정, 12년 만에 선거 승리 포퓰...",
-   "keywords": [],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "[로이터 뉴스 스케줄] 그리니치 표준시 오후 10시/싱가포르 시간 오전 6시",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_uwL54oS1j40-",
-   "date": "2026-11-28",
-   "time": "07:01",
-   "published_at": "2026-11-28T07:01:15+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [
-    "종합"
-   ],
-   "view_count": 105,
-   "summary": "로이터 뉴스 일정 오후 10시 GMT/오전 6시 SGT 로이터 텍스트 서비스의 주요 기사와 예정된 취재 계획을 오후 10시 GMT/오전 6시 S...",
-   "keywords": [],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "SAVE 마감 리포트｜ 26년 11월 27일 (금) - 텍스트",
-   "source": "SAVE PICK",
-   "url": "https://www.saveticker.com/news/news_vWysz834m9fs",
-   "date": "2026-11-28",
-   "time": "04:43",
-   "published_at": "2026-11-28T04:43:04+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE PICK",
-   "labels": [
-    "종합"
-   ],
-   "view_count": 11886,
-   "summary": "금일 미국 증시는 상승 마감했습니다. 최근 낙폭이 컸던 인공지능(AI) 관련주를 중심으로 저가 매수세가 유입되면서 지수 반등을 이끌었습니다....",
-   "keywords": [],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "[미국증시] 변동성 큰 한 주 동안 타격받았던 AI 주식이 상승하면서 월가 상승 마감",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_5gRxYibxCh4X",
-   "date": "2026-11-28",
-   "time": "03:38",
-   "published_at": "2026-11-28T03:38:24+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [
-    "종합"
-   ],
-   "view_count": 302,
-   "summary": "종가 추가 지수 상승: 다우 1.18%, S&P 1.60%, 나스닥 2.31% AI 관련주와 하이퍼스케일러 상승 금융주 큰 폭 상승,...",
-   "keywords": [],
-   "companies": [],
-   "is_top_story": false
   },
   {
    "keyword": "엔비디아",
@@ -434,7 +765,7 @@
    "labels": [
     "정보"
    ],
-   "view_count": 18615,
+   "view_count": 20753,
    "summary": "엔비디아와 키옥시아가 SSD를 활용해 GPU가 쓸 수 있는 실질 메모리 용량을 늘리고, 고가의 고대역폭메모리(HBM) 의존도를 낮출 수 있는 기...",
    "keywords": [
     "엔비디아",
@@ -445,91 +776,7 @@
     "000660",
     "005930"
    ],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "[6보] 미국 쇼핑객들, 블랙프라이데이 할인 찾기에서 험난한 싸움에 직면",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_LVlPvWpszJ82",
-   "date": "2026-11-27",
-   "time": "22:25",
-   "published_at": "2026-11-27T22:25:26+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [],
-   "view_count": 251,
-   "summary": "생활비 암울한 상황에도 지출하는 것으로 보이는 소비자들 타깃, 콜스와 경쟁업체들, 허리띠 졸라매기 시사 플라스틱을 비롯한 공급망 문제로 ...",
-   "keywords": [],
-   "companies": [
-    "NVDA"
-   ],
-   "is_top_story": false
-  },
-  {
-   "keyword": "엔비디아",
-   "title": "[단신] 앨리스 황과 연관된 중국 현장에서 발견된 엔비디아 블랙웰 칩 - 블룸버그 뉴스",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news__Tdc0IbQx75w",
-   "date": "2026-11-27",
-   "time": "20:54",
-   "published_at": "2026-11-27T20:54:37+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [],
-   "view_count": 1360,
-   "summary": "11월 27일 (로이터) - 앨리스 황과 연계된 중국 시설에 엔비디아 블랙웰 칩 등장 - 블룸버그 뉴스 원문: [https://tinyu...",
-   "keywords": [
-    "엔비디아"
-   ],
-   "companies": [
-    "NVDA"
-   ],
-   "is_top_story": false
-  },
-  {
-   "keyword": "엔비디아",
-   "title": "앨리스 황과 연계된 중국 현장에 등장한 엔비디아 블랙웰 칩 - 블룸버그 뉴스",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_TOFDlzyI4iKS",
-   "date": "2026-11-27",
-   "time": "20:51",
-   "published_at": "2026-11-27T20:51:49+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [
-    "속보"
-   ],
-   "view_count": 1575,
-   "summary": "",
-   "keywords": [
-    "엔비디아"
-   ],
-   "companies": [
-    "NVDA"
-   ],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "중국 기업 두 곳, 상하이 현장에 고급형 NVIDIA Blackwell GPU 설치 $NVDA",
-   "source": "financial-juice",
-   "url": "https://www.saveticker.com/news/news_PiCLwQZIgxI0",
-   "date": "2026-11-27",
-   "time": "20:48",
-   "published_at": "2026-11-27T20:48:09+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [
-    "속보"
-   ],
-   "view_count": 1417,
-   "summary": "",
-   "keywords": [],
-   "companies": [
-    "NVDA"
-   ],
-   "is_top_story": false
+   "is_top_story": true
   },
   {
    "keyword": "엔비디아",
@@ -544,7 +791,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 48040,
+   "view_count": 48909,
    "summary": "블룸버그 통신은 중국 규제당국에 제출된 서류를 인용해, 중국 기업 두 곳이 엔비디아 칩 중국 밀수 의혹으로 미국 조사를 받는 메가스피드의 앨리스...",
    "keywords": [
     "엔비디아"
@@ -553,221 +800,6 @@
     "NVDA"
    ],
    "is_top_story": true
-  },
-  {
-   "keyword": "",
-   "title": "테이크 파이브: 기억할 만한 12월",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_v2r1lET6XIC1",
-   "date": "2026-11-27",
-   "time": "17:41",
-   "published_at": "2026-11-27T17:41:16+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [],
-   "view_count": 339,
-   "summary": "11월 27일 (로이터) - 2026년의 마지막 달이 다가오면서, 주요 중앙은행의 결정부터 상당한 영향을 미칠 수 있는 선거까지 여러 위험 이벤...",
-   "keywords": [],
-   "companies": [
-    "NVDA"
-   ],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "[4보] AI 수요로 대만 경제, 거의 50년 만에 가장 빠른 성장률 기록할 것으로 예상",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_2w21QoJhFVqD",
-   "date": "2026-11-27",
-   "time": "17:15",
-   "published_at": "2026-11-27T17:15:22+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [],
-   "view_count": 406,
-   "summary": "2026년 GDP 추정치 +13.28%, 이전 +11.05% 대비 2026년 CPI 추정치 +2.07%, 이전 +2.07% 대비 2027...",
-   "keywords": [],
-   "companies": [
-    "NVDA",
-    "AAPL"
-   ],
-   "is_top_story": false
-  },
-  {
-   "keyword": "엔비디아",
-   "title": "트럼프 “젠슨 황 복귀, 미국과 전 세계를 위해 잘한 일”",
-   "source": "SAVE PICK",
-   "url": "https://www.saveticker.com/news/news_wg2l1SrjMqwy",
-   "date": "2026-11-27",
-   "time": "16:28",
-   "published_at": "2026-11-27T16:28:17+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE PICK",
-   "labels": [
-    "정보"
-   ],
-   "view_count": 10821,
-   "summary": "트럼프 대통령은 목요일(현지시간) 마러라고에서 기자들과 만나 젠슨 황의 엔비디아 CEO 복귀를 추진한 것이 미국과 전 세계를 위한 일이라고 밝힘...",
-   "keywords": [
-    "엔비디아",
-    "트럼프"
-   ],
-   "companies": [
-    "NVDA"
-   ],
-   "is_top_story": false
-  },
-  {
-   "keyword": "엔비디아",
-   "title": "트럼프 대통령, 수요일 시장이 주가 회복 전 잠시 자신을 ‘우려하게 했다’고 말해",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_okfPejt2OPX4",
-   "date": "2026-11-27",
-   "time": "09:23",
-   "published_at": "2026-11-27T09:23:16+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [],
-   "view_count": 1829,
-   "summary": "플로리다주 팜비치, 11월 26일 (로이터) - 트럼프 대통령은 목요일 시장이 젠슨 황의 엔비디아 NVDA.O 최고경영자(CEO) 복귀를 긍정적...",
-   "keywords": [
-    "엔비디아",
-    "트럼프"
-   ],
-   "companies": [
-    "NVDA"
-   ],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "인플레이션 고통이 타격을 주는 가운데 신중한 소비자들 블랙프라이데이 준비",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_yWKtzFlxfHjm",
-   "date": "2026-11-27",
-   "time": "09:01",
-   "published_at": "2026-11-27T09:01:11+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [],
-   "view_count": 242,
-   "summary": "생활비 부담에 대한 우울감에도 소비하는 것으로 나타난 소비자들 타깃, 콜스와 경쟁업체들, 허리띠 졸라매기 시사 플라스틱을 포함한 공급망 ...",
-   "keywords": [],
-   "companies": [
-    "NVDA"
-   ],
-   "is_top_story": false
-  },
-  {
-   "keyword": "엔비디아",
-   "title": "(카더라) 엔비디아 GPU 판매업체들, 구매사에 ‘중국 기업 임대 배제’ 요구",
-   "source": "CNBC",
-   "url": "https://www.saveticker.com/news/news_H_IKqh_1TO1r",
-   "date": "2026-11-27",
-   "time": "07:54",
-   "published_at": "2026-11-27T07:54:47+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE PICK",
-   "labels": [
-    "정보"
-   ],
-   "view_count": 15708,
-   "summary": "CNBC는 소식통을 인용해, 칩 판매업체들이 네오클라우드 업체들에 컴퓨팅 자원의 일부라도 중국 기업에 임대할 경우 엔비디아 칩을 공급하지 않겠다...",
-   "keywords": [
-    "엔비디아"
-   ],
-   "companies": [
-    "NVDA"
-   ],
-   "is_top_story": false
-  },
-  {
-   "keyword": "엔비디아",
-   "title": "카자흐스탄, 첨단 미국산 칩을 갈망하는 러시아와 AI 협력 강화",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_YbQFayusFExr",
-   "date": "2026-11-27",
-   "time": "03:46",
-   "published_at": "2026-11-27T03:46:22+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [],
-   "view_count": 296,
-   "summary": "러시아, 제재로 AI 개발에 어려움 카자흐스탄 대통령, 10월 엔비디아 황 CEO와 회동 카자흐스탄 은행, 엔비디아 첨단 칩 주문 토...",
-   "keywords": [
-    "엔비디아"
-   ],
-   "companies": [
-    "NVDA"
-   ],
-   "is_top_story": false
-  },
-  {
-   "keyword": "엔비디아",
-   "title": "[단신] 칩 판매업체들, 컴퓨팅 용량 일부라도 중국 기업에 임대될 경우 엔비디아 칩을 공급하지 않겠다고 네오클라우드에 통보 - CNBC",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_t0ryZyfPmNtm",
-   "date": "2026-11-27",
-   "time": "01:14",
-   "published_at": "2026-11-27T01:14:29+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [],
-   "view_count": 588,
-   "summary": "11월 26일 (로이터) - 칩 판매업체들은 컴퓨팅 용량 중 일부라도 중국 기업에 임대될 경우 엔비디아 칩을 공급하지 않겠다고 네오클라우드 ...",
-   "keywords": [
-    "엔비디아"
-   ],
-   "companies": [
-    "NVDA"
-   ],
-   "is_top_story": false
-  },
-  {
-   "keyword": "엔비디아",
-   "title": "칩 판매업체들, 컴퓨팅 용량 일부라도 중국 기업에 임대될 경우 엔비디아 칩을 공급하지 않겠다고 네오클라우드 업체들에 통보 - CNBC. $NVDA",
-   "source": "financial-juice",
-   "url": "https://www.saveticker.com/news/news_x__HuDBdohPN",
-   "date": "2026-11-27",
-   "time": "01:06",
-   "published_at": "2026-11-27T01:06:14+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [
-    "속보"
-   ],
-   "view_count": 948,
-   "summary": "",
-   "keywords": [
-    "엔비디아"
-   ],
-   "companies": [
-    "NVDA"
-   ],
-   "is_top_story": false
-  },
-  {
-   "keyword": "엔비디아",
-   "title": "칩 판매업체들, 컴퓨팅 용량 중 일부라도 중국 기업에 임대될 경우 엔비디아 칩을 공급하지 않겠다고 네오클라우드에 통보 - CNBC",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_4c0qPHs7FFqV",
-   "date": "2026-11-27",
-   "time": "01:05",
-   "published_at": "2026-11-27T01:05:25+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [
-    "속보"
-   ],
-   "view_count": 582,
-   "summary": "",
-   "keywords": [
-    "엔비디아"
-   ],
-   "companies": [
-    "NVDA"
-   ],
-   "is_top_story": false
   },
   {
    "keyword": "",
@@ -782,7 +814,7 @@
    "labels": [
     "정보"
    ],
-   "view_count": 57606,
+   "view_count": 58036,
    "summary": "마이클 버리는 자신의 포트폴리오가 최근 들어 어느 때보다 롱 비중이 높고 숏 비중은 낮은 상태라고 밝힘 - 기술주가 약세를 보이자 나스닥10...",
    "keywords": [],
    "companies": [],
@@ -801,7 +833,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 11819,
+   "view_count": 11934,
    "summary": "제이미슨 그리어 미국 무역대표부(USTR) 대표는 CNBC 인터뷰에서 과잉생산에 대응해 무역법 301조에 따른 표적 관세를 제안했으며, 세율은 ...",
    "keywords": [],
    "companies": [],
@@ -809,6 +841,50 @@
   }
  ],
  "top_stories": [
+  {
+   "keyword": "엔비디아",
+   "title": "젠슨 황, 이번 주 미 의회 출석…첨단칩 중국 밀반출 의혹 검증대",
+   "source": "블룸버그",
+   "url": "https://www.saveticker.com/news/news_6y8l5DHA76dd",
+   "date": "2026-11-30",
+   "time": "17:46",
+   "published_at": "2026-11-30T17:46:23+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "정보"
+   ],
+   "view_count": 10533,
+   "summary": "젠슨 황 엔비디아 CEO와 팀 테터 법무총괄이 화요일부터 미국 상·하원 위원회에 총 세 차례 출석해 첨단 반도체의 중국 밀반출 의혹과 황 CEO...",
+   "keywords": [
+    "엔비디아"
+   ],
+   "companies": [
+    "NVDA"
+   ],
+   "is_top_story": true
+  },
+  {
+   "keyword": "",
+   "title": "(카더라) SK하이닉스, 미국 오하이오주 D램 공장 12월 착공 추진",
+   "source": "매일경제",
+   "url": "https://www.saveticker.com/news/news_38z_3kq8rdnM",
+   "date": "2026-11-30",
+   "time": "17:23",
+   "published_at": "2026-11-30T17:23:37+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "정보"
+   ],
+   "view_count": 15108,
+   "summary": "매일경제는 업계 관계자들을 인용해 SK하이닉스가 인텔이 조성 중인 미국 오하이오주 반도체 단지에 오는 12월 D램 공장을 착공하는 방안을 추진하...",
+   "keywords": [],
+   "companies": [
+    "000660"
+   ],
+   "is_top_story": true
+  },
   {
    "keyword": "",
    "title": "📌2026년 12월 1주 차 주요 일정",
@@ -822,10 +898,36 @@
    "labels": [
     "일정"
    ],
-   "view_count": 22492,
+   "view_count": 28734,
    "summary": "",
    "keywords": [],
    "companies": [],
+   "is_top_story": true
+  },
+  {
+   "keyword": "엔비디아",
+   "title": "엔비디아·키옥시아, SSD 활용한 GPU 메모리 확장 기술 공개",
+   "source": "SAVE PICK",
+   "url": "https://www.saveticker.com/news/news_cBDZmVMY4BY-",
+   "date": "2026-11-28",
+   "time": "00:31",
+   "published_at": "2026-11-28T00:31:20+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "정보"
+   ],
+   "view_count": 20753,
+   "summary": "엔비디아와 키옥시아가 SSD를 활용해 GPU가 쓸 수 있는 실질 메모리 용량을 늘리고, 고가의 고대역폭메모리(HBM) 의존도를 낮출 수 있는 기...",
+   "keywords": [
+    "엔비디아",
+    "HBM"
+   ],
+   "companies": [
+    "NVDA",
+    "000660",
+    "005930"
+   ],
    "is_top_story": true
   },
   {
@@ -841,7 +943,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 48040,
+   "view_count": 48909,
    "summary": "블룸버그 통신은 중국 규제당국에 제출된 서류를 인용해, 중국 기업 두 곳이 엔비디아 칩 중국 밀수 의혹으로 미국 조사를 받는 메가스피드의 앨리스...",
    "keywords": [
     "엔비디아"
@@ -864,7 +966,7 @@
    "labels": [
     "정보"
    ],
-   "view_count": 57606,
+   "view_count": 58036,
    "summary": "마이클 버리는 자신의 포트폴리오가 최근 들어 어느 때보다 롱 비중이 높고 숏 비중은 낮은 상태라고 밝힘 - 기술주가 약세를 보이자 나스닥10...",
    "keywords": [],
    "companies": [],
@@ -883,7 +985,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 11819,
+   "view_count": 11934,
    "summary": "제이미슨 그리어 미국 무역대표부(USTR) 대표는 CNBC 인터뷰에서 과잉생산에 대응해 무역법 301조에 따른 표적 관세를 제안했으며, 세율은 ...",
    "keywords": [],
    "companies": [],
@@ -1340,16 +1442,6 @@
    "datetime": "2026-12-12T03:00:00+09:00",
    "note": "",
    "importance": 2
-  },
-  {
-   "id": "12233",
-   "title": "G20 Summit",
-   "market": "us",
-   "date": "2026-12-14",
-   "time": "00:00",
-   "datetime": "2026-12-14T00:00:00+09:00",
-   "note": "",
-   "importance": 0
   }
  ],
  "endpoints": {

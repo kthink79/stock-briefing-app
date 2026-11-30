@@ -49,7 +49,7 @@
      "labels": [
       "속보"
      ],
-     "view_count": 48040,
+     "view_count": 48909,
      "summary": "블룸버그 통신은 중국 규제당국에 제출된 서류를 인용해, 중국 기업 두 곳이 엔비디아 칩 중국 밀수 의혹으로 미국 조사를 받는 메가스피드의 앨리스...",
      "keywords": [
       "엔비디아"
@@ -116,7 +116,7 @@
      "labels": [
       "정보"
      ],
-     "view_count": 18615,
+     "view_count": 20753,
      "summary": "엔비디아와 키옥시아가 SSD를 활용해 GPU가 쓸 수 있는 실질 메모리 용량을 늘리고, 고가의 고대역폭메모리(HBM) 의존도를 낮출 수 있는 기...",
      "keywords": [
       "엔비디아",
@@ -127,7 +127,7 @@
       "000660",
       "005930"
      ],
-     "is_top_story": false
+     "is_top_story": true
     },
     {
      "keyword": "엔비디아",
@@ -142,7 +142,7 @@
      "labels": [
       "정보"
      ],
-     "view_count": 12680,
+     "view_count": 13941,
      "summary": "케빈 해싯 백악관 경제고문은 CNN 인터뷰에서 엔비디아 사안과 관련해 메가스피드의 블랙리스트 등재가 고의로 지연된 것이 아니며, 문제가 제기되자...",
      "keywords": [
       "엔비디아"
@@ -389,7 +389,7 @@
      "labels": [
       "정보"
      ],
-     "view_count": 18615,
+     "view_count": 20753,
      "summary": "엔비디아와 키옥시아가 SSD를 활용해 GPU가 쓸 수 있는 실질 메모리 용량을 늘리고, 고가의 고대역폭메모리(HBM) 의존도를 낮출 수 있는 기...",
      "keywords": [
       "엔비디아",
@@ -400,7 +400,7 @@
       "000660",
       "005930"
      ],
-     "is_top_story": false
+     "is_top_story": true
     },
     {
      "keyword": "HBM",
@@ -671,6 +671,47 @@
   "미국 이란 전쟁": {
    "query": "이란",
    "articles": [
+    {
+     "keyword": "미국 이란 전쟁",
+     "title": "트럼프, 이스라엘의 이란 추가 공격에 반대…공격 승인 부인",
+     "source": "Axios",
+     "url": "https://www.saveticker.com/news/news_mvZ8qj7Yu1sl",
+     "date": "2026-11-30",
+     "time": "19:45",
+     "published_at": "2026-11-30T19:45:27+09:00",
+     "origin": "SAVE",
+     "badge": "SAVE PICK",
+     "labels": [
+      "속보"
+     ],
+     "view_count": 14576,
+     "summary": "트럼프 대통령은 일요일 저녁(현지시간) Axios와의 인터뷰에서 이스라엘에 명확한 권한을 갖춘 안정적인 새 정부가 들어서기 전까지는 이란에 대한...",
+     "keywords": [
+      "미국 이란 전쟁",
+      "트럼프"
+     ],
+     "companies": [],
+     "is_top_story": false
+    },
+    {
+     "keyword": "미국 이란 전쟁",
+     "title": "토이플레이션? 미국 연말연시 쇼핑객들, 장난감 가격의 드문 상승에 직면",
+     "source": "로이터",
+     "url": "https://www.saveticker.com/news/news_HxxIlq-in_US",
+     "date": "2026-11-30",
+     "time": "20:00",
+     "published_at": "2026-11-30T20:00:39+09:00",
+     "origin": "SAVE",
+     "badge": "SAVE",
+     "labels": [],
+     "view_count": 61,
+     "summary": "올해 들어 장난감 가격 13.2% 상승…전체 물가 상승률의 3배 1990년대 이후 거의 매년 가격 하락…자료에 나타나 이란 전쟁에 따른 ...",
+     "keywords": [
+      "미국 이란 전쟁"
+     ],
+     "companies": [],
+     "is_top_story": false
+    },
     {
      "keyword": "이란",
      "title": "트럼프 \"이스라엘 새 정부 구성 전 이란 공격 안 돼\"…악시오스",
@@ -949,6 +990,47 @@
   "트럼프": {
    "query": "트럼프",
    "articles": [
+    {
+     "keyword": "트럼프",
+     "title": "트럼프, 이스라엘의 이란 추가 공격에 반대…공격 승인 부인",
+     "source": "Axios",
+     "url": "https://www.saveticker.com/news/news_mvZ8qj7Yu1sl",
+     "date": "2026-11-30",
+     "time": "19:45",
+     "published_at": "2026-11-30T19:45:27+09:00",
+     "origin": "SAVE",
+     "badge": "SAVE PICK",
+     "labels": [
+      "속보"
+     ],
+     "view_count": 14576,
+     "summary": "트럼프 대통령은 일요일 저녁(현지시간) Axios와의 인터뷰에서 이스라엘에 명확한 권한을 갖춘 안정적인 새 정부가 들어서기 전까지는 이란에 대한...",
+     "keywords": [
+      "미국 이란 전쟁",
+      "트럼프"
+     ],
+     "companies": [],
+     "is_top_story": false
+    },
+    {
+     "keyword": "트럼프",
+     "title": "[2보] 유럽에서 극우의 부상이 파장을 일으키는 가운데 스페인 보수파 선거 승리",
+     "source": "로이터",
+     "url": "https://www.saveticker.com/news/news_xcMj-Pxchps5",
+     "date": "2026-11-30",
+     "time": "20:26",
+     "published_at": "2026-11-30T20:26:11+09:00",
+     "origin": "SAVE",
+     "badge": "SAVE",
+     "labels": [],
+     "view_count": 58,
+     "summary": "국민당 선거 승리, 복스와 연립정부 구성 예상 유럽 우파 정당 지도자들, 국민당과 복스에 축하 트럼프 대통령, 사회당 총리 산체스의 패배...",
+     "keywords": [
+      "트럼프"
+     ],
+     "companies": [],
+     "is_top_story": false
+    },
     {
      "keyword": "트럼프",
      "title": "트럼프 대통령, 수요일 시장이 주가 회복 전 잠시 자신을 ‘우려하게 했다’고 말해",
@@ -1520,6 +1602,26 @@
    "articles": [
     {
      "keyword": "삼성전자 실적",
+     "title": "[4보] 시장 급락 후 한국, 주식시장 안정화 펀드 규모 확대 예정",
+     "source": "로이터",
+     "url": "https://www.saveticker.com/news/news_z2UUtsHxmFSp",
+     "date": "2026-11-30",
+     "time": "11:36",
+     "published_at": "2026-11-30T11:36:22+09:00",
+     "origin": "SAVE",
+     "badge": "SAVE",
+     "labels": [],
+     "view_count": 645,
+     "summary": "업데이트 3-한국, 시장 급락 후 주식시장 안정화 기금 규모 확대… 4~5문단 회의 세부 내용, 9~10문단 및 13~14문단 애널리스트 발언 ...",
+     "keywords": [],
+     "companies": [
+      "005930",
+      "000660"
+     ],
+     "is_top_story": false
+    },
+    {
+     "keyword": "삼성전자 실적",
      "title": "엔비디아·키옥시아, SSD 활용한 GPU 메모리 확장 기술 공개",
      "source": "SAVE PICK",
      "url": "https://www.saveticker.com/news/news_cBDZmVMY4BY-",
@@ -1531,7 +1633,7 @@
      "labels": [
       "정보"
      ],
-     "view_count": 18615,
+     "view_count": 20753,
      "summary": "엔비디아와 키옥시아가 SSD를 활용해 GPU가 쓸 수 있는 실질 메모리 용량을 늘리고, 고가의 고대역폭메모리(HBM) 의존도를 낮출 수 있는 기...",
      "keywords": [
       "엔비디아",
@@ -1542,7 +1644,7 @@
       "000660",
       "005930"
      ],
-     "is_top_story": false
+     "is_top_story": true
     },
     {
      "keyword": "삼성전자 실적",
@@ -1555,7 +1657,7 @@
      "origin": "SAVE",
      "badge": "SAVE",
      "labels": [],
-     "view_count": 2734,
+     "view_count": 2776,
      "summary": "진현주 기자 서울, 11월 29일 (로이터) - 메모리 칩과 스마트폰 제조업체인 삼성전자 005930.KS가 새로운 성장 동력을 모색하는 가...",
      "keywords": [],
      "companies": [
@@ -1578,7 +1680,7 @@
      "labels": [
       "정보"
      ],
-     "view_count": 23884,
+     "view_count": 25269,
      "summary": "로이터는 소식통을 인용해 삼성전자가 지난주 이사회에 휴머노이드 로봇 시제품을 선보였으며, 내년 1월 라스베이거스 CES에서 일반에 공개할 계획이...",
      "keywords": [],
      "companies": [
@@ -1623,6 +1725,68 @@
    "articles": [
     {
      "keyword": "SK하이닉스 실적",
+     "title": "[4보] 시장 급락 후 한국, 주식시장 안정화 펀드 규모 확대 예정",
+     "source": "로이터",
+     "url": "https://www.saveticker.com/news/news_z2UUtsHxmFSp",
+     "date": "2026-11-30",
+     "time": "11:36",
+     "published_at": "2026-11-30T11:36:22+09:00",
+     "origin": "SAVE",
+     "badge": "SAVE",
+     "labels": [],
+     "view_count": 645,
+     "summary": "업데이트 3-한국, 시장 급락 후 주식시장 안정화 기금 규모 확대… 4~5문단 회의 세부 내용, 9~10문단 및 13~14문단 애널리스트 발언 ...",
+     "keywords": [],
+     "companies": [
+      "005930",
+      "000660"
+     ],
+     "is_top_story": false
+    },
+    {
+     "keyword": "SK하이닉스 실적",
+     "title": "SK하이닉스, 12월 미국 DRAM 팹 건설 시작 추진 - Maeil",
+     "source": "financial-juice",
+     "url": "https://www.saveticker.com/news/news_OILOrKyzzP2K",
+     "date": "2026-11-30",
+     "time": "17:18",
+     "published_at": "2026-11-30T17:18:10+09:00",
+     "origin": "SAVE",
+     "badge": "SAVE",
+     "labels": [
+      "속보"
+     ],
+     "view_count": 1150,
+     "summary": "",
+     "keywords": [],
+     "companies": [
+      "000660"
+     ],
+     "is_top_story": false
+    },
+    {
+     "keyword": "SK하이닉스 실적",
+     "title": "(카더라) SK하이닉스, 미국 오하이오주 D램 공장 12월 착공 추진",
+     "source": "매일경제",
+     "url": "https://www.saveticker.com/news/news_38z_3kq8rdnM",
+     "date": "2026-11-30",
+     "time": "17:23",
+     "published_at": "2026-11-30T17:23:37+09:00",
+     "origin": "SAVE",
+     "badge": "SAVE PICK",
+     "labels": [
+      "정보"
+     ],
+     "view_count": 15108,
+     "summary": "매일경제는 업계 관계자들을 인용해 SK하이닉스가 인텔이 조성 중인 미국 오하이오주 반도체 단지에 오는 12월 D램 공장을 착공하는 방안을 추진하...",
+     "keywords": [],
+     "companies": [
+      "000660"
+     ],
+     "is_top_story": true
+    },
+    {
+     "keyword": "SK하이닉스 실적",
      "title": "엔비디아·키옥시아, SSD 활용한 GPU 메모리 확장 기술 공개",
      "source": "SAVE PICK",
      "url": "https://www.saveticker.com/news/news_cBDZmVMY4BY-",
@@ -1634,7 +1798,7 @@
      "labels": [
       "정보"
      ],
-     "view_count": 18615,
+     "view_count": 20753,
      "summary": "엔비디아와 키옥시아가 SSD를 활용해 GPU가 쓸 수 있는 실질 메모리 용량을 늘리고, 고가의 고대역폭메모리(HBM) 의존도를 낮출 수 있는 기...",
      "keywords": [
       "엔비디아",
@@ -1645,7 +1809,7 @@
       "000660",
       "005930"
      ],
-     "is_top_story": false
+     "is_top_story": true
     },
     {
      "keyword": "SK하이닉스 실적",
@@ -1716,7 +1880,7 @@
      "origin": "SAVE",
      "badge": "SAVE",
      "labels": [],
-     "view_count": 2734,
+     "view_count": 2776,
      "summary": "진현주 기자 서울, 11월 29일 (로이터) - 메모리 칩과 스마트폰 제조업체인 삼성전자 005930.KS가 새로운 성장 동력을 모색하는 가...",
      "keywords": [],
      "companies": [
@@ -2041,7 +2205,7 @@
      "labels": [
       "정보"
      ],
-     "view_count": 18615,
+     "view_count": 20753,
      "summary": "엔비디아와 키옥시아가 SSD를 활용해 GPU가 쓸 수 있는 실질 메모리 용량을 늘리고, 고가의 고대역폭메모리(HBM) 의존도를 낮출 수 있는 기...",
      "keywords": [
       "엔비디아",
@@ -2052,7 +2216,7 @@
       "000660",
       "005930"
      ],
-     "is_top_story": false
+     "is_top_story": true
     },
     {
      "keyword": "엔비디아 실적",
@@ -2067,7 +2231,7 @@
      "labels": [
       "정보"
      ],
-     "view_count": 12680,
+     "view_count": 13941,
      "summary": "케빈 해싯 백악관 경제고문은 CNN 인터뷰에서 엔비디아 사안과 관련해 메가스피드의 블랙리스트 등재가 고의로 지연된 것이 아니며, 문제가 제기되자...",
      "keywords": [
       "엔비디아"
@@ -2090,7 +2254,7 @@
      "labels": [
       "정보"
      ],
-     "view_count": 4437,
+     "view_count": 12095,
      "summary": "아마존은 그동안 AWS 데이터센터를 통해 임대 방식으로만 제공해 온 자체 AI 반도체를 외부 기업에 직접 판매하기로 했으며, 월요일 열리는 ...",
      "keywords": [],
      "companies": [
@@ -2116,7 +2280,7 @@
      "origin": "SAVE",
      "badge": "SAVE",
      "labels": [],
-     "view_count": 2734,
+     "view_count": 2776,
      "summary": "진현주 기자 서울, 11월 29일 (로이터) - 메모리 칩과 스마트폰 제조업체인 삼성전자 005930.KS가 새로운 성장 동력을 모색하는 가...",
      "keywords": [],
      "companies": [
@@ -2139,7 +2303,7 @@
      "labels": [
       "정보"
      ],
-     "view_count": 23884,
+     "view_count": 25269,
      "summary": "로이터는 소식통을 인용해 삼성전자가 지난주 이사회에 휴머노이드 로봇 시제품을 선보였으며, 내년 1월 라스베이거스 CES에서 일반에 공개할 계획이...",
      "keywords": [],
      "companies": [
@@ -2263,6 +2427,31 @@
    "articles": [
     {
      "keyword": "브로드컴 실적",
+     "title": "모건스탠리, 반도체 최선호주 엔비디아에서 브로드컴으로 교체",
+     "source": "SAVE PICK",
+     "url": "https://www.saveticker.com/news/news_-9OW4_RxE6g1",
+     "date": "2026-11-30",
+     "time": "17:56",
+     "published_at": "2026-11-30T17:56:09+09:00",
+     "origin": "SAVE",
+     "badge": "SAVE PICK",
+     "labels": [
+      "분석"
+     ],
+     "view_count": 11254,
+     "summary": "모건스탠리의 조셉 무어 등 애널리스트들은 보고서에서 단기 데이터센터 업황은 견조하지만 미 주 정부의 건설 속도 조절과 까다로운 BIS 허가 요...",
+     "keywords": [
+      "엔비디아"
+     ],
+     "companies": [
+      "AVGO",
+      "NVDA",
+      "MU"
+     ],
+     "is_top_story": false
+    },
+    {
+     "keyword": "브로드컴 실적",
      "title": "브로드컴, 실적 발표 앞두고 주가 반등",
      "source": "데일리바이트(DAILY BYTE)",
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQelpiU1pvOEYtaUpCNFBISGZaWkU2OHJ3bEZZd24zZXhHcjM4a2k3SmNZQnVxR3VVVm0tbHhpS3c2a3J4RXRodENlTlhhT0dpQWVUcjUxQ194YmVTbzRIN18yVy1LczZ1ZGVQX0ZsT0JYY05oSlJ3OW13dDBmRkYtYWI1b1FBSGZlcEdsSmhoejRCVG8?oc=5",
@@ -2322,6 +2511,31 @@
   "MU": {
    "query": "마이크론 테크놀로지 실적",
    "articles": [
+    {
+     "keyword": "마이크론 테크놀로지 실적",
+     "title": "모건스탠리, 반도체 최선호주 엔비디아에서 브로드컴으로 교체",
+     "source": "SAVE PICK",
+     "url": "https://www.saveticker.com/news/news_-9OW4_RxE6g1",
+     "date": "2026-11-30",
+     "time": "17:56",
+     "published_at": "2026-11-30T17:56:09+09:00",
+     "origin": "SAVE",
+     "badge": "SAVE PICK",
+     "labels": [
+      "분석"
+     ],
+     "view_count": 11254,
+     "summary": "모건스탠리의 조셉 무어 등 애널리스트들은 보고서에서 단기 데이터센터 업황은 견조하지만 미 주 정부의 건설 속도 조절과 까다로운 BIS 허가 요...",
+     "keywords": [
+      "엔비디아"
+     ],
+     "companies": [
+      "AVGO",
+      "NVDA",
+      "MU"
+     ],
+     "is_top_story": false
+    },
     {
      "keyword": "마이크론 테크놀로지 실적",
      "title": "AI 거품은 정말 터졌나…마이크론 실적이 던진 반전 신호",
@@ -4879,12 +5093,56 @@
   }
  },
  "save": {
-  "status": "cached",
-  "stale": true,
-  "fetched_at": "2026-11-30T08:37:00+09:00",
+  "status": "live",
+  "stale": false,
+  "fetched_at": "2026-11-30T21:37:50+09:00",
   "fetched_via": "browser-session",
-  "count": 39,
+  "count": 40,
   "top_stories": [
+   {
+    "keyword": "엔비디아",
+    "title": "젠슨 황, 이번 주 미 의회 출석…첨단칩 중국 밀반출 의혹 검증대",
+    "source": "블룸버그",
+    "url": "https://www.saveticker.com/news/news_6y8l5DHA76dd",
+    "date": "2026-11-30",
+    "time": "17:46",
+    "published_at": "2026-11-30T17:46:23+09:00",
+    "origin": "SAVE",
+    "badge": "SAVE PICK",
+    "labels": [
+     "정보"
+    ],
+    "view_count": 10533,
+    "summary": "젠슨 황 엔비디아 CEO와 팀 테터 법무총괄이 화요일부터 미국 상·하원 위원회에 총 세 차례 출석해 첨단 반도체의 중국 밀반출 의혹과 황 CEO...",
+    "keywords": [
+     "엔비디아"
+    ],
+    "companies": [
+     "NVDA"
+    ],
+    "is_top_story": true
+   },
+   {
+    "keyword": "",
+    "title": "(카더라) SK하이닉스, 미국 오하이오주 D램 공장 12월 착공 추진",
+    "source": "매일경제",
+    "url": "https://www.saveticker.com/news/news_38z_3kq8rdnM",
+    "date": "2026-11-30",
+    "time": "17:23",
+    "published_at": "2026-11-30T17:23:37+09:00",
+    "origin": "SAVE",
+    "badge": "SAVE PICK",
+    "labels": [
+     "정보"
+    ],
+    "view_count": 15108,
+    "summary": "매일경제는 업계 관계자들을 인용해 SK하이닉스가 인텔이 조성 중인 미국 오하이오주 반도체 단지에 오는 12월 D램 공장을 착공하는 방안을 추진하...",
+    "keywords": [],
+    "companies": [
+     "000660"
+    ],
+    "is_top_story": true
+   },
    {
     "keyword": "",
     "title": "📌2026년 12월 1주 차 주요 일정",
@@ -4898,10 +5156,36 @@
     "labels": [
      "일정"
     ],
-    "view_count": 22492,
+    "view_count": 28734,
     "summary": "",
     "keywords": [],
     "companies": [],
+    "is_top_story": true
+   },
+   {
+    "keyword": "엔비디아",
+    "title": "엔비디아·키옥시아, SSD 활용한 GPU 메모리 확장 기술 공개",
+    "source": "SAVE PICK",
+    "url": "https://www.saveticker.com/news/news_cBDZmVMY4BY-",
+    "date": "2026-11-28",
+    "time": "00:31",
+    "published_at": "2026-11-28T00:31:20+09:00",
+    "origin": "SAVE",
+    "badge": "SAVE PICK",
+    "labels": [
+     "정보"
+    ],
+    "view_count": 20753,
+    "summary": "엔비디아와 키옥시아가 SSD를 활용해 GPU가 쓸 수 있는 실질 메모리 용량을 늘리고, 고가의 고대역폭메모리(HBM) 의존도를 낮출 수 있는 기...",
+    "keywords": [
+     "엔비디아",
+     "HBM"
+    ],
+    "companies": [
+     "NVDA",
+     "000660",
+     "005930"
+    ],
     "is_top_story": true
    },
    {
@@ -4917,7 +5201,7 @@
     "labels": [
      "속보"
     ],
-    "view_count": 48040,
+    "view_count": 48909,
     "summary": "블룸버그 통신은 중국 규제당국에 제출된 서류를 인용해, 중국 기업 두 곳이 엔비디아 칩 중국 밀수 의혹으로 미국 조사를 받는 메가스피드의 앨리스...",
     "keywords": [
      "엔비디아"
@@ -4940,7 +5224,7 @@
     "labels": [
      "정보"
     ],
-    "view_count": 57606,
+    "view_count": 58036,
     "summary": "마이클 버리는 자신의 포트폴리오가 최근 들어 어느 때보다 롱 비중이 높고 숏 비중은 낮은 상태라고 밝힘 - 기술주가 약세를 보이자 나스닥10...",
     "keywords": [],
     "companies": [],
@@ -4959,7 +5243,7 @@
     "labels": [
      "속보"
     ],
-    "view_count": 11819,
+    "view_count": 11934,
     "summary": "제이미슨 그리어 미국 무역대표부(USTR) 대표는 CNBC 인터뷰에서 과잉생산에 대응해 무역법 301조에 따른 표적 관세를 제안했으며, 세율은 ...",
     "keywords": [],
     "companies": [],
@@ -5416,16 +5700,6 @@
     "datetime": "2026-12-12T03:00:00+09:00",
     "note": "",
     "importance": 2
-   },
-   {
-    "id": "12233",
-    "title": "G20 Summit",
-    "market": "us",
-    "date": "2026-12-14",
-    "time": "00:00",
-    "datetime": "2026-12-14T00:00:00+09:00",
-    "note": "",
-    "importance": 0
    }
   ],
   "interests": {
@@ -5443,12 +5717,10 @@
    ]
   },
   "added": {
-   "keywords": 11,
-   "companies": 1
+   "keywords": 4,
+   "companies": 6
   },
-  "errors": [
-   "SAVE 직접 조회 불가: Cloudflare 봇 차단(Just a moment) — 익명 요청으로는 접근 불가"
-  ],
+  "errors": [],
   "site": "https://www.saveticker.com"
  },
  "filter": {
