@@ -1671,7 +1671,7 @@
      "labels": [
       "정보"
      ],
-     "view_count": 15108,
+     "view_count": 17752,
      "summary": "매일경제는 업계 관계자들을 인용해 SK하이닉스가 인텔이 조성 중인 미국 오하이오주 반도체 단지에 오는 12월 D램 공장을 착공하는 방안을 추진하...",
      "keywords": [],
      "companies": [
@@ -2191,7 +2191,30 @@
   },
   "AMD": {
    "query": "AMD(어드밴스드 마이크로 디바이시스) 실적",
-   "articles": [],
+   "articles": [
+    {
+     "keyword": "AMD(어드밴스드 마이크로 디바이시스) 실적",
+     "title": "스파이 스캔들이 리더십 위기를 촉발한 뒤 의회에서 질문에 직면할 엔비디아의 황",
+     "source": "로이터",
+     "url": "https://www.saveticker.com/news/news_A2ueWbGm7h4X",
+     "date": "2026-12-01",
+     "time": "20:00",
+     "published_at": "2026-12-01T20:00:47+09:00",
+     "origin": "SAVE",
+     "badge": "SAVE",
+     "labels": [],
+     "view_count": 235,
+     "summary": "황, 비공개 녹화 인터뷰에서 질문에 답변 예정 하원 위원회 위원장들, 중국군이 무기 개발에 엔비디아 칩을 사용했는지 답변 요구 황, 12...",
+     "keywords": [
+      "엔비디아"
+     ],
+     "companies": [
+      "NVDA",
+      "AMD"
+     ],
+     "is_top_story": false
+    }
+   ],
    "fetched_at": "2026-12-01T09:25:50+09:00",
    "code": "AMD"
   },
@@ -2275,6 +2298,69 @@
   "MU": {
    "query": "마이크론 테크놀로지 실적",
    "articles": [
+    {
+     "keyword": "마이크론 테크놀로지 실적",
+     "title": "NVIDIA와 파트너들, 미국 제조업 확대하고 일자리 창출하며 미국 노동자에 투자",
+     "source": "globenewswire",
+     "url": "https://www.saveticker.com/news/news_8TJLXjuszrjP",
+     "date": "2026-12-01",
+     "time": "19:00",
+     "published_at": "2026-12-01T19:00:00+09:00",
+     "origin": "SAVE",
+     "badge": "SAVE",
+     "labels": [],
+     "view_count": 75,
+     "summary": "협력 사업은 30만 개 이상의 미국 제조업 일자리를 지원할 수 있는 컴퓨팅 인프라 구축에 기여하며, 더 많은 미국인이 해당 업무를 준비할 수 있...",
+     "keywords": [],
+     "companies": [
+      "NVDA",
+      "MU"
+     ],
+     "is_top_story": false
+    },
+    {
+     "keyword": "마이크론 테크놀로지 실적",
+     "title": "메모리 관련주 급락에 월가 일각선 “저가 매수 기회”",
+     "source": "블룸버그",
+     "url": "https://www.saveticker.com/news/news_wA_wkhfzZnqX",
+     "date": "2026-12-01",
+     "time": "19:22",
+     "published_at": "2026-12-01T19:22:03+09:00",
+     "origin": "SAVE",
+     "badge": "SAVE PICK",
+     "labels": [
+      "분석"
+     ],
+     "view_count": 10458,
+     "summary": "올해 상반기 S&P 500 수익률 상위권에 올랐던 샌디스크·마이크론·웨스턴디지털·씨게이트 등 메모리·스토리지 관련주가 하반기 들어 대규모 AI ...",
+     "keywords": [],
+     "companies": [
+      "MU"
+     ],
+     "is_top_story": false
+    },
+    {
+     "keyword": "마이크론 테크놀로지 실적",
+     "title": "[2보] 엔비디아, 의원들의 CEO에 대한 조사 속 우주 데이터센터용 슈퍼컴퓨터 공개",
+     "source": "로이터",
+     "url": "https://www.saveticker.com/news/news_HZ9SxghZAXYs",
+     "date": "2026-12-01",
+     "time": "20:06",
+     "published_at": "2026-12-01T20:06:24+09:00",
+     "origin": "SAVE",
+     "badge": "SAVE",
+     "labels": [],
+     "view_count": 570,
+     "summary": "카이버 갤럭시의 무게는 약 0.5미터톤이며 엔비디아는 2027년에 발사할 예정이라고 밝혔다 엔비디아, 궤도 데이터센터용 우주 기반 시스템을 ...",
+     "keywords": [
+      "엔비디아"
+     ],
+     "companies": [
+      "NVDA",
+      "MU"
+     ],
+     "is_top_story": false
+    },
     {
      "keyword": "마이크론 테크놀로지 실적",
      "title": "모건스탠리, 반도체 최선호주 엔비디아에서 브로드컴으로 교체",
@@ -4857,12 +4943,97 @@
   }
  },
  "save": {
-  "status": "cached",
-  "stale": true,
-  "fetched_at": "2026-12-01T08:42:08+09:00",
+  "status": "live",
+  "stale": false,
+  "fetched_at": "2026-12-01T21:42:46+09:00",
   "fetched_via": "browser-session",
   "count": 40,
   "top_stories": [
+   {
+    "keyword": "",
+    "title": "아마존, 130억 달러 규모 전환사채 발행 추진",
+    "source": "SAVE PICK",
+    "url": "https://www.saveticker.com/news/news_NDR_r1qXqKvM",
+    "date": "2026-12-01",
+    "time": "21:02",
+    "published_at": "2026-12-01T21:02:33+09:00",
+    "origin": "SAVE",
+    "badge": "SAVE PICK",
+    "labels": [
+     "속보"
+    ],
+    "view_count": 10927,
+    "summary": "아마존은 적격 기관투자자를 대상으로 130억 달러 규모의 2030년 만기 선순위 무담보 전환사채 사모 발행을 추진한다고 발표함 - 최초 인수...",
+    "keywords": [],
+    "companies": [],
+    "is_top_story": true
+   },
+   {
+    "keyword": "엔비디아",
+    "title": "(카더라) 트럼프, 미국 정부의 엔비디아 지분 인수 진지하게 고려",
+    "source": "Semafor",
+    "url": "https://www.saveticker.com/news/news_0lZ1N5rP2QZ_",
+    "date": "2026-12-01",
+    "time": "18:59",
+    "published_at": "2026-12-01T18:59:35+09:00",
+    "origin": "SAVE",
+    "badge": "SAVE PICK",
+    "labels": [
+     "속보"
+    ],
+    "view_count": 27874,
+    "summary": "Semafor는 복수의 관계자를 인용해, 트럼프 대통령이 미국 정부의 엔비디아 지분 확보에 진지한 관심을 보이고 있다고 보도함 - 트럼프 대...",
+    "keywords": [
+     "엔비디아",
+     "트럼프"
+    ],
+    "companies": [
+     "NVDA"
+    ],
+    "is_top_story": true
+   },
+   {
+    "keyword": "엔비디아",
+    "title": "젠슨 황, 미 의회 출석…국가안보·반도체 수출통제 위반 여부 쟁점",
+    "source": "블룸버그",
+    "url": "https://www.saveticker.com/news/news_dUuzhmTwalb0",
+    "date": "2026-12-01",
+    "time": "18:41",
+    "published_at": "2026-12-01T18:41:02+09:00",
+    "origin": "SAVE",
+    "badge": "SAVE PICK",
+    "labels": [
+     "정보"
+    ],
+    "view_count": 10521,
+    "summary": "젠슨 황 엔비디아 CEO가 경영 복귀 일주일여 만인 화요일(현지시간), 상·하원 위원회 지도부의 소환권 행사 경고 이후 미 의회에 출석해 양당 ...",
+    "keywords": [
+     "엔비디아"
+    ],
+    "companies": [
+     "NVDA"
+    ],
+    "is_top_story": true
+   },
+   {
+    "keyword": "",
+    "title": "(카더라) 오픈AI, 몸값 낮추고도 투자 유치 난항…투자자 의구심 확산",
+    "source": "파이낸셜타임스",
+    "url": "https://www.saveticker.com/news/news_6k8b5Bfz0joE",
+    "date": "2026-12-01",
+    "time": "16:32",
+    "published_at": "2026-12-01T16:32:35+09:00",
+    "origin": "SAVE",
+    "badge": "SAVE PICK",
+    "labels": [
+     "정보"
+    ],
+    "view_count": 10987,
+    "summary": "파이낸셜타임스는 복수의 소식통을 인용해, 오픈AI가 목표 기업가치(최소 1조 4,000억→1조 2,500억 달러)와 자금 조달 규모(300억→최...",
+    "keywords": [],
+    "companies": [],
+    "is_top_story": true
+   },
    {
     "keyword": "",
     "title": "앤트로픽, 양자내성암호 관련 연구 결과 공개…현행 보안에는 영향 없어",
@@ -4876,10 +5047,33 @@
     "labels": [
      "속보"
     ],
-    "view_count": 7381,
+    "view_count": 19611,
     "summary": "앤트로픽은 자사 모델 평가와 암호 보안 강화를 위해 미공개 클로드 모델을 활용해 진행한 '격자 기반 암호' 관련 이론 논문 4편을 공개함 -...",
     "keywords": [],
     "companies": [],
+    "is_top_story": true
+   },
+   {
+    "keyword": "엔비디아",
+    "title": "(카더라→오피셜) 미 하원 정보위원회, 젠슨 황 비공개 청문회에서 제외",
+    "source": "폴리티코",
+    "url": "https://www.saveticker.com/news/news_JAmIQjB6AKrr",
+    "date": "2026-12-01",
+    "time": "02:23",
+    "published_at": "2026-12-01T02:23:14+09:00",
+    "origin": "SAVE",
+    "badge": "SAVE PICK",
+    "labels": [
+     "정보"
+    ],
+    "view_count": 11081,
+    "summary": "폴리티코는 소식통 5명을 인용해, 화요일(현지시간) 비공개로 열리는 젠슨 황 엔비디아 CEO의 미 하원 청문회에서 하원 정보위원회 지도부가 제외...",
+    "keywords": [
+     "엔비디아"
+    ],
+    "companies": [
+     "NVDA"
+    ],
     "is_top_story": true
    },
    {
@@ -4895,8 +5089,71 @@
     "labels": [
      "속보"
     ],
-    "view_count": 22186,
+    "view_count": 24003,
     "summary": "앤트로픽의 다리오 아모데이 CEO는 AI 개발을 중단하는 것은 현실적으로 불가능하고 바람직하지도 않지만, 안전성을 확보하려면 개발 속도를 조절해...",
+    "keywords": [],
+    "companies": [],
+    "is_top_story": true
+   },
+   {
+    "keyword": "엔비디아",
+    "title": "젠슨 황, 이번 주 미 의회 출석…첨단칩 중국 밀반출 의혹 검증대",
+    "source": "블룸버그",
+    "url": "https://www.saveticker.com/news/news_6y8l5DHA76dd",
+    "date": "2026-11-30",
+    "time": "17:46",
+    "published_at": "2026-11-30T17:46:23+09:00",
+    "origin": "SAVE",
+    "badge": "SAVE PICK",
+    "labels": [
+     "정보"
+    ],
+    "view_count": 15903,
+    "summary": "젠슨 황 엔비디아 CEO와 팀 테터 법무총괄이 화요일부터 미국 상·하원 위원회에 총 세 차례 출석해 첨단 반도체의 중국 밀반출 의혹과 황 CEO...",
+    "keywords": [
+     "엔비디아"
+    ],
+    "companies": [
+     "NVDA"
+    ],
+    "is_top_story": true
+   },
+   {
+    "keyword": "",
+    "title": "(카더라) SK하이닉스, 미국 오하이오주 D램 공장 12월 착공 추진",
+    "source": "매일경제",
+    "url": "https://www.saveticker.com/news/news_38z_3kq8rdnM",
+    "date": "2026-11-30",
+    "time": "17:23",
+    "published_at": "2026-11-30T17:23:37+09:00",
+    "origin": "SAVE",
+    "badge": "SAVE PICK",
+    "labels": [
+     "정보"
+    ],
+    "view_count": 17752,
+    "summary": "매일경제는 업계 관계자들을 인용해 SK하이닉스가 인텔이 조성 중인 미국 오하이오주 반도체 단지에 오는 12월 D램 공장을 착공하는 방안을 추진하...",
+    "keywords": [],
+    "companies": [
+     "000660"
+    ],
+    "is_top_story": true
+   },
+   {
+    "keyword": "",
+    "title": "📌2026년 12월 1주 차 주요 일정",
+    "source": "SAVE PICK",
+    "url": "https://www.saveticker.com/news/news_VAvt3mr6hg36",
+    "date": "2026-11-28",
+    "time": "20:50",
+    "published_at": "2026-11-28T20:50:47+09:00",
+    "origin": "SAVE",
+    "badge": "SAVE PICK",
+    "labels": [
+     "일정"
+    ],
+    "view_count": 31270,
+    "summary": "",
     "keywords": [],
     "companies": [],
     "is_top_story": true
@@ -5369,12 +5626,10 @@
    ]
   },
   "added": {
-   "keywords": 12,
-   "companies": 0
+   "keywords": 0,
+   "companies": 4
   },
-  "errors": [
-   "SAVE 직접 조회 불가: Cloudflare 봇 차단(Just a moment) — 익명 요청으로는 접근 불가"
-  ],
+  "errors": [],
   "site": "https://www.saveticker.com"
  },
  "filter": {
