@@ -4,7 +4,7 @@ plugins {
 }
 
 /*
- * v3.6: 웹앱(루트)과 APK assets 동기화
+ * v3.7: 웹앱(루트)과 APK assets 동기화
  * 루트의 index.html·app.js·signal-engine.js·dday.js·sw.js 와 data/*.json,
  * data/signal/*.json 을 빌드할 때마다 APK assets(src/main/assets)로 복사한다.
  */
@@ -39,8 +39,8 @@ android {
         applicationId 'com.kthink79.stockbriefing'
         minSdk 26
         targetSdk 34
-        versionCode 36
-        versionName '3.6.0'
+        versionCode 37
+        versionName '3.7.0'
     }
 
     signingConfigs {

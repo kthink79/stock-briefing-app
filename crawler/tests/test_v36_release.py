@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
-"""v3.6 릴리스 가드 — 알림 권한·오프라인 assets·D-Day·신호 알림이 빠지지 않게 고정한다.
+"""릴리스 가드(v3.6 도입 → v3.7 버전 문자열 갱신) — 알림 권한·오프라인 assets·D-Day·신호 알림이
+빠지지 않게 고정한다.
 
 화면 눈으로만 확인하던 항목(권한 요청 코드, 캐시 쿼리, assets 동기화, 서비스 워커)을
 파일 수준에서 검사해 다음 빌드에서 조용히 되돌아가는 것을 막는다.
@@ -57,16 +58,16 @@ class TestGradleAssetsSync(unittest.TestCase):
             self.assertIn(name, gradle, "빌드 때 APK assets 로 복사해야 한다: " + name)
         self.assertIn("include 'signal/h/*.json'", gradle)
         self.assertIn("dependsOn(syncWebApp, syncWebData)", gradle)
-        self.assertIn("versionName '3.6.0'", gradle)
+        self.assertIn("versionName '3.7.0'", gradle)
 
 
 class TestWebCacheAndOffline(unittest.TestCase):
     def test_index_points_to_v36_scripts(self):
         html = read("index.html")
-        self.assertIn("dday.js?v=3.6.0", html)
-        self.assertIn("signal-engine.js?v=3.6.0", html)
-        self.assertIn("app.js?v=3.6.0", html)
-        self.assertIn("v3.6", html)
+        self.assertIn("dday.js?v=3.7.0", html)
+        self.assertIn("signal-engine.js?v=3.7.0", html)
+        self.assertIn("app.js?v=3.7.0", html)
+        self.assertIn("v3.7", html)
 
     def test_service_worker_exists_and_caches_shell_and_data(self):
         sw = read("sw.js")
@@ -75,7 +76,7 @@ class TestWebCacheAndOffline(unittest.TestCase):
         self.assertIn("dday.js", sw)
         self.assertIn("DATA_CACHE", sw)
         self.assertIn(".json", sw, "data/*.json 캐시 규칙이 있어야 한다")
-        self.assertIn("v3.6.0", sw)
+        self.assertIn("v3.7.0", sw)
 
     def test_app_registers_service_worker_only_on_https(self):
         js = read("app.js")
@@ -101,7 +102,7 @@ class TestHomeSummaryAndAlerts(unittest.TestCase):
         html = read("index.html")
         self.assertIn('id="dday-card"', html)
         self.assertIn('id="dday-main"', html)
-        self.assertIn("dday.js?v=3.6.0", html)
+        self.assertIn("dday.js?v=3.7.0", html)
 
     def test_app_renders_dday_and_signal_scan(self):
         js = read("app.js")

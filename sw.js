@@ -1,5 +1,5 @@
 /* ============================================================================
-   Stock Briefing App — Service Worker (v3.6.0)
+   Stock Briefing App — Service Worker (v3.7.0)
    ----------------------------------------------------------------------------
    · 목적 : 웹(GitHub Pages)·모바일 웹앱에서 네트워크가 끊겨도 마지막으로 받은
             화면(셸)과 데이터(JSON)를 그대로 보여 준다.
@@ -8,7 +8,7 @@
             보이므로(2026-11-29 확인), 셸 파일도 네트워크 우선으로 바꿨다.
    · 버전이 바뀌면 이전 캐시는 activate 단계에서 지운다.
    ========================================================================== */
-const VERSION = 'v3.6.0+r2';
+const VERSION = 'v3.7.0';
 const SHELL_CACHE = 'stock-briefing-shell-' + VERSION;
 const DATA_CACHE = 'stock-briefing-data-' + VERSION;
 const SHELL_FILES = ['./', './index.html', './app.js', './signal-engine.js', './dday.js'];

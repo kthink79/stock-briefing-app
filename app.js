@@ -9,7 +9,7 @@
             임의의 가짜 시세·기사로 채우지 않는다.
    ========================================================================== */
 
-const APP_VERSION = 'v3.6 (알림·오프라인·D-Day)';
+const APP_VERSION = 'v3.7 (트레이스 중복 개선)';
 const MARKET_PATH = 'data/market_latest.json';
 const NEWS_PATH = 'data/news_latest.json';
 const REMOTE_BASE = 'https://kthink79.github.io/stock-briefing-app/';
@@ -871,8 +871,67 @@ const DEFAULT_TRACE_KEYWORDS = [
 
 let currentTraces = [];
 
+/* ---------------------------------------------------------------------------
+   제목 정규화 · 하이브리드 중복 판정 (v3.7)
+   ---------------------------------------------------------------------------
+   같은 사건인데도 따로 묶이던 원인은 세 가지였다.
+     ① 말머리·꼬리말 : [이 시각 세계]·[속보]·[단독]·(종합)·[현장영상]
+     ② 한자·약어     : 美 ↔ 미국 ↔ 미, 中 ↔ 중국
+     ③ 어미 차이     : 공격 ↔ 공격하면 ↔ 공격시
+   그래서 2-gram Dice 하나에 기대지 않고 아래 순서로 판정한다.
+     말머리 제거 → 한자·약어 정규화 → 핵심 토큰(어근) 겹침 → 2-gram Dice 결합
+--------------------------------------------------------------------------- */
+const TITLE_BRACKET_RE = /\[[^\]]{0,40}\]|\([^)]{0,40}\)|〈[^〉]{0,40}〉|【[^】]{0,40}】/;
+const TITLE_HANJA_SYNONYMS = { '美': '미국', '中': '중국', '日': '일본', '北': '북한',
+  '英': '영국', '佛': '프랑스', '獨': '독일', '露': '러시아', '韓': '한국' };
+const TITLE_SHORT_SYNONYMS = { '미': '미국', '중': '중국' };
+/* 판정에 힘을 보태지 않는 일반어·기사 양식어(조사가 붙은 형태까지 포함) */
+const TITLE_STOPWORD_STEMS = ['우리', '관련', '영상', '종합', '단독', '속보', '사진', '포토',
+  '기자', '특파원', '현장', '뉴스', '오늘', '내일', '이번', '지금', '다시', '위해', '대해',
+  '대한', '위한', '통해', '따라', '모두', '가운데', '사실상',
+  /* 시황·특징주 기사에 공통으로 깔리는 말 — 종목이 다른 기사를 붙잡지 않게 뺀다 */
+  '특징주', '테마', '매수세', '유입', '급등', '급락', '상승', '하락', '강세', '약세',
+  '보합', '장중', '마감', '개장', '시황', '종목', '종가', '상한가', '하한가'];
+
+function isTitleStopToken(w) {
+  for (let i = 0; i < TITLE_STOPWORD_STEMS.length; i++) {
+    const s = TITLE_STOPWORD_STEMS[i];
+    if (w === s) return true;
+    if (w.indexOf(s) === 0 && w.length <= s.length + 2) return true;
+  }
+  return false;
+}
+
+function stripTitleAffixes(t) {
+  let s = String(t || '');
+  const leading = new RegExp('^\\s*(?:' + TITLE_BRACKET_RE.source + ')\\s*');
+  const trailing = new RegExp('\\s*(?:' + TITLE_BRACKET_RE.source + ')\\s*$');
+  for (let i = 0; i < 4; i++) {
+    const before = s;
+    s = s.replace(leading, '').replace(trailing, '');
+    if (s === before) break;
+  }
+  return s.trim();
+}
+
 function normTitle(t) {
-  return String(t || '').replace(/\[[^\]]{1,12}\]|\([^)]{1,12}\)/g, ' ').replace(/\s+/g, ' ').trim();
+  return stripTitleAffixes(t).replace(/\[[^\]]{1,24}\]|\([^)]{1,24}\)/g, ' ')
+    .replace(/\s+/g, ' ').trim();
+}
+
+/* 비교용 정규화: 말머리 제거 + 한자·약어 동의어 통일 + 구두점 정리 */
+function normalizeTitleText(t) {
+  let s = stripTitleAffixes(t);
+  s = s.replace(/[“”"‘’'「」『』《》<>]/g, ' ');
+  s = s.replace(/[美中日北英佛獨露韓]/g, function (ch) {
+    return ' ' + (TITLE_HANJA_SYNONYMS[ch] || ch) + ' ';
+  });
+  /* 헤드라인에서 홀로 쓰인 국가 약어('美 공격'·'미 공격'·'中 반도체')만 펼친다 */
+  s = s.replace(/(^|[\s(\[{·,./])([미중])(?=$|[\s)\]}\-·,.…‥])/g, function (m, pre, ch) {
+    return pre + (TITLE_SHORT_SYNONYMS[ch] || ch) + ' ';
+  });
+  s = s.replace(/[‥…·ㆍ•|\\/]+/g, ' ');
+  return s.replace(/\s+/g, ' ').trim();
 }
 
 function titleTokens(t) {
@@ -881,6 +940,17 @@ function titleTokens(t) {
     if (w.length >= 2) set[w.toLowerCase()] = true;
   });
   return set;
+}
+
+/* 핵심 토큰(어근·명사) — 3자 이상 단어에 가중치 2, 2자 단어는 1 */
+function titleCoreTokens(t) {
+  const out = {};
+  const norm = normalizeTitleText(t).toLowerCase();
+  (norm.match(/[0-9a-z]+|[가-힣]+/g) || []).forEach(function (w) {
+    if (w.length < 2 || isTitleStopToken(w)) return;
+    out[w] = w.length >= 3 ? 2 : 1;
+  });
+  return out;
 }
 
 function bigramMap(text) {
@@ -892,27 +962,100 @@ function bigramMap(text) {
   return map;
 }
 
-/* 같은 사건을 다룬 기사인지 판단: 부분 포함 + 문자 2-gram Dice 유사도 */
+function charDice(a, b) {
+  if (!a || !b) return 0;
+  const ga = bigramMap(a);
+  const gb = bigramMap(b);
+  let inter = 0;
+  let total = 0;
+  Object.keys(ga).forEach(function (g) { total += ga[g]; if (gb[g]) inter += Math.min(ga[g], gb[g]); });
+  Object.keys(gb).forEach(function (g) { total += gb[g]; });
+  return total ? (2 * inter) / total : 0;
+}
+
+/* 토큰 일치: 같은 단어 / 어근 일치(공격↔공격하면·공격시) / 복합어 포함 / 2-gram */
+function titleTokenMatch(a, b) {
+  if (!a || !b) return false;
+  if (a === b) return true;
+  const short = a.length <= b.length ? a : b;
+  const long = a.length <= b.length ? b : a;
+  if (short.length >= 2 && long.indexOf(short) === 0) return true;
+  if (short.length >= 3 && long.indexOf(short) !== -1) return true;
+  return short.length >= 3 && charDice(a, b) >= 0.75;
+}
+
+function titleOverlap(ta, tb) {
+  const aKeys = Object.keys(ta || {});
+  const bKeys = Object.keys(tb || {});
+  const usedB = {};
+  const shared = [];
+  let weightShared = 0;
+  let weightA = 0;
+  let weightB = 0;
+  aKeys.forEach(function (k) { weightA += ta[k]; });
+  bKeys.forEach(function (k) { weightB += tb[k]; });
+  aKeys.forEach(function (ka) {
+    for (let i = 0; i < bKeys.length; i++) {
+      const kb = bKeys[i];
+      if (usedB[kb]) continue;
+      if (titleTokenMatch(ka, kb)) {
+        usedB[kb] = true;
+        shared.push(ka.length >= kb.length ? ka : kb);
+        weightShared += Math.min(ta[ka], tb[kb]);
+        break;
+      }
+    }
+  });
+  const denom = Math.min(weightA, weightB);
+  return {
+    shared: shared,
+    count: shared.length,
+    longCount: shared.filter(function (w) { return w.length >= 3; }).length,
+    ratioA: weightA ? weightShared / weightA : 0,
+    ratioB: weightB ? weightShared / weightB : 0,
+    ratio: denom ? weightShared / denom : 0
+  };
+}
+
+/* 같은 사건을 다룬 기사인지 판단: 토큰 겹침 + 핵심 키워드 다중 일치 + 2-gram Dice */
 function similarTitles(a, b) {
   if (!a || !b) return false;
-  const ka = normalizeKeyword(a);
-  const kb = normalizeKeyword(b);
+  const na = normalizeTitleText(a);
+  const nb = normalizeTitleText(b);
+  if (!na || !nb) return false;
+  const ka = normalizeKeyword(na);
+  const kb = normalizeKeyword(nb);
   if (!ka || !kb) return false;
   if (ka === kb) return true;
   const shortK = ka.length <= kb.length ? ka : kb;
   const longK = ka.length <= kb.length ? kb : ka;
   if (shortK.length >= 10 && longK.indexOf(shortK) !== -1) return true;
 
-  const ga = bigramMap(ka);
-  const gb = bigramMap(kb);
-  let inter = 0;
-  let total = 0;
-  Object.keys(ga).forEach(function (g) { total += ga[g]; if (gb[g]) inter += Math.min(ga[g], gb[g]); });
-  Object.keys(gb).forEach(function (g) { total += gb[g]; });
-  if (!total) return false;
-  const dice = (2 * inter) / total;
-  const minLen = Math.min(ka.length, kb.length);
-  return minLen < 12 ? dice >= 0.72 : dice >= 0.5;
+  const dice = charDice(ka, kb);
+  const ov = titleOverlap(titleCoreTokens(na), titleCoreTokens(nb));
+  const longShared = ov.longCount;
+
+  /* ① 핵심 키워드 다중 일치 — 같은 사건을 다룬 다른 매체 제목 */
+  if (longShared >= 3 && ov.ratio >= 0.34) return true;
+  if (longShared >= 2 && ov.ratio >= 0.5) return true;
+  if (longShared >= 1 && ov.count >= 2 && ov.ratio >= 0.66) return true;
+  /* ② 어근만 겹치는 짧은 제목 */
+  if (ov.count >= 3 && ov.ratio >= 0.78) return true;
+  /* ③ 문자 2-gram Dice 결합(짧은 제목은 더 엄격) */
+  const diceCut = shortK.length < 16 ? 0.62 : 0.5;
+  if (dice >= diceCut && (longShared >= 1 || ov.ratio >= 0.5)) return true;
+  return false;
+}
+
+/* 클러스터 전체(대표 제목 + 구성 기사 제목 + 누적 토큰)와 비교한다 */
+function clusterMatchesArticle(cluster, art) {
+  if (similarTitles(cluster.title, art.title)) return true;
+  for (let i = 0; i < cluster.items.length; i++) {
+    if (similarTitles(cluster.items[i].title, art.title)) return true;
+  }
+  if (!cluster.tokens) return false;
+  const ov = titleOverlap(titleCoreTokens(art.title), cluster.tokens);
+  return ov.longCount >= 3 && ov.ratioA >= 0.6;
 }
 
 function buildTraceClusters(articles, maxClusters) {
@@ -924,14 +1067,19 @@ function buildTraceClusters(articles, maxClusters) {
   sorted.forEach(function (art) {
     let hit = null;
     for (let i = 0; i < clusters.length; i++) {
-      if (similarTitles(clusters[i].title, art.title)) { hit = clusters[i]; break; }
+      if (clusterMatchesArticle(clusters[i], art)) { hit = clusters[i]; break; }
     }
     if (hit) {
       if (hit.items.length < 4) hit.items.push(art);
       if (hit.sources.indexOf(art.source) === -1) hit.sources.push(art.source);
+      const extra = titleCoreTokens(art.title);
+      Object.keys(extra).forEach(function (k) {
+        if (hit.tokens[k] === undefined || extra[k] > hit.tokens[k]) hit.tokens[k] = extra[k];
+      });
       return;
     }
-    clusters.push({ title: art.title, items: [art], sources: [art.source], url: art.url });
+    clusters.push({ title: art.title, items: [art], sources: [art.source], url: art.url,
+      tokens: titleCoreTokens(art.title) });
   });
   return clusters.slice(0, limit);
 }
