@@ -948,6 +948,25 @@
    "articles": [
     {
      "keyword": "트럼프",
+     "title": "[3보] 트럼프 대통령, 강한 미국 경제에 대해 연준 의장 워시와 대화했다고 밝혀",
+     "source": "로이터",
+     "url": "https://www.saveticker.com/news/news_3hFmkcjch5Kp",
+     "date": "2026-12-04",
+     "time": "06:05",
+     "published_at": "2026-12-04T06:05:23+09:00",
+     "origin": "SAVE",
+     "badge": "SAVE",
+     "labels": [],
+     "view_count": 301,
+     "summary": "업데이트 2-트럼프 대통령, 연준 의장 워시와 강한 미국 경제에 대해 대화했다고 밝혀…연준 논평 거부 추가; 4문단 워싱턴, 12월 3일 (...",
+     "keywords": [
+      "트럼프"
+     ],
+     "companies": [],
+     "is_top_story": false
+    },
+    {
+     "keyword": "트럼프",
      "title": "(카더라) 트럼프, 미국 정부의 엔비디아 지분 인수 진지하게 고려",
      "source": "Semafor",
      "url": "https://www.saveticker.com/news/news_0lZ1N5rP2QZ_",
@@ -959,7 +978,7 @@
      "labels": [
       "속보"
      ],
-     "view_count": 34045,
+     "view_count": 34111,
      "summary": "Semafor는 복수의 관계자를 인용해, 트럼프 대통령이 미국 정부의 엔비디아 지분 확보에 진지한 관심을 보이고 있다고 보도함 - 트럼프 대...",
      "keywords": [
       "엔비디아",
@@ -2182,6 +2201,27 @@
    "articles": [
     {
      "keyword": "테슬라 실적",
+     "title": "[3보] 테슬라와 스페이스X, 아직 대규모 합병에 합의하지 못해",
+     "source": "로이터",
+     "url": "https://www.saveticker.com/news/news_HEVYpUyW19yZ",
+     "date": "2026-12-04",
+     "time": "06:28",
+     "published_at": "2026-12-04T06:28:09+09:00",
+     "origin": "SAVE",
+     "badge": "SAVE",
+     "labels": [],
+     "view_count": 314,
+     "summary": "4항 이사진 재선임 내용과 8항, 9항 전문가 논평 추가 머스크가 스페이스X와의 결합을 지지한 이후 첫 주주 모임 테슬라 의장 “복잡한 ...",
+     "keywords": [],
+     "companies": [
+      "TSLA",
+      "AAPL",
+      "NVDA"
+     ],
+     "is_top_story": false
+    },
+    {
+     "keyword": "테슬라 실적",
      "title": "삼성전자, 첫 휴머노이드 로봇 데뷔 준비에 박차",
      "source": "로이터",
      "url": "https://www.saveticker.com/news/news_8CgGWpm7VhLU",
@@ -2248,6 +2288,27 @@
   "AAPL": {
    "query": "애플 실적",
    "articles": [
+    {
+     "keyword": "애플 실적",
+     "title": "[3보] 테슬라와 스페이스X, 아직 대규모 합병에 합의하지 못해",
+     "source": "로이터",
+     "url": "https://www.saveticker.com/news/news_HEVYpUyW19yZ",
+     "date": "2026-12-04",
+     "time": "06:28",
+     "published_at": "2026-12-04T06:28:09+09:00",
+     "origin": "SAVE",
+     "badge": "SAVE",
+     "labels": [],
+     "view_count": 314,
+     "summary": "4항 이사진 재선임 내용과 8항, 9항 전문가 논평 추가 머스크가 스페이스X와의 결합을 지지한 이후 첫 주주 모임 테슬라 의장 “복잡한 ...",
+     "keywords": [],
+     "companies": [
+      "TSLA",
+      "AAPL",
+      "NVDA"
+     ],
+     "is_top_story": false
+    },
     {
      "keyword": "애플 실적",
      "title": "[4보] AI 수요로 대만 경제, 거의 50년 만에 가장 빠른 성장률 기록할 것으로 예상",
@@ -4989,12 +5050,54 @@
   }
  },
  "save": {
-  "status": "cached",
-  "stale": true,
-  "fetched_at": "2026-12-03T21:41:24+09:00",
+  "status": "live",
+  "stale": false,
+  "fetched_at": "2026-12-04T08:38:10+09:00",
   "fetched_via": "browser-session",
   "count": 40,
   "top_stories": [
+   {
+    "keyword": "",
+    "title": "(카더라) 미 정부의 긴급 암호화 경고, 오픈AI·앤트로픽의 새로운 발견 때문...",
+    "source": "파이낸셜타임스",
+    "url": "https://www.saveticker.com/news/news_JTVbNlSjoQA_",
+    "date": "2026-12-04",
+    "time": "05:13",
+    "published_at": "2026-12-04T05:13:21+09:00",
+    "origin": "SAVE",
+    "badge": "SAVE PICK",
+    "labels": [
+     "속보"
+    ],
+    "view_count": 21510,
+    "summary": "파이낸셜타임스는 복수의 소식통을 인용해 오픈AI와 앤트로픽의 새로운 기술적 발견으로 기존 암호체계가 예상보다 빠르게 AI의 위협에 노출될 수 있...",
+    "keywords": [],
+    "companies": [],
+    "is_top_story": true
+   },
+   {
+    "keyword": "엔비디아",
+    "title": "[종합] 젠슨 황 엔비디아 CEO - 미 상원 은행위원회 청문회",
+    "source": "SAVE PICK",
+    "url": "https://www.saveticker.com/news/news_q9kFwbbIC379",
+    "date": "2026-12-04",
+    "time": "03:23",
+    "published_at": "2026-12-04T03:23:29+09:00",
+    "origin": "SAVE",
+    "badge": "SAVE PICK",
+    "labels": [
+     "속보"
+    ],
+    "view_count": 12805,
+    "summary": "젠슨 황 엔비디아 CEO는 미 상원 은행위원회 공개 청문회에서 자사 칩이 탑재된 컴퓨터가 밀수되고 있다는 점은 인정하면서도, 유출은 공급망 하위...",
+    "keywords": [
+     "엔비디아"
+    ],
+    "companies": [
+     "NVDA"
+    ],
+    "is_top_story": true
+   },
    {
     "keyword": "",
     "title": "미 국가안보국·빅테크, 암호 보안 위협 경고…양자내성암호 조속한 도입 촉구",
@@ -5008,7 +5111,7 @@
     "labels": [
      "정보"
     ],
-    "view_count": 22949,
+    "view_count": 30423,
     "summary": "미 국가안보국(NSA)은 수요일(현지시간) AI 기업들이 정부에 보고한 새로운 발견이 민감한 정보를 보호하는 암호 체계에 중대한 위협이라고 경고...",
     "keywords": [],
     "companies": [],
@@ -5027,12 +5130,14 @@
     "labels": [
      "정보"
     ],
-    "view_count": 13936,
+    "view_count": 15584,
     "summary": "젠슨 황 엔비디아 CEO는 목요일 상원 은행위원회 공개 청문회를 앞두고 제출한 서면 증언에서 고객사 메가스피드가 중국으로 칩을 빼돌리고 있다고 ...",
     "keywords": [
      "엔비디아"
     ],
-    "companies": [],
+    "companies": [
+     "NVDA"
+    ],
     "is_top_story": true
    },
    {
@@ -5048,7 +5153,7 @@
     "labels": [
      "속보"
     ],
-    "view_count": 23950,
+    "view_count": 24493,
     "summary": "젠슨 황 엔비디아 CEO는 워싱턴DC에서 열린 GTC 행사에서 AI 에이전트의 도구 활용을 가속화하는 신규 서버 '베라 RTX 프로'를 소개하고...",
     "keywords": [
      "엔비디아"
@@ -5071,7 +5176,7 @@
     "labels": [
      "정보"
     ],
-    "view_count": 43246,
+    "view_count": 43456,
     "summary": "미 하원 의원들은 화요일(현지시간) 젠슨 황 엔비디아 CEO를 상대로 12시간 가까이 비공개 조사를 진행한 뒤, 황 CEO가 국가안보 우려를 고...",
     "keywords": [
      "엔비디아"
@@ -5094,7 +5199,7 @@
     "labels": [
      "속보"
     ],
-    "view_count": 60791,
+    "view_count": 60931,
     "summary": "버크셔 해서웨이는 워런 버핏 명예회장이 12월 1일(현지시간) 향년 96세로 평온하게 세상을 떠났다고 발표함 - 버핏의 아들이자 이사회 의장...",
     "keywords": [],
     "companies": [],
@@ -5113,7 +5218,7 @@
     "labels": [
      "속보"
     ],
-    "view_count": 39340,
+    "view_count": 39405,
     "summary": "젠슨 황 엔비디아 CEO는 미 의회 청문회를 앞두고 공개된 5쪽 분량의 발언문에서 미국이 글로벌 AI 경쟁에서 반드시 이겨야 한다고 강조하며, ...",
     "keywords": [
      "엔비디아"
@@ -5136,7 +5241,7 @@
     "labels": [
      "속보"
     ],
-    "view_count": 24334,
+    "view_count": 24389,
     "summary": "아마존은 적격 기관투자자를 대상으로 130억 달러 규모의 2030년 만기 선순위 무담보 전환사채 사모 발행을 추진한다고 발표함 - 최초 인수...",
     "keywords": [],
     "companies": [],
@@ -5155,7 +5260,7 @@
     "labels": [
      "속보"
     ],
-    "view_count": 34045,
+    "view_count": 34111,
     "summary": "Semafor는 복수의 관계자를 인용해, 트럼프 대통령이 미국 정부의 엔비디아 지분 확보에 진지한 관심을 보이고 있다고 보도함 - 트럼프 대...",
     "keywords": [
      "엔비디아",
@@ -5168,76 +5273,6 @@
    }
   ],
   "calendar": [
-   {
-    "id": "11944",
-    "title": "신규실업수당청구건수 ★★★",
-    "market": "us",
-    "date": "2026-12-03",
-    "time": "22:30",
-    "datetime": "2026-12-03T22:30:00+09:00",
-    "note": "이전: 189K 예측: 193.0K",
-    "importance": 3
-   },
-   {
-    "id": "11945",
-    "title": "11월 S&P글로벌 합성 PMI ★★",
-    "market": "us",
-    "date": "2026-12-03",
-    "time": "23:45",
-    "datetime": "2026-12-03T23:45:00+09:00",
-    "note": "이전: 55.9 예측: 54.6",
-    "importance": 2
-   },
-   {
-    "id": "11946",
-    "title": "11월 S&P글로벌 서비스업 PMI ★★★",
-    "market": "us",
-    "date": "2026-12-03",
-    "time": "23:45",
-    "datetime": "2026-12-03T23:45:00+09:00",
-    "note": "이전: 56.1 예측: 54.7",
-    "importance": 3
-   },
-   {
-    "id": "11980",
-    "title": "11월 ISM 서비스업 PMI ★★★",
-    "market": "us",
-    "date": "2026-12-04",
-    "time": "00:00",
-    "datetime": "2026-12-04T00:00:00+09:00",
-    "note": "이전: 54.5 예측: 54",
-    "importance": 3
-   },
-   {
-    "id": "11981",
-    "title": "10월 제조업수주 ★★",
-    "market": "us",
-    "date": "2026-12-04",
-    "time": "00:00",
-    "datetime": "2026-12-04T00:00:00+09:00",
-    "note": "이전: 1.8% 예측: 0.5%",
-    "importance": 2
-   },
-   {
-    "id": "12268",
-    "title": "엔비디아 젠슨 황 CEO 상원 청문회 (공개)",
-    "market": "us",
-    "date": "2026-12-04",
-    "time": "00:00",
-    "datetime": "2026-12-04T00:00:00+09:00",
-    "note": "",
-    "importance": 0
-   },
-   {
-    "id": "11984",
-    "title": "EIA 천연가스 재고 ★",
-    "market": "us",
-    "date": "2026-12-04",
-    "time": "00:30",
-    "datetime": "2026-12-04T00:30:00+09:00",
-    "note": "이전: -24Bcf",
-    "importance": 1
-   },
    {
     "id": "11985",
     "title": "11월 비농업 취업자수 ★★★",
@@ -5465,7 +5500,7 @@
     "date": "2026-12-10",
     "time": "22:30",
     "datetime": "2026-12-10T22:30:00+09:00",
-    "note": "",
+    "note": "이전: 181K 예측: 188.0K",
     "importance": 3
    },
    {
@@ -5485,7 +5520,7 @@
     "date": "2026-12-11",
     "time": "00:30",
     "datetime": "2026-12-11T00:30:00+09:00",
-    "note": "",
+    "note": "이전: -24Bcf",
     "importance": 1
    },
    {
@@ -5615,7 +5650,7 @@
     "date": "2026-12-16",
     "time": "23:45",
     "datetime": "2026-12-16T23:45:00+09:00",
-    "note": "예측: 54",
+    "note": "이전: 53.7 예측: 54",
     "importance": 2
    },
    {
@@ -5667,6 +5702,126 @@
     "datetime": "2026-12-17T00:30:00+09:00",
     "note": "",
     "importance": 3
+   },
+   {
+    "id": "12269",
+    "title": "11월 건축허가건수 ★★",
+    "market": "us",
+    "date": "2026-12-17",
+    "time": "22:30",
+    "datetime": "2026-12-17T22:30:00+09:00",
+    "note": "이전: 1.297M",
+    "importance": 2
+   },
+   {
+    "id": "12270",
+    "title": "11월 주택착공건수 ★★",
+    "market": "us",
+    "date": "2026-12-17",
+    "time": "22:30",
+    "datetime": "2026-12-17T22:30:00+09:00",
+    "note": "이전: 1.309M",
+    "importance": 2
+   },
+   {
+    "id": "12271",
+    "title": "11월 수입물가지수 MoM ★",
+    "market": "us",
+    "date": "2026-12-17",
+    "time": "22:30",
+    "datetime": "2026-12-17T22:30:00+09:00",
+    "note": "이전: 1.1%",
+    "importance": 1
+   },
+   {
+    "id": "12272",
+    "title": "신규실업수당청구건수 ★★★",
+    "market": "us",
+    "date": "2026-12-17",
+    "time": "22:30",
+    "datetime": "2026-12-17T22:30:00+09:00",
+    "note": "",
+    "importance": 3
+   },
+   {
+    "id": "12273",
+    "title": "12월 필라델피아연은 제조업지수 ★★★",
+    "market": "us",
+    "date": "2026-12-17",
+    "time": "22:30",
+    "datetime": "2026-12-17T22:30:00+09:00",
+    "note": "이전: 6.3 예측: 18",
+    "importance": 3
+   },
+   {
+    "id": "12274",
+    "title": "11월 건축허가건수 MoM ★★",
+    "market": "us",
+    "date": "2026-12-17",
+    "time": "22:30",
+    "datetime": "2026-12-17T22:30:00+09:00",
+    "note": "이전: -7.2%",
+    "importance": 2
+   },
+   {
+    "id": "12275",
+    "title": "11월 주택착공건수 MoM ★★",
+    "market": "us",
+    "date": "2026-12-17",
+    "time": "22:30",
+    "datetime": "2026-12-17T22:30:00+09:00",
+    "note": "이전: 9.9%",
+    "importance": 2
+   },
+   {
+    "id": "12276",
+    "title": "11월 수입물가지수 YoY ★",
+    "market": "us",
+    "date": "2026-12-17",
+    "time": "22:30",
+    "datetime": "2026-12-17T22:30:00+09:00",
+    "note": "",
+    "importance": 1
+   },
+   {
+    "id": "12277",
+    "title": "11월 잠정주택판매 MoM ★★",
+    "market": "us",
+    "date": "2026-12-18",
+    "time": "00:00",
+    "datetime": "2026-12-18T00:00:00+09:00",
+    "note": "이전: -4.7%",
+    "importance": 2
+   },
+   {
+    "id": "12278",
+    "title": "11월 잠정주택판매 YoY ★★",
+    "market": "us",
+    "date": "2026-12-18",
+    "time": "00:00",
+    "datetime": "2026-12-18T00:00:00+09:00",
+    "note": "이전: -16.7%",
+    "importance": 2
+   },
+   {
+    "id": "12279",
+    "title": "EIA 천연가스 재고 ★",
+    "market": "us",
+    "date": "2026-12-18",
+    "time": "00:30",
+    "datetime": "2026-12-18T00:30:00+09:00",
+    "note": "",
+    "importance": 1
+   },
+   {
+    "id": "12280",
+    "title": "12월 캔자스시티연은 제조업지수 ★",
+    "market": "us",
+    "date": "2026-12-18",
+    "time": "01:00",
+    "datetime": "2026-12-18T01:00:00+09:00",
+    "note": "이전: 23 예측: 4",
+    "importance": 1
    }
   ],
   "interests": {
@@ -5684,12 +5839,10 @@
    ]
   },
   "added": {
-   "keywords": 13,
-   "companies": 1
+   "keywords": 1,
+   "companies": 2
   },
-  "errors": [
-   "SAVE 직접 조회 불가: Cloudflare 봇 차단(Just a moment) — 익명 요청으로는 접근 불가"
-  ],
+  "errors": [],
   "site": "https://www.saveticker.com"
  },
  "filter": {
