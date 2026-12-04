@@ -46,7 +46,7 @@
      "labels": [
       "속보"
      ],
-     "view_count": 272,
+     "view_count": 416,
      "summary": "",
      "keywords": [
       "엔비디아"
@@ -67,7 +67,7 @@
      "origin": "SAVE",
      "badge": "SAVE",
      "labels": [],
-     "view_count": 193,
+     "view_count": 231,
      "summary": "12월 3일 (로이터) - 엔비디아, 일부 직원에게 급락 이후 일회성 주식 보조금 지급 - 블룸버그 뉴스 원문: https://tinyu...",
      "keywords": [
       "엔비디아"
@@ -90,7 +90,7 @@
      "labels": [
       "속보"
      ],
-     "view_count": 645,
+     "view_count": 1005,
      "summary": "",
      "keywords": [
       "엔비디아"
@@ -134,7 +134,7 @@
      "labels": [
       "정보"
      ],
-     "view_count": 4958,
+     "view_count": 11924,
      "summary": "블룸버그 통신은 소식통을 인용해 엔비디아가 최근 주가 급락 이후 일부 직원에게 일회성 특별 양도제한조건부주식(RSU)을 지급하고 있다고 보도함 ...",
      "keywords": [
       "엔비디아"
@@ -368,6 +368,57 @@
   "HBM": {
    "query": "HBM",
    "articles": [
+    {
+     "keyword": "HBM",
+     "title": "(카더라) 삼성전자·하이닉스·마이크론·엔비디아, 2027년까지 차세대 메모리 공급 논의",
+     "source": "한국경제",
+     "url": "https://www.saveticker.com/news/news_6G_15cE4lL7X",
+     "date": "2026-12-04",
+     "time": "02:16",
+     "published_at": "2026-12-04T02:16:04+09:00",
+     "origin": "SAVE",
+     "badge": "SAVE PICK",
+     "labels": [
+      "정보"
+     ],
+     "view_count": 12462,
+     "summary": "한국경제신문은 소식통을 인용해 삼성전자와 SK하이닉스, 마이크론이 엔비디아의 차세대 AI 가속기용 HBM 공급 물량과 가격을 2027년분까지...",
+     "keywords": [
+      "엔비디아",
+      "HBM"
+     ],
+     "companies": [
+      "NVDA",
+      "MU",
+      "000660",
+      "005930"
+     ],
+     "is_top_story": false
+    },
+    {
+     "keyword": "HBM",
+     "title": "인텔, 메모리 3사 HBM 인증 완료…AI 첨단 패키징 시장 본격 공략",
+     "source": "조선일보",
+     "url": "https://www.saveticker.com/news/news_0zJMj14fUuvj",
+     "date": "2026-12-04",
+     "time": "17:55",
+     "published_at": "2026-12-04T17:55:18+09:00",
+     "origin": "SAVE",
+     "badge": "SAVE PICK",
+     "labels": [
+      "정보"
+     ],
+     "view_count": 11714,
+     "summary": "인텔 파운드리가 삼성전자·SK하이닉스·마이크론 등 메모리 3사의 고대역폭메모리(HBM) 인증을 완료하고, 업계에서 일반적으로 사용하는 패키지의 ...",
+     "keywords": [
+      "HBM"
+     ],
+     "companies": [
+      "000660",
+      "MU"
+     ],
+     "is_top_story": false
+    },
     {
      "keyword": "HBM",
      "title": "[검사장비 삼각구도③] 샘씨엔에스, HBM 성장 발판에 새 주주 맞나",
@@ -1658,6 +1709,52 @@
    "articles": [
     {
      "keyword": "SK하이닉스 실적",
+     "title": "인텔, 메모리 3사 HBM 인증 완료…AI 첨단 패키징 시장 본격 공략",
+     "source": "조선일보",
+     "url": "https://www.saveticker.com/news/news_0zJMj14fUuvj",
+     "date": "2026-12-04",
+     "time": "17:55",
+     "published_at": "2026-12-04T17:55:18+09:00",
+     "origin": "SAVE",
+     "badge": "SAVE PICK",
+     "labels": [
+      "정보"
+     ],
+     "view_count": 11714,
+     "summary": "인텔 파운드리가 삼성전자·SK하이닉스·마이크론 등 메모리 3사의 고대역폭메모리(HBM) 인증을 완료하고, 업계에서 일반적으로 사용하는 패키지의 ...",
+     "keywords": [
+      "HBM"
+     ],
+     "companies": [
+      "000660",
+      "MU"
+     ],
+     "is_top_story": false
+    },
+    {
+     "keyword": "SK하이닉스 실적",
+     "title": "키옥시아, 미국 상장을 위한 등록신고서 초안 제출",
+     "source": "SAVE PICK",
+     "url": "https://www.saveticker.com/news/news_xPyIqqJPycUb",
+     "date": "2026-12-04",
+     "time": "19:07",
+     "published_at": "2026-12-04T19:07:03+09:00",
+     "origin": "SAVE",
+     "badge": "SAVE PICK",
+     "labels": [
+      "정보"
+     ],
+     "view_count": 5821,
+     "summary": "일본 메모리 반도체 업체 키옥시아 홀딩스가 미국예탁주식(ADS) 상장을 위한 등록신고서 초안을 제출했다고 밝힘 - 이번 상장을 통해 투자자 ...",
+     "keywords": [],
+     "companies": [
+      "MU",
+      "000660"
+     ],
+     "is_top_story": false
+    },
+    {
+     "keyword": "SK하이닉스 실적",
      "title": "[4보] 시장 급락 후 한국, 주식시장 안정화 펀드 규모 확대 예정",
      "source": "로이터",
      "url": "https://www.saveticker.com/news/news_z2UUtsHxmFSp",
@@ -2156,7 +2253,31 @@
    "articles": [
     {
      "keyword": "테슬라 실적",
-     "title": "[3보] 테슬라와 스페이스X, 아직 대규모 합병에 합의하지 못해",
+     "title": "트럼프 대통령, 미국 반도체 제조 추진의 핵심인 TSMC 애리조나 확장 착공 예정",
+     "source": "로이터",
+     "url": "https://www.saveticker.com/news/news_T9fRF4Jwauiu",
+     "date": "2026-12-04",
+     "time": "20:01",
+     "published_at": "2026-12-04T20:01:16+09:00",
+     "origin": "SAVE",
+     "badge": "SAVE",
+     "labels": [],
+     "view_count": 464,
+     "summary": "TSMC의 피닉스 1~3단계, 직접 일자리 6,000개 창출 애리조나 캠퍼스에 제조 시설과 첨단 패키징 시설 12곳 들어설 예정 고객들이...",
+     "keywords": [
+      "트럼프"
+     ],
+     "companies": [
+      "NVDA",
+      "AMD",
+      "AAPL",
+      "TSLA"
+     ],
+     "is_top_story": false
+    },
+    {
+     "keyword": "테슬라 실적",
+     "title": "[4보] 테슬라와 스페이스X, 아직 대규모 합병에 합의하지 못해",
      "source": "로이터",
      "url": "https://www.saveticker.com/news/news_HEVYpUyW19yZ",
      "date": "2026-12-04",
@@ -2165,8 +2286,8 @@
      "origin": "SAVE",
      "badge": "SAVE",
      "labels": [],
-     "view_count": 314,
-     "summary": "4항 이사진 재선임 내용과 8항, 9항 전문가 논평 추가 머스크가 스페이스X와의 결합을 지지한 이후 첫 주주 모임 테슬라 의장 “복잡한 ...",
+     "view_count": 401,
+     "summary": "머스크·애널리스트 발언, 회사 배경, 8항 및 10~13항 추가 머스크가 스페이스X와의 결합을 지지한 뒤 열린 첫 주주 모임 복잡한 사안...",
      "keywords": [],
      "companies": [
       "TSLA",
@@ -2211,7 +2332,31 @@
    "articles": [
     {
      "keyword": "애플 실적",
-     "title": "[3보] 테슬라와 스페이스X, 아직 대규모 합병에 합의하지 못해",
+     "title": "트럼프 대통령, 미국 반도체 제조 추진의 핵심인 TSMC 애리조나 확장 착공 예정",
+     "source": "로이터",
+     "url": "https://www.saveticker.com/news/news_T9fRF4Jwauiu",
+     "date": "2026-12-04",
+     "time": "20:01",
+     "published_at": "2026-12-04T20:01:16+09:00",
+     "origin": "SAVE",
+     "badge": "SAVE",
+     "labels": [],
+     "view_count": 464,
+     "summary": "TSMC의 피닉스 1~3단계, 직접 일자리 6,000개 창출 애리조나 캠퍼스에 제조 시설과 첨단 패키징 시설 12곳 들어설 예정 고객들이...",
+     "keywords": [
+      "트럼프"
+     ],
+     "companies": [
+      "NVDA",
+      "AMD",
+      "AAPL",
+      "TSLA"
+     ],
+     "is_top_story": false
+    },
+    {
+     "keyword": "애플 실적",
+     "title": "[4보] 테슬라와 스페이스X, 아직 대규모 합병에 합의하지 못해",
      "source": "로이터",
      "url": "https://www.saveticker.com/news/news_HEVYpUyW19yZ",
      "date": "2026-12-04",
@@ -2220,8 +2365,8 @@
      "origin": "SAVE",
      "badge": "SAVE",
      "labels": [],
-     "view_count": 314,
-     "summary": "4항 이사진 재선임 내용과 8항, 9항 전문가 논평 추가 머스크가 스페이스X와의 결합을 지지한 이후 첫 주주 모임 테슬라 의장 “복잡한 ...",
+     "view_count": 401,
+     "summary": "머스크·애널리스트 발언, 회사 배경, 8항 및 10~13항 추가 머스크가 스페이스X와의 결합을 지지한 뒤 열린 첫 주주 모임 복잡한 사안...",
      "keywords": [],
      "companies": [
       "TSLA",
@@ -2259,17 +2404,41 @@
    "articles": [
     {
      "keyword": "AMD(어드밴스드 마이크로 디바이시스) 실적",
-     "title": "엔비디아 변호사, 중국 기술 대기업들이 계획된 칩 판매 가드레일에 대해 미국 정부에 의견을 전달했다고 밝혀",
+     "title": "트럼프 대통령, 미국 반도체 제조 추진의 핵심인 TSMC 애리조나 확장 착공 예정",
      "source": "로이터",
-     "url": "https://www.saveticker.com/news/news_2YGI6JNMqOVy",
-     "date": "2026-12-03",
-     "time": "18:36",
-     "published_at": "2026-12-03T18:36:17+09:00",
+     "url": "https://www.saveticker.com/news/news_T9fRF4Jwauiu",
+     "date": "2026-12-04",
+     "time": "20:01",
+     "published_at": "2026-12-04T20:01:16+09:00",
      "origin": "SAVE",
      "badge": "SAVE",
      "labels": [],
-     "view_count": 489,
-     "summary": "알리바바와 바이트댄스, 결정에 앞서 의견 전달에 관여 상무부, 엔비디아에 의견 요청…엔비디아는 중국 기업들에 의견 구해 상무부가 중국 기...",
+     "view_count": 464,
+     "summary": "TSMC의 피닉스 1~3단계, 직접 일자리 6,000개 창출 애리조나 캠퍼스에 제조 시설과 첨단 패키징 시설 12곳 들어설 예정 고객들이...",
+     "keywords": [
+      "트럼프"
+     ],
+     "companies": [
+      "NVDA",
+      "AMD",
+      "AAPL",
+      "TSLA"
+     ],
+     "is_top_story": false
+    },
+    {
+     "keyword": "AMD(어드밴스드 마이크로 디바이시스) 실적",
+     "title": "[2보] 엔비디아 변호사, 중국 기술 대기업들이 계획된 칩 판매 가드레일에 대해 미국 정부에 의견을 전달했다고 밝혀",
+     "source": "로이터",
+     "url": "https://www.saveticker.com/news/news_FHj2KTkxesWb",
+     "date": "2026-12-04",
+     "time": "12:26",
+     "published_at": "2026-12-04T12:26:21+09:00",
+     "origin": "SAVE",
+     "badge": "SAVE",
+     "labels": [],
+     "view_count": 971,
+     "summary": "알리바바와 바이트댄스, 결정에 앞서 의견 전달 상무부, 엔비디아에 의견 요청…엔비디아는 중국 기업들에 의견 구해 상무부가 중국 기업들의 ...",
      "keywords": [
       "엔비디아"
      ],
@@ -2413,6 +2582,79 @@
   "MU": {
    "query": "마이크론 테크놀로지 실적",
    "articles": [
+    {
+     "keyword": "마이크론 테크놀로지 실적",
+     "title": "(카더라) 삼성전자·하이닉스·마이크론·엔비디아, 2027년까지 차세대 메모리 공급 논의",
+     "source": "한국경제",
+     "url": "https://www.saveticker.com/news/news_6G_15cE4lL7X",
+     "date": "2026-12-04",
+     "time": "02:16",
+     "published_at": "2026-12-04T02:16:04+09:00",
+     "origin": "SAVE",
+     "badge": "SAVE PICK",
+     "labels": [
+      "정보"
+     ],
+     "view_count": 12462,
+     "summary": "한국경제신문은 소식통을 인용해 삼성전자와 SK하이닉스, 마이크론이 엔비디아의 차세대 AI 가속기용 HBM 공급 물량과 가격을 2027년분까지...",
+     "keywords": [
+      "엔비디아",
+      "HBM"
+     ],
+     "companies": [
+      "NVDA",
+      "MU",
+      "000660",
+      "005930"
+     ],
+     "is_top_story": false
+    },
+    {
+     "keyword": "마이크론 테크놀로지 실적",
+     "title": "인텔, 메모리 3사 HBM 인증 완료…AI 첨단 패키징 시장 본격 공략",
+     "source": "조선일보",
+     "url": "https://www.saveticker.com/news/news_0zJMj14fUuvj",
+     "date": "2026-12-04",
+     "time": "17:55",
+     "published_at": "2026-12-04T17:55:18+09:00",
+     "origin": "SAVE",
+     "badge": "SAVE PICK",
+     "labels": [
+      "정보"
+     ],
+     "view_count": 11714,
+     "summary": "인텔 파운드리가 삼성전자·SK하이닉스·마이크론 등 메모리 3사의 고대역폭메모리(HBM) 인증을 완료하고, 업계에서 일반적으로 사용하는 패키지의 ...",
+     "keywords": [
+      "HBM"
+     ],
+     "companies": [
+      "000660",
+      "MU"
+     ],
+     "is_top_story": false
+    },
+    {
+     "keyword": "마이크론 테크놀로지 실적",
+     "title": "키옥시아, 미국 상장을 위한 등록신고서 초안 제출",
+     "source": "SAVE PICK",
+     "url": "https://www.saveticker.com/news/news_xPyIqqJPycUb",
+     "date": "2026-12-04",
+     "time": "19:07",
+     "published_at": "2026-12-04T19:07:03+09:00",
+     "origin": "SAVE",
+     "badge": "SAVE PICK",
+     "labels": [
+      "정보"
+     ],
+     "view_count": 5821,
+     "summary": "일본 메모리 반도체 업체 키옥시아 홀딩스가 미국예탁주식(ADS) 상장을 위한 등록신고서 초안을 제출했다고 밝힘 - 이번 상장을 통해 투자자 ...",
+     "keywords": [],
+     "companies": [
+      "MU",
+      "000660"
+     ],
+     "is_top_story": false
+    },
     {
      "keyword": "마이크론 테크놀로지 실적",
      "title": "골드만삭스, '마이크론' 투자의견 상향 (중립→매수)",
@@ -4971,12 +5213,31 @@
   }
  },
  "save": {
-  "status": "cached",
-  "stale": true,
-  "fetched_at": "2026-12-04T08:38:10+09:00",
+  "status": "live",
+  "stale": false,
+  "fetched_at": "2026-12-04T21:38:20+09:00",
   "fetched_via": "browser-session",
   "count": 40,
   "top_stories": [
+   {
+    "keyword": "",
+    "title": "(카더라) 오픈AI, 매출 성장 정체…내부 목표치 20% 밑돌아",
+    "source": "월스트리트저널",
+    "url": "https://www.saveticker.com/news/news_rd9jtOamo-qX",
+    "date": "2026-12-04",
+    "time": "13:37",
+    "published_at": "2026-12-04T13:37:41+09:00",
+    "origin": "SAVE",
+    "badge": "SAVE PICK",
+    "labels": [
+     "정보"
+    ],
+    "view_count": 46249,
+    "summary": "월스트리트저널은 소식통을 인용해 오픈AI의 매출 성장세가 3분기 말부터 정체되면서 4분기 내부 매출 목표치를 밑돌고 있다고 보도함 - 이는 ...",
+    "keywords": [],
+    "companies": [],
+    "is_top_story": true
+   },
    {
     "keyword": "",
     "title": "(카더라) 미 정부의 긴급 암호화 경고, 오픈AI·앤트로픽의 새로운 발견 때문...",
@@ -4990,7 +5251,7 @@
     "labels": [
      "속보"
     ],
-    "view_count": 21510,
+    "view_count": 39683,
     "summary": "파이낸셜타임스는 복수의 소식통을 인용해 오픈AI와 앤트로픽의 새로운 기술적 발견으로 기존 암호체계가 예상보다 빠르게 AI의 위협에 노출될 수 있...",
     "keywords": [],
     "companies": [],
@@ -5009,183 +5270,10 @@
     "labels": [
      "속보"
     ],
-    "view_count": 12805,
+    "view_count": 18411,
     "summary": "젠슨 황 엔비디아 CEO는 미 상원 은행위원회 공개 청문회에서 자사 칩이 탑재된 컴퓨터가 밀수되고 있다는 점은 인정하면서도, 유출은 공급망 하위...",
     "keywords": [
      "엔비디아"
-    ],
-    "companies": [
-     "NVDA"
-    ],
-    "is_top_story": true
-   },
-   {
-    "keyword": "",
-    "title": "미 국가안보국·빅테크, 암호 보안 위협 경고…양자내성암호 조속한 도입 촉구",
-    "source": "파이낸셜타임스",
-    "url": "https://www.saveticker.com/news/news_2hXWr2z1jsu8",
-    "date": "2026-12-03",
-    "time": "16:48",
-    "published_at": "2026-12-03T16:48:07+09:00",
-    "origin": "SAVE",
-    "badge": "SAVE PICK",
-    "labels": [
-     "정보"
-    ],
-    "view_count": 30423,
-    "summary": "미 국가안보국(NSA)은 수요일(현지시간) AI 기업들이 정부에 보고한 새로운 발견이 민감한 정보를 보호하는 암호 체계에 중대한 위협이라고 경고...",
-    "keywords": [],
-    "companies": [],
-    "is_top_story": true
-   },
-   {
-    "keyword": "엔비디아",
-    "title": "젠슨 황, 공개 청문회 앞두고 \"메가스피드, 중국에 칩 우회 공급한다고 보지 않았다\"",
-    "source": "CNBC",
-    "url": "https://www.saveticker.com/news/news_9690mfLpBYD4",
-    "date": "2026-12-03",
-    "time": "16:27",
-    "published_at": "2026-12-03T16:27:19+09:00",
-    "origin": "SAVE",
-    "badge": "SAVE PICK",
-    "labels": [
-     "정보"
-    ],
-    "view_count": 15584,
-    "summary": "젠슨 황 엔비디아 CEO는 목요일 상원 은행위원회 공개 청문회를 앞두고 제출한 서면 증언에서 고객사 메가스피드가 중국으로 칩을 빼돌리고 있다고 ...",
-    "keywords": [
-     "엔비디아"
-    ],
-    "companies": [
-     "NVDA"
-    ],
-    "is_top_story": true
-   },
-   {
-    "keyword": "엔비디아",
-    "title": "젠슨 황, GTC 깜짝 등장…AI 안전성·미국 제조업 부활·정부 협력 강조",
-    "source": "SAVE PICK",
-    "url": "https://www.saveticker.com/news/news_DwbnpeG4O1xu",
-    "date": "2026-12-03",
-    "time": "01:05",
-    "published_at": "2026-12-03T01:05:07+09:00",
-    "origin": "SAVE",
-    "badge": "SAVE PICK",
-    "labels": [
-     "속보"
-    ],
-    "view_count": 24493,
-    "summary": "젠슨 황 엔비디아 CEO는 워싱턴DC에서 열린 GTC 행사에서 AI 에이전트의 도구 활용을 가속화하는 신규 서버 '베라 RTX 프로'를 소개하고...",
-    "keywords": [
-     "엔비디아"
-    ],
-    "companies": [
-     "NVDA"
-    ],
-    "is_top_story": true
-   },
-   {
-    "keyword": "엔비디아",
-    "title": "[종합] 젠슨 황, 미 하원서 12시간 비공개 조사…\"모른다·기억 안 난다\" 일관",
-    "source": "블룸버그, 월스트리트저널",
-    "url": "https://www.saveticker.com/news/news_TPRW0D43diyT",
-    "date": "2026-12-02",
-    "time": "16:40",
-    "published_at": "2026-12-02T16:40:53+09:00",
-    "origin": "SAVE",
-    "badge": "SAVE PICK",
-    "labels": [
-     "정보"
-    ],
-    "view_count": 43456,
-    "summary": "미 하원 의원들은 화요일(현지시간) 젠슨 황 엔비디아 CEO를 상대로 12시간 가까이 비공개 조사를 진행한 뒤, 황 CEO가 국가안보 우려를 고...",
-    "keywords": [
-     "엔비디아"
-    ],
-    "companies": [
-     "NVDA"
-    ],
-    "is_top_story": true
-   },
-   {
-    "keyword": "",
-    "title": "버크셔 해서웨이 명예회장 워런 버핏, 향년 96세로 별세",
-    "source": "SAVE PICK",
-    "url": "https://www.saveticker.com/news/news_n-DbpxioSSKl",
-    "date": "2026-12-02",
-    "time": "08:03",
-    "published_at": "2026-12-02T08:03:35+09:00",
-    "origin": "SAVE",
-    "badge": "SAVE PICK",
-    "labels": [
-     "속보"
-    ],
-    "view_count": 60931,
-    "summary": "버크셔 해서웨이는 워런 버핏 명예회장이 12월 1일(현지시간) 향년 96세로 평온하게 세상을 떠났다고 발표함 - 버핏의 아들이자 이사회 의장...",
-    "keywords": [],
-    "companies": [],
-    "is_top_story": true
-   },
-   {
-    "keyword": "엔비디아",
-    "title": "[내용 추가] 젠슨 황, 중국 스파이 의혹 관련 사전 증언서에서 정보 유출 부인",
-    "source": "파이낸셜타임스/CNBC",
-    "url": "https://www.saveticker.com/news/news_EGGkOmQSwfY_",
-    "date": "2026-12-01",
-    "time": "22:49",
-    "published_at": "2026-12-01T22:49:24+09:00",
-    "origin": "SAVE",
-    "badge": "SAVE PICK",
-    "labels": [
-     "속보"
-    ],
-    "view_count": 39405,
-    "summary": "젠슨 황 엔비디아 CEO는 미 의회 청문회를 앞두고 공개된 5쪽 분량의 발언문에서 미국이 글로벌 AI 경쟁에서 반드시 이겨야 한다고 강조하며, ...",
-    "keywords": [
-     "엔비디아"
-    ],
-    "companies": [
-     "NVDA"
-    ],
-    "is_top_story": true
-   },
-   {
-    "keyword": "",
-    "title": "아마존, 130억 달러 규모 전환사채 발행 추진",
-    "source": "SAVE PICK",
-    "url": "https://www.saveticker.com/news/news_NDR_r1qXqKvM",
-    "date": "2026-12-01",
-    "time": "21:02",
-    "published_at": "2026-12-01T21:02:33+09:00",
-    "origin": "SAVE",
-    "badge": "SAVE PICK",
-    "labels": [
-     "속보"
-    ],
-    "view_count": 24389,
-    "summary": "아마존은 적격 기관투자자를 대상으로 130억 달러 규모의 2030년 만기 선순위 무담보 전환사채 사모 발행을 추진한다고 발표함 - 최초 인수...",
-    "keywords": [],
-    "companies": [],
-    "is_top_story": true
-   },
-   {
-    "keyword": "엔비디아",
-    "title": "(카더라) 트럼프, 미국 정부의 엔비디아 지분 인수 진지하게 고려",
-    "source": "Semafor",
-    "url": "https://www.saveticker.com/news/news_0lZ1N5rP2QZ_",
-    "date": "2026-12-01",
-    "time": "18:59",
-    "published_at": "2026-12-01T18:59:35+09:00",
-    "origin": "SAVE",
-    "badge": "SAVE PICK",
-    "labels": [
-     "속보"
-    ],
-    "view_count": 34111,
-    "summary": "Semafor는 복수의 관계자를 인용해, 트럼프 대통령이 미국 정부의 엔비디아 지분 확보에 진지한 관심을 보이고 있다고 보도함 - 트럼프 대...",
-    "keywords": [
-     "엔비디아",
-     "트럼프"
     ],
     "companies": [
      "NVDA"
@@ -5760,12 +5848,10 @@
    ]
   },
   "added": {
-   "keywords": 12,
-   "companies": 1
+   "keywords": 2,
+   "companies": 8
   },
-  "errors": [
-   "SAVE 직접 조회 불가: Cloudflare 봇 차단(Just a moment) — 익명 요청으로는 접근 불가"
-  ],
+  "errors": [],
   "site": "https://www.saveticker.com"
  },
  "filter": {
