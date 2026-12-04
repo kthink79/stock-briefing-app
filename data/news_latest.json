@@ -957,6 +957,49 @@
    "articles": [
     {
      "keyword": "트럼프",
+     "title": "(카더라) 트럼프, 미국 정부의 엔비디아 지분 인수 진지하게 고려",
+     "source": "Semafor",
+     "url": "https://www.saveticker.com/news/news_0lZ1N5rP2QZ_",
+     "date": "2026-12-01",
+     "time": "18:59",
+     "published_at": "2026-12-01T18:59:35+09:00",
+     "origin": "SAVE",
+     "badge": "SAVE PICK",
+     "labels": [
+      "속보"
+     ],
+     "view_count": 34195,
+     "summary": "Semafor는 복수의 관계자를 인용해, 트럼프 대통령이 미국 정부의 엔비디아 지분 확보에 진지한 관심을 보이고 있다고 보도함 - 트럼프 대...",
+     "keywords": [
+      "엔비디아",
+      "트럼프"
+     ],
+     "companies": [
+      "NVDA"
+     ],
+     "is_top_story": true
+    },
+    {
+     "keyword": "트럼프",
+     "title": "트럼프 대통령 미디어, 블록체인닷컴 마진콜 충당 위해 2500만 달러 이체…소식통 전해",
+     "source": "로이터",
+     "url": "https://www.saveticker.com/news/news_Qc8oE0QdyVOv",
+     "date": "2026-12-05",
+     "time": "08:25",
+     "published_at": "2026-12-05T08:25:20+09:00",
+     "origin": "SAVE",
+     "badge": "SAVE",
+     "labels": [],
+     "view_count": 313,
+     "summary": "아니르반 센 기자 12월 4일(로이터) - 도널드 트럼프 미국 대통령이 사용하는 트루스 소셜 플랫폼의 모회사인 트럼프 미디어 앤드 테크놀로지...",
+     "keywords": [
+      "트럼프"
+     ],
+     "companies": [],
+     "is_top_story": false
+    },
+    {
+     "keyword": "트럼프",
      "title": "트럼프 대통령에게 수년간 양보한 뒤 엔비디아에 대한 감독을 받아들이는 의회",
      "source": "로이터",
      "url": "https://www.saveticker.com/news/news_ywzryR9em0cG",
@@ -5081,12 +5124,99 @@
   }
  },
  "save": {
-  "status": "cached",
-  "stale": true,
-  "fetched_at": "2026-12-04T21:38:20+09:00",
+  "status": "live",
+  "stale": false,
+  "fetched_at": "2026-12-05T08:37:14+09:00",
   "fetched_via": "browser-session",
   "count": 40,
   "top_stories": [
+   {
+    "keyword": "엔비디아",
+    "title": "[세부 내용] 엔비디아, 분기보고서(10-Q) 제출 연기",
+    "source": "SAVE PICK",
+    "url": "https://www.saveticker.com/news/news_EdVJb7Ejuu1l",
+    "date": "2026-12-05",
+    "time": "06:53",
+    "published_at": "2026-12-05T06:53:57+09:00",
+    "origin": "SAVE",
+    "badge": "SAVE PICK",
+    "labels": [
+     "속보"
+    ],
+    "view_count": 14824,
+    "summary": "엔비디아는 미 증권거래위원회(SEC)에 분기보고서(10-Q) 제출 지연 신고서(Form 12b-25)를 제출하고, 이사회의 독립 조사와 관련해 ...",
+    "keywords": [
+     "엔비디아"
+    ],
+    "companies": [
+     "NVDA"
+    ],
+    "is_top_story": true
+   },
+   {
+    "keyword": "",
+    "title": "(카더라) 삼성전자, 옛 모딘 매뉴팩처링 인수 임박",
+    "source": "블룸버그",
+    "url": "https://www.saveticker.com/news/news_ycc8t2P5TNMt",
+    "date": "2026-12-05",
+    "time": "06:08",
+    "published_at": "2026-12-05T06:08:34+09:00",
+    "origin": "SAVE",
+    "badge": "SAVE PICK",
+    "labels": [
+     "속보"
+    ],
+    "view_count": 8721,
+    "summary": "블룸버그는 소식통을 인용해, 삼성전자가 미국 냉각 시스템 제조업체 모덱서스 솔루션스(Modexus Solutions)를 약 150억 달러에 인수...",
+    "keywords": [],
+    "companies": [
+     "005930"
+    ],
+    "is_top_story": true
+   },
+   {
+    "keyword": "엔비디아",
+    "title": "(카더라) 엔비디아, 분기보고서(10-Q) 제출 연기 전망",
+    "source": "Semafor",
+    "url": "https://www.saveticker.com/news/news_VazNHdQCMFc0",
+    "date": "2026-12-04",
+    "time": "23:00",
+    "published_at": "2026-12-04T23:00:30+09:00",
+    "origin": "SAVE",
+    "badge": "SAVE PICK",
+    "labels": [
+     "속보"
+    ],
+    "view_count": 29999,
+    "summary": "Semafor는 소식통을 인용해, 엔비디아가 미 증권거래위원회(SEC) 분기보고서(10-Q) 제출을 연기할 것으로 예상된다고 보도함",
+    "keywords": [
+     "엔비디아"
+    ],
+    "companies": [
+     "NVDA"
+    ],
+    "is_top_story": true
+   },
+   {
+    "keyword": "",
+    "title": "미국 11월 고용 감소 전환…9~10월 고용도 7만 8,000명 하향 수정",
+    "source": "SAVE PICK",
+    "url": "https://www.saveticker.com/news/news_kgLDrVreHyR6",
+    "date": "2026-12-04",
+    "time": "22:33",
+    "published_at": "2026-12-04T22:33:53+09:00",
+    "origin": "SAVE",
+    "badge": "SAVE PICK",
+    "labels": [
+     "경제지표",
+     "속보"
+    ],
+    "view_count": 19607,
+    "summary": "11월 비농업 고용은 6,000명 감소했으며, 실업률은 전월 4.1%에서 4.0%로 하락함 - 9월과 10월 비농업 고용은 기존 발표치보다 ...",
+    "keywords": [],
+    "companies": [],
+    "is_top_story": true
+   },
    {
     "keyword": "",
     "title": "(카더라) 오픈AI, 매출 성장 정체…내부 목표치 20% 밑돌아",
@@ -5100,7 +5230,7 @@
     "labels": [
      "정보"
     ],
-    "view_count": 46249,
+    "view_count": 48995,
     "summary": "월스트리트저널은 소식통을 인용해 오픈AI의 매출 성장세가 3분기 말부터 정체되면서 4분기 내부 매출 목표치를 밑돌고 있다고 보도함 - 이는 ...",
     "keywords": [],
     "companies": [],
@@ -5119,7 +5249,7 @@
     "labels": [
      "속보"
     ],
-    "view_count": 39683,
+    "view_count": 40742,
     "summary": "파이낸셜타임스는 복수의 소식통을 인용해 오픈AI와 앤트로픽의 새로운 기술적 발견으로 기존 암호체계가 예상보다 빠르게 AI의 위협에 노출될 수 있...",
     "keywords": [],
     "companies": [],
@@ -5138,8 +5268,73 @@
     "labels": [
      "속보"
     ],
-    "view_count": 18411,
+    "view_count": 18865,
     "summary": "젠슨 황 엔비디아 CEO는 미 상원 은행위원회 공개 청문회에서 자사 칩이 탑재된 컴퓨터가 밀수되고 있다는 점은 인정하면서도, 유출은 공급망 하위...",
+    "keywords": [
+     "엔비디아"
+    ],
+    "companies": [
+     "NVDA"
+    ],
+    "is_top_story": true
+   },
+   {
+    "keyword": "",
+    "title": "미 국가안보국·빅테크, 암호 보안 위협 경고…양자내성암호 조속한 도입 촉구",
+    "source": "파이낸셜타임스",
+    "url": "https://www.saveticker.com/news/news_2hXWr2z1jsu8",
+    "date": "2026-12-03",
+    "time": "16:48",
+    "published_at": "2026-12-03T16:48:07+09:00",
+    "origin": "SAVE",
+    "badge": "SAVE PICK",
+    "labels": [
+     "정보"
+    ],
+    "view_count": 31126,
+    "summary": "미 국가안보국(NSA)은 수요일(현지시간) AI 기업들이 정부에 보고한 새로운 발견이 민감한 정보를 보호하는 암호 체계에 중대한 위협이라고 경고...",
+    "keywords": [],
+    "companies": [],
+    "is_top_story": true
+   },
+   {
+    "keyword": "엔비디아",
+    "title": "젠슨 황, 공개 청문회 앞두고 \"메가스피드, 중국에 칩 우회 공급한다고 보지 않았다\"",
+    "source": "CNBC",
+    "url": "https://www.saveticker.com/news/news_9690mfLpBYD4",
+    "date": "2026-12-03",
+    "time": "16:27",
+    "published_at": "2026-12-03T16:27:19+09:00",
+    "origin": "SAVE",
+    "badge": "SAVE PICK",
+    "labels": [
+     "정보"
+    ],
+    "view_count": 15914,
+    "summary": "젠슨 황 엔비디아 CEO는 목요일 상원 은행위원회 공개 청문회를 앞두고 제출한 서면 증언에서 고객사 메가스피드가 중국으로 칩을 빼돌리고 있다고 ...",
+    "keywords": [
+     "엔비디아"
+    ],
+    "companies": [
+     "NVDA"
+    ],
+    "is_top_story": true
+   },
+   {
+    "keyword": "엔비디아",
+    "title": "젠슨 황, GTC 깜짝 등장…AI 안전성·미국 제조업 부활·정부 협력 강조",
+    "source": "SAVE PICK",
+    "url": "https://www.saveticker.com/news/news_DwbnpeG4O1xu",
+    "date": "2026-12-03",
+    "time": "01:05",
+    "published_at": "2026-12-03T01:05:07+09:00",
+    "origin": "SAVE",
+    "badge": "SAVE PICK",
+    "labels": [
+     "속보"
+    ],
+    "view_count": 24710,
+    "summary": "젠슨 황 엔비디아 CEO는 워싱턴DC에서 열린 GTC 행사에서 AI 에이전트의 도구 활용을 가속화하는 신규 서버 '베라 RTX 프로'를 소개하고...",
     "keywords": [
      "엔비디아"
     ],
@@ -5150,56 +5345,6 @@
    }
   ],
   "calendar": [
-   {
-    "id": "11985",
-    "title": "11월 비농업 취업자수 ★★★",
-    "market": "us",
-    "date": "2026-12-04",
-    "time": "22:30",
-    "datetime": "2026-12-04T22:30:00+09:00",
-    "note": "이전: 165K 예측: 82.0K",
-    "importance": 3
-   },
-   {
-    "id": "11986",
-    "title": "11월 실업률 ★★★",
-    "market": "us",
-    "date": "2026-12-04",
-    "time": "22:30",
-    "datetime": "2026-12-04T22:30:00+09:00",
-    "note": "이전: 4.1% 예측: 4.2%",
-    "importance": 3
-   },
-   {
-    "id": "11988",
-    "title": "12월 미시간대 소비자심리지수 ★★",
-    "market": "us",
-    "date": "2026-12-05",
-    "time": "00:00",
-    "datetime": "2026-12-05T00:00:00+09:00",
-    "note": "이전: 51.5 예측: 51.9",
-    "importance": 2
-   },
-   {
-    "id": "11989",
-    "title": "12월 미시간대 5년 기대인플레이션 ★★",
-    "market": "us",
-    "date": "2026-12-05",
-    "time": "00:00",
-    "datetime": "2026-12-05T00:00:00+09:00",
-    "note": "이전: 3.5% 예측: 3.4%",
-    "importance": 2
-   },
-   {
-    "id": "11990",
-    "title": "12월 미시간대 1년 기대인플레이션 ★★",
-    "market": "us",
-    "date": "2026-12-05",
-    "time": "00:00",
-    "datetime": "2026-12-05T00:00:00+09:00",
-    "note": "이전: 3.7% 예측: 3.7%",
-    "importance": 2
-   },
    {
     "id": "11991",
     "title": "베이커휴즈 총시추기수 ★★",
@@ -5439,6 +5584,26 @@
     "datetime": "2026-12-12T03:00:00+09:00",
     "note": "",
     "importance": 2
+   },
+   {
+    "id": "12483",
+    "title": "월러 이사 (중립/투표권 O)",
+    "market": "us",
+    "date": "2026-12-12",
+    "time": "04:00",
+    "datetime": "2026-12-12T04:00:00+09:00",
+    "note": "",
+    "importance": 0
+   },
+   {
+    "id": "12484",
+    "title": "쿡 이사 (비둘기/투표권 O)",
+    "market": "us",
+    "date": "2026-12-12",
+    "time": "04:15",
+    "datetime": "2026-12-12T04:15:00+09:00",
+    "note": "",
+    "importance": 0
    },
    {
     "id": "12249",
@@ -5699,6 +5864,66 @@
     "datetime": "2026-12-18T01:00:00+09:00",
     "note": "이전: 23 예측: 4",
     "importance": 1
+   },
+   {
+    "id": "12281",
+    "title": "3분기 경상수지 ★★",
+    "market": "us",
+    "date": "2026-12-18",
+    "time": "22:30",
+    "datetime": "2026-12-18T22:30:00+09:00",
+    "note": "이전: $-246B 예측: $ -290.0B",
+    "importance": 2
+   },
+   {
+    "id": "12282",
+    "title": "12월 미시간대 소비자심리지수 ★★",
+    "market": "us",
+    "date": "2026-12-19",
+    "time": "00:00",
+    "datetime": "2026-12-19T00:00:00+09:00",
+    "note": "이전: 51.5 예측: 55.7",
+    "importance": 2
+   },
+   {
+    "id": "12283",
+    "title": "11월 경기선행지수 ★★",
+    "market": "us",
+    "date": "2026-12-19",
+    "time": "00:00",
+    "datetime": "2026-12-19T00:00:00+09:00",
+    "note": "이전: -0.3%",
+    "importance": 2
+   },
+   {
+    "id": "12284",
+    "title": "12월 미시간대 5년 기대인플레이션 ★★",
+    "market": "us",
+    "date": "2026-12-19",
+    "time": "00:00",
+    "datetime": "2026-12-19T00:00:00+09:00",
+    "note": "이전: 3.3% 예측: 3.2%",
+    "importance": 2
+   },
+   {
+    "id": "12285",
+    "title": "12월 미시간대 1년 기대인플레이션 ★★",
+    "market": "us",
+    "date": "2026-12-19",
+    "time": "00:00",
+    "datetime": "2026-12-19T00:00:00+09:00",
+    "note": "이전: 3.7% 예측: 3.5%",
+    "importance": 2
+   },
+   {
+    "id": "12286",
+    "title": "베이커휴즈 총시추기수 ★★",
+    "market": "us",
+    "date": "2026-12-19",
+    "time": "03:00",
+    "datetime": "2026-12-19T03:00:00+09:00",
+    "note": "",
+    "importance": 2
    }
   ],
   "interests": {
@@ -5716,12 +5941,10 @@
    ]
   },
   "added": {
-   "keywords": 11,
-   "companies": 4
+   "keywords": 2,
+   "companies": 0
   },
-  "errors": [
-   "SAVE 직접 조회 불가: Cloudflare 봇 차단(Just a moment) — 익명 요청으로는 접근 불가"
-  ],
+  "errors": [],
   "site": "https://www.saveticker.com"
  },
  "filter": {
