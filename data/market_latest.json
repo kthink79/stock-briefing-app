@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-06T01:59:03+09:00",
- "generated_at_kst": "2026-12-06(일) 01:59",
+ "generated_at": "2026-12-06T07:58:57+09:00",
+ "generated_at_kst": "2026-12-06(일) 07:58",
  "source": "네이버 금융 실시간 (polling.finance.naver.com)",
  "market": {
   "indices": {
@@ -478,7 +478,7 @@
     "url": "https://markets.newyorkfed.org/api/rates/unsecured/effr/last/1.json",
     "status": "ok",
     "stale": false,
-    "checked_at": "2026-12-06T01:57:16+09:00"
+    "checked_at": "2026-12-06T07:55:30+09:00"
    },
    "KR": {
     "rate": 3.25,
@@ -487,7 +487,7 @@
     "url": "https://www.bok.or.kr/portal/singl/baseRate/list.do?dataSeCd=01&menuNo=200643",
     "status": "ok",
     "stale": false,
-    "checked_at": "2026-12-06T01:57:16+09:00"
+    "checked_at": "2026-12-06T07:55:30+09:00"
    }
   },
   "session": {
@@ -858,10 +858,10 @@
   "sector_news": [
    {
     "tag": "반도체",
-    "text": "엔비디아 사태에 美의회 '대중 강경론' 부상…미중 휴전 시험대",
+    "text": "韓 반도체 수출 14% 베트남으로…아세안 공급망 거점 부상",
     "date": "2026-12-06",
-    "source": "연합뉴스 한민족센터",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5MYk1CQldpaWlZUjFPcVJzQXA2OEFZeE9JZGxXUGZTY1lLY1BKWlpUSnRyRF9fRi1FckxabnNsZ3ZOeTlubGpwMnhEekRWNk9VNHNUdUwyOXByS3ljTkdRZElQM1Nielg2N2JLQlQzZTRtUTNC?oc=5"
+    "source": "연합뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKUnRvMjR2WmlDVmdoQWZZR1BoemM4a3hnNnZQWUpnWmR0R0lvc3pZR29RTGdHZk5fX3JiODRYZ0MyZVVZLU1qR2JXdndPSDBZZDBWQlpFV2pwME3SAWBBVV95cUxNUXlMcXZPSUZLX2dRWlpkVjEyYlZUcWtfWXUyRmxfWlY2ZTBtMjRRX3lXWS1wY3NPNXFhQVJTc3pMaW4za0RtRjJycUI1NEg2ak1tZWdHM0pPaVAyRUtOdlA?oc=5"
    },
    {
     "tag": "국내증시",
@@ -872,10 +872,10 @@
    },
    {
     "tag": "AI",
-    "text": "[데이터센터 REPORT ⑤] 데이터센터로 돈을 버는 기업들… 디지털 인프라의 새로운 지배자",
-    "date": "2026-12-05",
-    "source": "https://www.climatepol.com/",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1NZVRia04xSXFZWlZlcU5WbktGSVU5SVZQOGVtSDgxc1NXZTFVeXVxQlVxQ3J3OV9ibzdMeUhHR05kbHZYXzZCUF8weU5zREg5QXZaLVZDWW1lZnIyQ3cxV0JHcHZ6dEJ2S2pOSA?oc=5"
+    "text": "[4th 리포트] AI 시대, 전력 인프라가 국가 경쟁력을 좌우한다",
+    "date": "2026-12-06",
+    "source": "포쓰저널",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wV3pfQWNqeFBGNWdGTGdGaVR3R1d2VWc1dExWTnZmRzdiVUJhT2hnSGoxT210SnRXbDhpbldSdVZYMzRCYy1fOUthb00yNTAtQy1HVmgtdXpobTJsZ0I0Q052UnU?oc=5"
    }
   ]
  }
