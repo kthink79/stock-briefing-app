@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-06T12:43:09+09:00",
- "generated_at_kst": "2026-12-06(일) 12:43",
+ "generated_at": "2026-12-07T05:56:38+09:00",
+ "generated_at_kst": "2026-12-07(월) 05:56",
  "source": "네이버 금융 실시간 (polling.finance.naver.com)",
  "market": {
   "indices": {
@@ -121,12 +121,12 @@
   "fx": {
    "USDKRW": {
     "name": "미국 USD",
-    "price": 1320.6,
-    "change": -0.4,
-    "pct": -0.03,
+    "price": 1321.0,
+    "change": 0.0,
+    "pct": 0.0,
     "currency": null,
     "market_status": "OPEN",
-    "as_of": "2026-12-06T10:37:21+09:00"
+    "as_of": "2026-12-06T17:35:49+09:00"
    }
   },
   "stocks": {
@@ -478,7 +478,7 @@
     "url": "https://markets.newyorkfed.org/api/rates/unsecured/effr/last/1.json",
     "status": "ok",
     "stale": false,
-    "checked_at": "2026-12-06T12:41:26+09:00"
+    "checked_at": "2026-12-07T05:55:11+09:00"
    },
    "KR": {
     "rate": 3.25,
@@ -487,7 +487,7 @@
     "url": "https://www.bok.or.kr/portal/singl/baseRate/list.do?dataSeCd=01&menuNo=200643",
     "status": "ok",
     "stale": false,
-    "checked_at": "2026-12-06T12:41:26+09:00"
+    "checked_at": "2026-12-07T05:55:11+09:00"
    }
   },
   "session": {
@@ -848,7 +848,7 @@
    },
    {
     "title": "금리·환율",
-    "detail": "미 10년물 5.016% (-6.03bp), 미 2년물 4.806%, 원/달러 1,320.60원 (-0.03%)."
+    "detail": "미 10년물 5.016% (-6.03bp), 미 2년물 4.806%, 원/달러 1,321.00원 (0.00%)."
    },
    {
     "title": "국내 증시",
@@ -858,24 +858,24 @@
   "sector_news": [
    {
     "tag": "반도체",
-    "text": "무협 “내년 수출 1조4000억달러”…반도체·컴퓨터 30%대 증가 전망",
-    "date": "2026-12-06",
-    "source": "한국면세뉴스",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1XdklVRG9ldktQLTZ5Rkx2WmFTeWtPcEpNY01HRWlZYVplX05LbWthTHpqeGRjMk94a2FoQk90NkozdzRER05qLUlaczRPN0VDSDVsTkRDQlpCM1NQOUFBdXFNRWhfTUw1dUE?oc=5"
+    "text": "반도체 수출 7000억달러 시대…삼성전자·SK하이닉스 실적 기대 커진다",
+    "date": "2026-12-07",
+    "source": "핀포인트뉴스",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5vNzZBQ2JBeERNV285MkhYcXFyZDl6WlptZUdhWU95WnRWdV9RNm9WdFZiV1laZGY0SmhiSUJCdW1zdU5faXRjZ3RQTTBLLTRXWmdRcUZjampMblk2TVhaSXN6ZEJoZTdHR2RYY09qRmVZTjDSAXdBVV95cUxNRm1EQmxUQmFoZUtfYlU5X1FZV0VrMWp1bXh2OVc1MThOeTBEYW9JRVRyNmVVQ0hqYWlxRmo2X2ZOaTMwVjJib3htOVZOMDRZUDdDWk5nU1o4QjVlajdXU0dmNVlXVFJmOEk2MksxN1JPTGdLODVlNA?oc=5"
    },
    {
     "tag": "국내증시",
-    "text": "외국인 투자 빗장 풀린다…글로벌 뭉칫돈 들어올까[갈림길 선 코스피③]",
-    "date": "2026-12-06",
-    "source": "뉴시스",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RWk15YVoxeEZiTnNtdHh6SFJiZVJTekxXYVdiRGtwMWtXWmlIYndPeTNlbnRXZUNGQXhBcTRJelRiNFRudlhfeUg0bm9odGtOMzZ0QkJoTFQ4UlhtOEh3T9IBeEFVX3lxTE1IYkxaaDYxOXZ6UV9wRmkxcldGRFgydTVmbHpHbmVJM3hSYzNDVjNVd2RhbTJocU1ZRkhjZ0MtWExURUhHU2llNzZBM2FValFzVU95cFZGX1REd2F5YVF1Z3MyaldnV2hfaFhIYlBjcjhBbkJDWUY5Vw?oc=5"
+    "text": "코스피 반등, 외인 손에 달렸다",
+    "date": "2026-12-07",
+    "source": "머니투데이",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56alYxX0VXMGlOT1pwM0NQS0pXbzlET2ZhbUR4WUJ1SXNEb2hmQTFwTDVSMDVLSXJxX3hqek02Wm9HbEl0U0RWVThYZ09XVHduVVF4RkpTeGtXejJzQ2ZsN1dqMzU1UDdu0gFuQVVfeXFMUG85elcyNXZFeVZTMW9rNTZpaEpjaHIwOGxTX1h2YThQN2M0VnhueTUyZ0hFYmNzNkFHSXFDLXBFM1Ffc0IwM0pEaEdKTi16ZklQRVFnbU1oQjBYdzd4WXVRcFJOMTk1RENPMnZ5b3c?oc=5"
    },
    {
     "tag": "AI",
-    "text": "[남기두의 눈] 게임사의 AI 데이터센터 도전, 전력·안전 대책 함께 가야",
-    "date": "2026-12-06",
-    "source": "알티케이뉴스",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52eDZmV3ktSHdYNmYzN0Q5aEJyX1BFY0VKd3EtaXpHR0NjR3hEak5XSGxaU3ZTeVhsa1poa1NqRlFRY2FsXzN3VExVb1RjdnhCdjJyX1dHU1hLQUdfMW5sT3NFU29xV3FPRFU5UQ?oc=5"
+    "text": "손정의는 왜 엔비디아를 팔고 오픈AI에 650억달러를 걸었나",
+    "date": "2026-12-07",
+    "source": "매일경제",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1OZU5SUy1QX1dQVXJLaUFHa2MtWUJzQ1ZWSVV2ZXNyR2E0dmJBVzNUaWtEWDNqOFB2eXZFUVhTcmtPSXdxVWpiZk95N3VKUQ?oc=5"
    }
   ]
  }
