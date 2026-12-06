@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-06T07:58:57+09:00",
- "generated_at_kst": "2026-12-06(일) 07:58",
+ "generated_at": "2026-12-06T12:43:09+09:00",
+ "generated_at_kst": "2026-12-06(일) 12:43",
  "source": "네이버 금융 실시간 (polling.finance.naver.com)",
  "market": {
   "indices": {
@@ -121,12 +121,12 @@
   "fx": {
    "USDKRW": {
     "name": "미국 USD",
-    "price": 1320.0,
-    "change": -1.0,
-    "pct": -0.08,
+    "price": 1320.6,
+    "change": -0.4,
+    "pct": -0.03,
     "currency": null,
     "market_status": "OPEN",
-    "as_of": "2026-12-05T21:57:39+09:00"
+    "as_of": "2026-12-06T10:37:21+09:00"
    }
   },
   "stocks": {
@@ -478,7 +478,7 @@
     "url": "https://markets.newyorkfed.org/api/rates/unsecured/effr/last/1.json",
     "status": "ok",
     "stale": false,
-    "checked_at": "2026-12-06T07:55:30+09:00"
+    "checked_at": "2026-12-06T12:41:26+09:00"
    },
    "KR": {
     "rate": 3.25,
@@ -487,7 +487,7 @@
     "url": "https://www.bok.or.kr/portal/singl/baseRate/list.do?dataSeCd=01&menuNo=200643",
     "status": "ok",
     "stale": false,
-    "checked_at": "2026-12-06T07:55:30+09:00"
+    "checked_at": "2026-12-06T12:41:26+09:00"
    }
   },
   "session": {
@@ -848,7 +848,7 @@
    },
    {
     "title": "금리·환율",
-    "detail": "미 10년물 5.016% (-6.03bp), 미 2년물 4.806%, 원/달러 1,320.00원 (-0.08%)."
+    "detail": "미 10년물 5.016% (-6.03bp), 미 2년물 4.806%, 원/달러 1,320.60원 (-0.03%)."
    },
    {
     "title": "국내 증시",
@@ -858,24 +858,24 @@
   "sector_news": [
    {
     "tag": "반도체",
-    "text": "韓 반도체 수출 14% 베트남으로…아세안 공급망 거점 부상",
+    "text": "무협 “내년 수출 1조4000억달러”…반도체·컴퓨터 30%대 증가 전망",
     "date": "2026-12-06",
-    "source": "연합뉴스",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKUnRvMjR2WmlDVmdoQWZZR1BoemM4a3hnNnZQWUpnWmR0R0lvc3pZR29RTGdHZk5fX3JiODRYZ0MyZVVZLU1qR2JXdndPSDBZZDBWQlpFV2pwME3SAWBBVV95cUxNUXlMcXZPSUZLX2dRWlpkVjEyYlZUcWtfWXUyRmxfWlY2ZTBtMjRRX3lXWS1wY3NPNXFhQVJTc3pMaW4za0RtRjJycUI1NEg2ak1tZWdHM0pPaVAyRUtOdlA?oc=5"
+    "source": "한국면세뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1XdklVRG9ldktQLTZ5Rkx2WmFTeWtPcEpNY01HRWlZYVplX05LbWthTHpqeGRjMk94a2FoQk90NkozdzRER05qLUlaczRPN0VDSDVsTkRDQlpCM1NQOUFBdXFNRWhfTUw1dUE?oc=5"
    },
    {
     "tag": "국내증시",
-    "text": "외국인 돌아왔다고 안심 못 한다…코스피 반등 떠받치는 '한시적 자금'",
+    "text": "외국인 투자 빗장 풀린다…글로벌 뭉칫돈 들어올까[갈림길 선 코스피③]",
     "date": "2026-12-06",
     "source": "뉴시스",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAwUVZPd3dROEtnMmttaTNxQVc4MnVuckctQ2dIcEdENXNLUF9ZNHdhWGZ5a2RKak9fZEdISHl0dWtXbE5kWENLUHlRMGNyTl85RG5JRFNvX2FUd0pKWVhSeg?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RWk15YVoxeEZiTnNtdHh6SFJiZVJTekxXYVdiRGtwMWtXWmlIYndPeTNlbnRXZUNGQXhBcTRJelRiNFRudlhfeUg0bm9odGtOMzZ0QkJoTFQ4UlhtOEh3T9IBeEFVX3lxTE1IYkxaaDYxOXZ6UV9wRmkxcldGRFgydTVmbHpHbmVJM3hSYzNDVjNVd2RhbTJocU1ZRkhjZ0MtWExURUhHU2llNzZBM2FValFzVU95cFZGX1REd2F5YVF1Z3MyaldnV2hfaFhIYlBjcjhBbkJDWUY5Vw?oc=5"
    },
    {
     "tag": "AI",
-    "text": "[4th 리포트] AI 시대, 전력 인프라가 국가 경쟁력을 좌우한다",
+    "text": "[남기두의 눈] 게임사의 AI 데이터센터 도전, 전력·안전 대책 함께 가야",
     "date": "2026-12-06",
-    "source": "포쓰저널",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wV3pfQWNqeFBGNWdGTGdGaVR3R1d2VWc1dExWTnZmRzdiVUJhT2hnSGoxT210SnRXbDhpbldSdVZYMzRCYy1fOUthb00yNTAtQy1HVmgtdXpobTJsZ0I0Q052UnU?oc=5"
+    "source": "알티케이뉴스",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52eDZmV3ktSHdYNmYzN0Q5aEJyX1BFY0VKd3EtaXpHR0NjR3hEak5XSGxaU3ZTeVhsa1poa1NqRlFRY2FsXzN3VExVb1RjdnhCdjJyX1dHU1hLQUdfMW5sT3NFU29xV3FPRFU5UQ?oc=5"
    }
   ]
  }
