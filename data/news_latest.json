@@ -67,7 +67,7 @@
      "labels": [
       "속보"
      ],
-     "view_count": 997,
+     "view_count": 1218,
      "summary": "",
      "keywords": [
       "엔비디아"
@@ -111,7 +111,7 @@
      "labels": [
       "정보"
      ],
-     "view_count": 7168,
+     "view_count": 13459,
      "summary": "젠슨 황 엔비디아 CEO가 목요일 미 하원 정보위원회 비공개 청문회를 앞두고 발표한 성명에서 중국 스파이 의혹을 받는 메가스피드 전 임원 앨리스...",
      "keywords": [
       "엔비디아"
@@ -119,7 +119,7 @@
      "companies": [
       "NVDA"
      ],
-     "is_top_story": false
+     "is_top_story": true
     },
     {
      "keyword": "엔비디아",
@@ -132,7 +132,7 @@
      "origin": "SAVE",
      "badge": "SAVE",
      "labels": [],
-     "view_count": 52,
+     "view_count": 354,
      "summary": "16~17문단에 슈퍼마이크로 발언 추가 미 검찰, 중국 사업가 사오슈웨이가 메가스피드를 대신해 엔비디아 칩을 중국으로 밀수했다고 기소 싱...",
      "keywords": [
       "엔비디아"
@@ -646,6 +646,27 @@
    "articles": [
     {
      "keyword": "미국 이란 전쟁",
+     "title": "유가, 미 하원 이란 전쟁 중단 결의안 통과·네타냐후 실각에 급락",
+     "source": "로이터",
+     "url": "https://www.saveticker.com/news/news_47Bv5PLCKlIf",
+     "date": "2026-12-11",
+     "time": "18:01",
+     "published_at": "2026-12-11T18:01:54+09:00",
+     "origin": "SAVE",
+     "badge": "SAVE PICK",
+     "labels": [
+      "에너지"
+     ],
+     "view_count": 29687,
+     "summary": "유가는 미 하원의 이란 전쟁 중단 결의안 통과와 베냐민 네타냐후 이스라엘 총리의 실각으로 지난 3월부터 시장을 지탱해 온 지정학적 위험 프리미엄...",
+     "keywords": [
+      "미국 이란 전쟁"
+     ],
+     "companies": [],
+     "is_top_story": true
+    },
+    {
+     "keyword": "미국 이란 전쟁",
      "title": "미 하원, 이란에 대한 트럼프 대통령의 전쟁 권한 제한 결의안 지지",
      "source": "financial-juice",
      "url": "https://www.saveticker.com/news/news_Qu6hfDX6Jig7",
@@ -935,6 +956,67 @@
   "트럼프": {
    "query": "트럼프",
    "articles": [
+    {
+     "keyword": "트럼프",
+     "title": "(카더라) 트럼프 행정부, 쿠바 지도부에 망명 압박…거부 시 군사작전 가능성 시사",
+     "source": "뉴욕타임스",
+     "url": "https://www.saveticker.com/news/news_fAkiO9HXv58J",
+     "date": "2026-12-11",
+     "time": "19:17",
+     "published_at": "2026-12-11T19:17:59+09:00",
+     "origin": "SAVE",
+     "badge": "SAVE PICK",
+     "labels": [
+      "정보"
+     ],
+     "view_count": 9834,
+     "summary": "뉴욕타임스(NYT)는 복수의 소식통을 인용해 트럼프 행정부가 쿠바 정권 교체를 위해 최고위급 인사들에게 튀르키예 망명을 압박하고 있으며, 베네수...",
+     "keywords": [
+      "트럼프"
+     ],
+     "companies": [],
+     "is_top_story": false
+    },
+    {
+     "keyword": "트럼프",
+     "title": "트럼프, 네타냐후 퇴진에 \"이스라엘의 중대한 전환점\"",
+     "source": "Axios",
+     "url": "https://www.saveticker.com/news/news_v77sfg5Zviw6",
+     "date": "2026-12-11",
+     "time": "19:49",
+     "published_at": "2026-12-11T19:49:01+09:00",
+     "origin": "SAVE",
+     "badge": "SAVE PICK",
+     "labels": [
+      "속보"
+     ],
+     "view_count": 16062,
+     "summary": "트럼프 대통령은 Axios와의 인터뷰에서 가디 아이젠코트가 장기 집권한 베냐민 네타냐후를 꺾고 이스라엘 신임 총리에 오른 데 대해 \"때가 됐다\"...",
+     "keywords": [
+      "트럼프"
+     ],
+     "companies": [],
+     "is_top_story": false
+    },
+    {
+     "keyword": "트럼프",
+     "title": "[2보] 우크라이나의 공격으로 정유 생산량이 소련 붕괴 이후 최저치를 기록하면서 러시아 석유 생산량 급감",
+     "source": "로이터",
+     "url": "https://www.saveticker.com/news/news_kmaxHwdfcloF",
+     "date": "2026-12-11",
+     "time": "20:47",
+     "published_at": "2026-12-11T20:47:19+09:00",
+     "origin": "SAVE",
+     "badge": "SAVE",
+     "labels": [],
+     "view_count": 42,
+     "summary": "IEA, 하루 76만 배럴 감소해 806만 배럴이라고 밝혔다 자료에 따르면 정제 활동은 예상보다 훨씬 광범위한 차질을 겪었다 트럼프 대통...",
+     "keywords": [
+      "트럼프"
+     ],
+     "companies": [],
+     "is_top_story": false
+    },
     {
      "keyword": "트럼프",
      "title": "[2보] 미국, 2027 회계연도 첫 두 달간 5870억 달러 적자 기록",
@@ -1489,6 +1571,27 @@
    "articles": [
     {
      "keyword": "삼성전자 실적",
+     "title": "TSMC, 3분기 글로벌 파운드리 점유율 74%… 2위 삼성전자 5.4%",
+     "source": "트렌드포스",
+     "url": "https://www.saveticker.com/news/news_MHBJ3Ia36psM",
+     "date": "2026-12-11",
+     "time": "15:58",
+     "published_at": "2026-12-11T15:58:47+09:00",
+     "origin": "SAVE",
+     "badge": "SAVE PICK",
+     "labels": [
+      "정보"
+     ],
+     "view_count": 13553,
+     "summary": "시장조사업체 트렌드포스에 따르면 TSMC의 3분기 글로벌 파운드리 시장 점유율(매출 기준)이 74%로 확대되며 선두 입지가 한층 강화됨 - ...",
+     "keywords": [],
+     "companies": [
+      "005930"
+     ],
+     "is_top_story": false
+    },
+    {
+     "keyword": "삼성전자 실적",
      "title": "역대급 실적에도 삼성전자 주가가 맥 못추는 이유는?",
      "source": "조선일보",
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZWNUOE8xYjBfRHZ6WVhQQk5sZ2x0cHdXZURfRTF3RHp2WndQUmQ2WGhHbGFqQl84czF2bE0zcDFIbk5xTWQ4MkZ1T2FrVGtuUG1tUUVESWVlT21mRWRvc1RlSHdvYUt5TFNidjBLRmREbndzT3hrd1N1bm13QWZ5YVBrcWFZdw?oc=5",
@@ -1548,6 +1651,25 @@
   "000660": {
    "query": "SK하이닉스 실적",
    "articles": [
+    {
+     "keyword": "SK하이닉스 실적",
+     "title": "SK그룹 회장, AI 에이전트와 휴머노이드 로봇이 뒷받침하는 견조한 메모리 칩 수요 전망",
+     "source": "로이터",
+     "url": "https://www.saveticker.com/news/news_kN_rqMoEmVyx",
+     "date": "2026-12-11",
+     "time": "15:39",
+     "published_at": "2026-12-11T15:39:23+09:00",
+     "origin": "SAVE",
+     "badge": "SAVE",
+     "labels": [],
+     "view_count": 945,
+     "summary": "서울, 12월 11일 (로이터) - 최태원 SK그룹 회장은 금요일 AI 에이전트와 휴머노이드 로봇의 등장으로 메모리 소비 패턴이 근본적으로 바뀔...",
+     "keywords": [],
+     "companies": [
+      "000660"
+     ],
+     "is_top_story": false
+    },
     {
      "keyword": "SK하이닉스 실적",
      "title": "한국의 SK하이닉스, 말레이시아에 칩 후공정 처리 시설 검토",
@@ -2407,6 +2529,26 @@
   "MU": {
    "query": "마이크론 테크놀로지 실적",
    "articles": [
+    {
+     "keyword": "마이크론 테크놀로지 실적",
+     "title": "다섯 가지 짚어보기: 2026년의 마지막 행보",
+     "source": "로이터",
+     "url": "https://www.saveticker.com/news/news_LhSh29I6cAdY",
+     "date": "2026-12-11",
+     "time": "16:55",
+     "published_at": "2026-12-11T16:55:17+09:00",
+     "origin": "SAVE",
+     "badge": "SAVE",
+     "labels": [],
+     "view_count": 470,
+     "summary": "12월 11일 (로이터) - 시장에서 연말 둔화 조짐은 거의 보이지 않는다. 유럽과 아시아 전역의 중앙은행 회의, 마이애미에서 열리는 G20 정...",
+     "keywords": [],
+     "companies": [
+      "MU",
+      "NVDA"
+     ],
+     "is_top_story": false
+    },
     {
      "keyword": "마이크론 테크놀로지 실적",
      "title": "브로드컴 실적·마이크론 테크놀로지 급등에 삼성전자·SK하이닉스 강세",
@@ -4964,12 +5106,33 @@
   }
  },
  "save": {
-  "status": "cached",
-  "stale": true,
-  "fetched_at": "2026-12-11T09:37:05+09:00",
+  "status": "live",
+  "stale": false,
+  "fetched_at": "2026-12-11T22:38:02+09:00",
   "fetched_via": "browser-session",
   "count": 40,
   "top_stories": [
+   {
+    "keyword": "미국 이란 전쟁",
+    "title": "유가, 미 하원 이란 전쟁 중단 결의안 통과·네타냐후 실각에 급락",
+    "source": "로이터",
+    "url": "https://www.saveticker.com/news/news_47Bv5PLCKlIf",
+    "date": "2026-12-11",
+    "time": "18:01",
+    "published_at": "2026-12-11T18:01:54+09:00",
+    "origin": "SAVE",
+    "badge": "SAVE PICK",
+    "labels": [
+     "에너지"
+    ],
+    "view_count": 29687,
+    "summary": "유가는 미 하원의 이란 전쟁 중단 결의안 통과와 베냐민 네타냐후 이스라엘 총리의 실각으로 지난 3월부터 시장을 지탱해 온 지정학적 위험 프리미엄...",
+    "keywords": [
+     "미국 이란 전쟁"
+    ],
+    "companies": [],
+    "is_top_story": true
+   },
    {
     "keyword": "",
     "title": "[내용 추가] 텍사스 전력망(ERCOT), AI 프로젝트 18건 연기",
@@ -4983,10 +5146,33 @@
     "labels": [
      "속보"
     ],
-    "view_count": 13151,
+    "view_count": 38647,
     "summary": "텍사스 전력신뢰성위원회(ERCOT)가 목요일 그레그 애벗 텍사스 주지사의 감사 지시 이후 AI 관련 프로젝트 18개를 연기함 - 이번에 연기...",
     "keywords": [],
     "companies": [],
+    "is_top_story": true
+   },
+   {
+    "keyword": "엔비디아",
+    "title": "젠슨 황 사과에도 미 의회 비판 지속…일부 의원 CEO 사퇴 요구",
+    "source": "블룸버그",
+    "url": "https://www.saveticker.com/news/news_jZUaA2PHHFxe",
+    "date": "2026-12-11",
+    "time": "08:23",
+    "published_at": "2026-12-11T08:23:57+09:00",
+    "origin": "SAVE",
+    "badge": "SAVE PICK",
+    "labels": [
+     "정보"
+    ],
+    "view_count": 13459,
+    "summary": "젠슨 황 엔비디아 CEO가 목요일 미 하원 정보위원회 비공개 청문회를 앞두고 발표한 성명에서 중국 스파이 의혹을 받는 메가스피드 전 임원 앨리스...",
+    "keywords": [
+     "엔비디아"
+    ],
+    "companies": [
+     "NVDA"
+    ],
     "is_top_story": true
    },
    {
@@ -5002,7 +5188,7 @@
     "labels": [
      "속보"
     ],
-    "view_count": 16610,
+    "view_count": 21622,
     "summary": "파이낸셜타임스(FT)는 소식통을 인용해 영국 AI 클라우드 업체 엔스케일(Nscale) 이사회가 AI 투매 등 시장 변동성으로 350억 달러 규...",
     "keywords": [],
     "companies": [
@@ -5023,112 +5209,12 @@
     "labels": [
      "정보"
     ],
-    "view_count": 17885,
+    "view_count": 21458,
     "summary": "크로퍼드 위원장님, 켈리 부위원장님, 하임스 간사님, 그리고 위원 여러분, 오늘 이 자리에 출석해 질의에 답변드릴 기회를 주셔서 감사합니다. 먼...",
     "keywords": [],
     "companies": [
      "NVDA"
     ],
-    "is_top_story": true
-   },
-   {
-    "keyword": "",
-    "title": "미국 11월 CPI 전월 대비 0.1% 하락…근원 CPI 0.2% 상승",
-    "source": "SAVE PICK",
-    "url": "https://www.saveticker.com/news/news_iWxw9Ux3SgG_",
-    "date": "2026-12-10",
-    "time": "22:36",
-    "published_at": "2026-12-10T22:36:22+09:00",
-    "origin": "SAVE",
-    "badge": "SAVE PICK",
-    "labels": [
-     "경제지표"
-    ],
-    "view_count": 30258,
-    "summary": "11월 소비자물가지수(CPI)는 전월 대비 0.1% 내려 10월(0.4% 상승)에서 하락 전환했으며, 전년 동월 대비로는 3.7% 상승함 -...",
-    "keywords": [],
-    "companies": [],
-    "is_top_story": true
-   },
-   {
-    "keyword": "",
-    "title": "[재업] 11월 CPI - 기관별 예상치",
-    "source": "SAVE PICK",
-    "url": "https://www.saveticker.com/news/news__Yj-0LdKv6zR",
-    "date": "2026-12-10",
-    "time": "09:30",
-    "published_at": "2026-12-10T09:30:03+09:00",
-    "origin": "SAVE",
-    "badge": "SAVE PICK",
-    "labels": [
-     "정보"
-    ],
-    "view_count": 43945,
-    "summary": "",
-    "keywords": [],
-    "companies": [],
-    "is_top_story": true
-   },
-   {
-    "keyword": "",
-    "title": "엔스케일, 자금난에 앤트로픽 데이터센터 건설 일시 중단",
-    "source": "블룸버그",
-    "url": "https://www.saveticker.com/news/news_0VvKhXHqVsUi",
-    "date": "2026-12-10",
-    "time": "08:59",
-    "published_at": "2026-12-10T08:59:10+09:00",
-    "origin": "SAVE",
-    "badge": "SAVE PICK",
-    "labels": [
-     "정보"
-    ],
-    "view_count": 13501,
-    "summary": "AI 클라우드 기업 엔스케일이 자금 조달 문제로 앤트로픽을 위한 미 웨스트버지니아주 핵심 데이터센터(모나크 컴퓨트 캠퍼스) 건설을 일시 중단한다...",
-    "keywords": [],
-    "companies": [],
-    "is_top_story": true
-   },
-   {
-    "keyword": "엔비디아",
-    "title": "엔비디아 10-Q 분기보고서 (세부내용)",
-    "source": "SAVE PICK",
-    "url": "https://www.saveticker.com/news/news_l792WwWPC3Co",
-    "date": "2026-12-10",
-    "time": "06:47",
-    "published_at": "2026-12-10T06:47:54+09:00",
-    "origin": "SAVE",
-    "badge": "SAVE PICK",
-    "labels": [
-     "속보"
-    ],
-    "view_count": 60933,
-    "summary": "엔비디아는 지연 제출한 10-Q 분기보고서에서 젠슨 황 CEO 등 경영진의 사규 위반과 관련해 재무보고 내부통제에 '중대한 취약점(Materia...",
-    "keywords": [
-     "엔비디아"
-    ],
-    "companies": [
-     "NVDA"
-    ],
-    "is_top_story": true
-   },
-   {
-    "keyword": "",
-    "title": "케빈 워시 연준 의장 - 기자회견 (요약)",
-    "source": "SAVE PICK",
-    "url": "https://www.saveticker.com/news/news_DZsd5mbumyY-",
-    "date": "2026-12-10",
-    "time": "05:13",
-    "published_at": "2026-12-10T05:13:43+09:00",
-    "origin": "SAVE",
-    "badge": "SAVE PICK",
-    "labels": [
-     "속보",
-     "연준"
-    ],
-    "view_count": 42344,
-    "summary": "케빈 워시 연준 의장은 기자회견에서 FOMC가 만장일치로 기준금리를 25bp 올린 4.00~4.25%로 결정했으며, 이는 통화정책의 완화 정도를...",
-    "keywords": [],
-    "companies": [],
     "is_top_story": true
    }
   ],
@@ -5184,6 +5270,26 @@
     "importance": 0
    },
    {
+    "id": "12574",
+    "title": "무살렘 총재 (매파/투표권 X)",
+    "market": "us",
+    "date": "2026-12-14",
+    "time": "22:30",
+    "datetime": "2026-12-14T22:30:00+09:00",
+    "note": "",
+    "importance": 0
+   },
+   {
+    "id": "12575",
+    "title": "보우먼 부의장 (비둘기/투표권 O)",
+    "market": "us",
+    "date": "2026-12-15",
+    "time": "21:00",
+    "datetime": "2026-12-15T21:00:00+09:00",
+    "note": "",
+    "importance": 0
+   },
+   {
     "id": "12249",
     "title": "ADP 주간 고용변화 보고서 ★★",
     "market": "us",
@@ -5224,6 +5330,26 @@
     "importance": 3
    },
    {
+    "id": "12576",
+    "title": "보우먼 부의장 (비둘기/투표권 O)",
+    "market": "us",
+    "date": "2026-12-16",
+    "time": "00:00",
+    "datetime": "2026-12-16T00:00:00+09:00",
+    "note": "",
+    "importance": 0
+   },
+   {
+    "id": "12577",
+    "title": "윌리엄스 총재 (중립/투표권 O)",
+    "market": "us",
+    "date": "2026-12-16",
+    "time": "03:15",
+    "datetime": "2026-12-16T03:15:00+09:00",
+    "note": "",
+    "importance": 0
+   },
+   {
     "id": "12256",
     "title": "11월 소매판매 MoM ★★★",
     "market": "us",
@@ -5242,6 +5368,16 @@
     "datetime": "2026-12-16T22:30:00+09:00",
     "note": "이전: 6.8% 예측: 7.0%",
     "importance": 3
+   },
+   {
+    "id": "12578",
+    "title": "보우먼 부의장 (비둘기/투표권 O)",
+    "market": "us",
+    "date": "2026-12-16",
+    "time": "23:00",
+    "datetime": "2026-12-16T23:00:00+09:00",
+    "note": "",
+    "importance": 0
    },
    {
     "id": "12258",
@@ -5679,12 +5815,10 @@
    ]
   },
   "added": {
-   "keywords": 10,
-   "companies": 0
+   "keywords": 4,
+   "companies": 3
   },
-  "errors": [
-   "SAVE 직접 조회 불가: Cloudflare 봇 차단(Just a moment) — 익명 요청으로는 접근 불가"
-  ],
+  "errors": [],
   "site": "https://www.saveticker.com"
  },
  "filter": {
