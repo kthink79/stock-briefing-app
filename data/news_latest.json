@@ -643,6 +643,28 @@
    "query": "이란",
    "articles": [
     {
+     "keyword": "미국 이란 전쟁",
+     "title": "미 하원, 이란에 대한 트럼프 대통령의 전쟁 권한 제한 결의안 지지",
+     "source": "financial-juice",
+     "url": "https://www.saveticker.com/news/news_Qu6hfDX6Jig7",
+     "date": "2026-12-11",
+     "time": "07:40",
+     "published_at": "2026-12-11T07:40:10+09:00",
+     "origin": "SAVE",
+     "badge": "SAVE",
+     "labels": [
+      "속보"
+     ],
+     "view_count": 1049,
+     "summary": "",
+     "keywords": [
+      "미국 이란 전쟁",
+      "트럼프"
+     ],
+     "companies": [],
+     "is_top_story": false
+    },
+    {
      "keyword": "이란",
      "title": "英 \"7월 산업설비 사이버 공격, 이란 소행 가능성 매우 높아\"",
      "source": "뉴시스",
@@ -5166,10 +5188,90 @@
  "save": {
   "status": "live",
   "stale": false,
-  "fetched_at": "2026-12-10T22:51:09+09:00",
+  "fetched_at": "2026-12-11T09:37:05+09:00",
   "fetched_via": "browser-session",
   "count": 40,
   "top_stories": [
+   {
+    "keyword": "",
+    "title": "[내용 추가] 텍사스 전력망(ERCOT), AI 프로젝트 18건 연기",
+    "source": "블룸버그",
+    "url": "https://www.saveticker.com/news/news_2IMPA4J305hc",
+    "date": "2026-12-11",
+    "time": "08:26",
+    "published_at": "2026-12-11T08:26:53+09:00",
+    "origin": "SAVE",
+    "badge": "SAVE PICK",
+    "labels": [
+     "속보"
+    ],
+    "view_count": 13151,
+    "summary": "텍사스 전력신뢰성위원회(ERCOT)가 목요일 그레그 애벗 텍사스 주지사의 감사 지시 이후 AI 관련 프로젝트 18개를 연기함 - 이번에 연기...",
+    "keywords": [],
+    "companies": [],
+    "is_top_story": true
+   },
+   {
+    "keyword": "",
+    "title": "(카더라) 엔스케일, 자금난에 핵심 AI 데이터센터 부지 매각 검토",
+    "source": "파이낸셜타임스",
+    "url": "https://www.saveticker.com/news/news_2RPHJnZejibK",
+    "date": "2026-12-11",
+    "time": "04:32",
+    "published_at": "2026-12-11T04:32:53+09:00",
+    "origin": "SAVE",
+    "badge": "SAVE PICK",
+    "labels": [
+     "속보"
+    ],
+    "view_count": 16610,
+    "summary": "파이낸셜타임스(FT)는 소식통을 인용해 영국 AI 클라우드 업체 엔스케일(Nscale) 이사회가 AI 투매 등 시장 변동성으로 350억 달러 규...",
+    "keywords": [],
+    "companies": [
+     "NVDA"
+    ],
+    "is_top_story": true
+   },
+   {
+    "keyword": "",
+    "title": "젠슨 황 CEO - 의회 성명문",
+    "source": "SAVE PICK",
+    "url": "https://www.saveticker.com/news/news_CSNykU1HDYpB",
+    "date": "2026-12-11",
+    "time": "03:54",
+    "published_at": "2026-12-11T03:54:53+09:00",
+    "origin": "SAVE",
+    "badge": "SAVE PICK",
+    "labels": [
+     "정보"
+    ],
+    "view_count": 17885,
+    "summary": "크로퍼드 위원장님, 켈리 부위원장님, 하임스 간사님, 그리고 위원 여러분, 오늘 이 자리에 출석해 질의에 답변드릴 기회를 주셔서 감사합니다. 먼...",
+    "keywords": [],
+    "companies": [
+     "NVDA"
+    ],
+    "is_top_story": true
+   },
+   {
+    "keyword": "",
+    "title": "미국 11월 CPI 전월 대비 0.1% 하락…근원 CPI 0.2% 상승",
+    "source": "SAVE PICK",
+    "url": "https://www.saveticker.com/news/news_iWxw9Ux3SgG_",
+    "date": "2026-12-10",
+    "time": "22:36",
+    "published_at": "2026-12-10T22:36:22+09:00",
+    "origin": "SAVE",
+    "badge": "SAVE PICK",
+    "labels": [
+     "경제지표"
+    ],
+    "view_count": 30258,
+    "summary": "11월 소비자물가지수(CPI)는 전월 대비 0.1% 내려 10월(0.4% 상승)에서 하락 전환했으며, 전년 동월 대비로는 3.7% 상승함 -...",
+    "keywords": [],
+    "companies": [],
+    "is_top_story": true
+   },
    {
     "keyword": "",
     "title": "[재업] 11월 CPI - 기관별 예상치",
@@ -5183,7 +5285,7 @@
     "labels": [
      "정보"
     ],
-    "view_count": 40985,
+    "view_count": 43945,
     "summary": "",
     "keywords": [],
     "companies": [],
@@ -5202,7 +5304,7 @@
     "labels": [
      "정보"
     ],
-    "view_count": 12303,
+    "view_count": 13501,
     "summary": "AI 클라우드 기업 엔스케일이 자금 조달 문제로 앤트로픽을 위한 미 웨스트버지니아주 핵심 데이터센터(모나크 컴퓨트 캠퍼스) 건설을 일시 중단한다...",
     "keywords": [],
     "companies": [],
@@ -5221,7 +5323,7 @@
     "labels": [
      "속보"
     ],
-    "view_count": 59884,
+    "view_count": 60933,
     "summary": "엔비디아는 지연 제출한 10-Q 분기보고서에서 젠슨 황 CEO 등 경영진의 사규 위반과 관련해 재무보고 내부통제에 '중대한 취약점(Materia...",
     "keywords": [
      "엔비디아"
@@ -5245,7 +5347,7 @@
      "속보",
      "연준"
     ],
-    "view_count": 41802,
+    "view_count": 42344,
     "summary": "케빈 워시 연준 의장은 기자회견에서 FOMC가 만장일치로 기준금리를 25bp 올린 4.00~4.25%로 결정했으며, 이는 통화정책의 완화 정도를...",
     "keywords": [],
     "companies": [],
@@ -5253,56 +5355,6 @@
    }
   ],
   "calendar": [
-   {
-    "id": "12055",
-    "title": "11월 근원 CPI상승률 ★★★",
-    "market": "us",
-    "date": "2026-12-10",
-    "time": "22:30",
-    "datetime": "2026-12-10T22:30:00+09:00",
-    "note": "예측: 2.9% 실제: 2.9%",
-    "importance": 3
-   },
-   {
-    "id": "12056",
-    "title": "11월 CPI상승률 ★★★",
-    "market": "us",
-    "date": "2026-12-10",
-    "time": "22:30",
-    "datetime": "2026-12-10T22:30:00+09:00",
-    "note": "예측: 3.8% 실제: 3.7%",
-    "importance": 3
-   },
-   {
-    "id": "12057",
-    "title": "신규실업수당청구건수 ★★★",
-    "market": "us",
-    "date": "2026-12-10",
-    "time": "22:30",
-    "datetime": "2026-12-10T22:30:00+09:00",
-    "note": "이전: 181K 예측: 188.0K 실제: 193K",
-    "importance": 3
-   },
-   {
-    "id": "12079",
-    "title": "EIA 천연가스 재고 ★",
-    "market": "us",
-    "date": "2026-12-11",
-    "time": "00:30",
-    "datetime": "2026-12-11T00:30:00+09:00",
-    "note": "이전: -24Bcf",
-    "importance": 1
-   },
-   {
-    "id": "12080",
-    "title": "30년물 국채 입찰 ★★",
-    "market": "us",
-    "date": "2026-12-11",
-    "time": "03:00",
-    "datetime": "2026-12-11T03:00:00+09:00",
-    "note": "이전: 5.441%",
-    "importance": 2
-   },
    {
     "id": "12255",
     "title": "굴스비 총재 (중립/투표권 X)",
@@ -5530,7 +5582,7 @@
     "date": "2026-12-17",
     "time": "22:30",
     "datetime": "2026-12-17T22:30:00+09:00",
-    "note": "이전: 193K",
+    "note": "이전: 193K 예측: 190.0K",
     "importance": 3
    },
    {
@@ -5600,7 +5652,7 @@
     "date": "2026-12-18",
     "time": "00:30",
     "datetime": "2026-12-18T00:30:00+09:00",
-    "note": "",
+    "note": "이전: -23Bcf",
     "importance": 1
    },
    {
@@ -5822,6 +5874,16 @@
     "datetime": "2026-12-24T22:30:00+09:00",
     "note": "",
     "importance": 3
+   },
+   {
+    "id": "12491",
+    "title": "EIA 천연가스 재고 ★",
+    "market": "us",
+    "date": "2026-12-25",
+    "time": "00:30",
+    "datetime": "2026-12-25T00:30:00+09:00",
+    "note": "",
+    "importance": 1
    }
   ],
   "interests": {
@@ -5839,8 +5901,8 @@
    ]
   },
   "added": {
-   "keywords": 4,
-   "companies": 3
+   "keywords": 1,
+   "companies": 0
   },
   "errors": [],
   "site": "https://www.saveticker.com"
