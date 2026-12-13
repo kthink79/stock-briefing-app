@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-13T11:16:52+09:00",
- "generated_at_kst": "2026-12-13(일) 11:16",
+ "generated_at": "2026-12-14T01:12:32+09:00",
+ "generated_at_kst": "2026-12-14(월) 01:12",
  "source": "네이버 금융 실시간 (polling.finance.naver.com)",
  "market": {
   "indices": {
@@ -478,7 +478,7 @@
     "url": "https://markets.newyorkfed.org/api/rates/unsecured/effr/last/1.json",
     "status": "ok",
     "stale": false,
-    "checked_at": "2026-12-13T11:13:42+09:00"
+    "checked_at": "2026-12-14T01:10:58+09:00"
    },
    "KR": {
     "rate": 3.25,
@@ -487,7 +487,7 @@
     "url": "https://www.bok.or.kr/portal/singl/baseRate/list.do?dataSeCd=01&menuNo=200643",
     "status": "ok",
     "stale": false,
-    "checked_at": "2026-12-13T11:13:42+09:00"
+    "checked_at": "2026-12-14T01:10:58+09:00"
    }
   },
   "session": {
@@ -858,24 +858,24 @@
   "sector_news": [
    {
     "tag": "반도체",
-    "text": "반도체 수출 신기록에도…외국인, 하루에 삼전·닉스 1.8조 던졌다",
-    "date": "2026-12-13",
-    "source": "시사저널",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1VRXVvbU1DNHcxRHZMLVRUWHVMZjU5UzlYcWpPck9HTVRZQUV6Q3ZDTnNNQ0VsUUdUeUpqYTJOUHVCRVFiZ0hybjJSZ0F2dHhIdHR5OXdTVmlZX19NT3ZoV1BaZHkzTjZDcTZSai1Cd9IBc0FVX3lxTE5DTVFpR1hBSlNQM0VfNjRYUDRyS0M5LUdNNlRKdHpXbjdwU0R2Y08tZDJ4MWZNaS1MRG1Xa0loVVdlTE8xRm9zOEhSWVRlVmlwUnlJSmlWb3lKR2V2TUxPa1FsTjZQdDBKeFVVTFRwcHFTdlU?oc=5"
+    "text": "中 바이두, 엔비디아 수출통제 칩 6144개 사용 정황",
+    "date": "2026-12-14",
+    "source": "글로벌이코노믹",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOHZidF92VlNfck1NX0c4bHMxSEN0YmZyOVJ0WDI4UUtNZUQ3anF5MEEtdmd5bVpucmtaZUl0d0hzcDRHcVMzQ2t3bzB5UEN1ZEtqZnRKR0ZXbU5wV2JvU2FuNXp2bkFjN2FGTGszRE11SzNyR0l6bDFTUlNhS1poNUFB?oc=5"
    },
    {
     "tag": "국내증시",
-    "text": "AI 우려에 5000선 위태로운 코스피…오라클·마이크론에 쏠린 눈",
+    "text": "외국인 다시 떠난 코스피…반도체주 운명 달린 ‘오라클·마이크론’ [증시 예보]",
     "date": "2026-12-13",
-    "source": "뉴스1",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mcGh5R3QzTFNMY29zVzg1OFR0Nmp3RDA2c2pxeGVBdnRaN2ZMT2otb1VEUDlDUXhRa3A4QTFOUGNsTG9rWnZ0LVQ5dmlhU2Zza0o0Xy15bnYwTU5uZ1ZB?oc=5"
+    "source": "헤럴드경제",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FUFVoUXJNSVFTcldzdVQ5aFdfUzBYMFEtcHEtUGlDQ3FYUnJVRXFLU3lLWllMRlVlSVlNeTlKU2U4N1pkQ29NZ2lYZk1VU0pMcldEOWZR?oc=5"
    },
    {
     "tag": "AI",
-    "text": "AI 데이터센터 기가에너지, 4억6,500만 달러 투자유치",
-    "date": "2026-12-13",
-    "source": "와우테일",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9QdWQ5eS1SVXBCV2Z2NmhZVjlIQ1pZRWUwWGY1cFphOGwwXzNVOE5qUmV1c2liRjliSHU1Q0J2MU43ckpaV0d0NWd0aUR2NzQ?oc=5"
+    "text": "“美 투자, 데이터센터 정책 내놓기 전까지 관망 필요” [투자 고수]",
+    "date": "2026-12-14",
+    "source": "세계일보",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1QSnRIRXNuaDU3ZWFkT0psMXgyczZBX1BoYUdnUUg5RGFOblJDNUEtZlBQRTJiQkJKUFhZM054TVcwZmZES2NXU2xyckEtZDRFUlA3dkh5a2rSAVRBVV95cUxOYTZ3dk95QmlxNHozZUUyNnRrZFZFaFhaZVExamlCZlB5SENEanIycEpYc2NBeGNrejB3NlFwS3ZmSGlBeEdjVEtpRkd4X2RBQTFTV0M?oc=5"
    }
   ]
  }
