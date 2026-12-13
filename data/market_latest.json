@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-12T19:34:20+09:00",
- "generated_at_kst": "2026-12-12(토) 19:34",
+ "generated_at": "2026-12-13T11:16:52+09:00",
+ "generated_at_kst": "2026-12-13(일) 11:16",
  "source": "네이버 금융 실시간 (polling.finance.naver.com)",
  "market": {
   "indices": {
@@ -478,7 +478,7 @@
     "url": "https://markets.newyorkfed.org/api/rates/unsecured/effr/last/1.json",
     "status": "ok",
     "stale": false,
-    "checked_at": "2026-12-12T19:31:21+09:00"
+    "checked_at": "2026-12-13T11:13:42+09:00"
    },
    "KR": {
     "rate": 3.25,
@@ -487,7 +487,7 @@
     "url": "https://www.bok.or.kr/portal/singl/baseRate/list.do?dataSeCd=01&menuNo=200643",
     "status": "ok",
     "stale": false,
-    "checked_at": "2026-12-12T19:31:21+09:00"
+    "checked_at": "2026-12-13T11:13:42+09:00"
    }
   },
   "session": {
@@ -858,24 +858,24 @@
   "sector_news": [
    {
     "tag": "반도체",
-    "text": "반도체 수출 243% 늘었는데 주가는 7% 하락…'AI 데이터센터 자금난'이 코스피 끌어내렸다",
-    "date": "2026-12-12",
-    "source": "www.issueon.co.kr",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFByUXgzazVHVmppVEFaSXlRamUtcTZyMWp1M0xTbEVZb24zODVYNHAxcGpFT3VFRjlKVTM3RUoySVNoWUIyTUNVZ2xHN0N5M1dNWVpCb0NpYkVURExweEZmT25wbWhEY3FMdThV?oc=5"
+    "text": "반도체 수출 신기록에도…외국인, 하루에 삼전·닉스 1.8조 던졌다",
+    "date": "2026-12-13",
+    "source": "시사저널",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1VRXVvbU1DNHcxRHZMLVRUWHVMZjU5UzlYcWpPck9HTVRZQUV6Q3ZDTnNNQ0VsUUdUeUpqYTJOUHVCRVFiZ0hybjJSZ0F2dHhIdHR5OXdTVmlZX19NT3ZoV1BaZHkzTjZDcTZSai1Cd9IBc0FVX3lxTE5DTVFpR1hBSlNQM0VfNjRYUDRyS0M5LUdNNlRKdHpXbjdwU0R2Y08tZDJ4MWZNaS1MRG1Xa0loVVdlTE8xRm9zOEhSWVRlVmlwUnlJSmlWb3lKR2V2TUxPa1FsTjZQdDBKeFVVTFRwcHFTdlU?oc=5"
    },
    {
     "tag": "국내증시",
-    "text": "외국인 2.7조 던졌다…'AI 투자 불안'에 코스피 5.36% 급락",
-    "date": "2026-12-12",
-    "source": "미래경제",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DY0dXbG8xSVJnQXJmQjhtUkt2ZW01NkQ3Wm1TMEtfZUFBZGIzZ19oME1oMUppaFJoZUJNTFRnS3JCSlRUNWtrQkZ5a0xpRG5idkQxT1RzWWRubUIxSFM5amt3eFR0bS1mMkhPdA?oc=5"
+    "text": "AI 우려에 5000선 위태로운 코스피…오라클·마이크론에 쏠린 눈",
+    "date": "2026-12-13",
+    "source": "뉴스1",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mcGh5R3QzTFNMY29zVzg1OFR0Nmp3RDA2c2pxeGVBdnRaN2ZMT2otb1VEUDlDUXhRa3A4QTFOUGNsTG9rWnZ0LVQ5dmlhU2Zza0o0Xy15bnYwTU5uZ1ZB?oc=5"
    },
    {
     "tag": "AI",
-    "text": "美 AI 데이터센터 또 건설 중단…\"대거 망할 것\" 머스크 경고 현실화?",
-    "date": "2026-12-12",
-    "source": "머니투데이",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUR2g2akxrZFVZQXBJdGxYOHlTS3RhZWtuRXdPX0tHSURMS2x4VDVwR3l5a0MtU295WmlpbDdZdUJsVmpjR2hKYzBNUkYxY3pHQi0yUkU3eldCRXZBWlhOTC1Fa0JIZnJ20gFuQVVfeXFMT0o5Znh4bnN2UXk3TG1NcHNuUUNLME41ZlpOQVRvcHF0QzZmdjdIZ2VtSkVWLTd0SXg5dlBscnhRQmdsaXBRVmNwc3IwZVJGN2xmYTBtS0YxYU1BZmh2MXhuSEVRdEJZT2tXMXp2OGc?oc=5"
+    "text": "AI 데이터센터 기가에너지, 4억6,500만 달러 투자유치",
+    "date": "2026-12-13",
+    "source": "와우테일",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9QdWQ5eS1SVXBCV2Z2NmhZVjlIQ1pZRWUwWGY1cFphOGwwXzNVOE5qUmV1c2liRjliSHU1Q0J2MU43ckpaV0d0NWd0aUR2NzQ?oc=5"
    }
   ]
  }
