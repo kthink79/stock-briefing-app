@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "source": "SAVE(세이브티커) saveticker.com",
- "fetched_at": "2026-12-14T08:41:32+09:00",
+ "fetched_at": "2026-12-14T21:40:13+09:00",
  "fetched_via": "browser-session",
  "interests": {
   "keywords": [
@@ -20,103 +20,524 @@
  "count": 40,
  "news": [
   {
-   "keyword": "",
-   "title": "[로이터 뉴스 스케줄] 그리니치 표준시 23시/미 동부시간 18시",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_cPCx-yXong7k",
+   "keyword": "엔비디아",
+   "title": "딥시크, 엔비디아·화웨이 칩 활용한 최신 AI 모델 공개",
+   "source": "SAVE PICK",
+   "url": "https://www.saveticker.com/news/news_utd2YrDCPQC-",
    "date": "2026-12-14",
-   "time": "07:59",
-   "published_at": "2026-12-14T07:59:10+09:00",
+   "time": "20:59",
+   "published_at": "2026-12-14T20:59:12+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "속보"
+   ],
+   "view_count": 8761,
+   "summary": "딥시크가 엔비디아와 화웨이 어센드(Ascend) 950DT 칩을 함께 활용해 학습한 최신 AI 모델 'DeepSeek-V4.1-Flash-121...",
+   "keywords": [
+    "엔비디아"
+   ],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "엔비디아",
+   "title": "딥시크, 엔비디아·화웨이 칩 사용해 플래시 모델 업그레이드 - 보도 $NVDA",
+   "source": "financial-juice",
+   "url": "https://www.saveticker.com/news/news_syCPswq5cPCz",
+   "date": "2026-12-14",
+   "time": "20:58",
+   "published_at": "2026-12-14T20:58:13+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [
+    "속보"
+   ],
+   "view_count": 442,
+   "summary": "",
+   "keywords": [
+    "엔비디아"
+   ],
+   "companies": [
+    "NVDA"
+   ],
+   "is_top_story": false
+  },
+  {
+   "keyword": "",
+   "title": "[모닝브리핑 미주] 2026년을 위한 마지막 추진",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_030qBBe9rwqq",
+   "date": "2026-12-14",
+   "time": "20:31",
+   "published_at": "2026-12-14T20:31:32+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [
+    "시황/분석"
+   ],
+   "view_count": 123,
+   "summary": "여기에 표명된 견해는 로이터 칼럼니스트인 필자의 견해다. 마이크 돌런 12월 14일 (로이터) - 롤러코스터 같은 2026년의 마지막 온...",
+   "keywords": [],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "",
+   "title": "[미국증시] 매도세 이후 AI 주식이 안정세를 보이면서 미국 주가지수 선물은 보합세",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_MVj-bByNaiV3",
+   "date": "2026-12-14",
+   "time": "20:04",
+   "published_at": "2026-12-14T20:04:23+09:00",
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [
     "종합"
    ],
-   "view_count": 28,
-   "summary": "그리니치표준시(GMT) 오후 11시/미 동부시간(ET) 오후 6시 기준 로이터 텍스트 서비스의 주요 기사와 향후 취재 계획은 다음과 같다. 뉴스...",
+   "view_count": 191,
+   "summary": "미국, 영국 및 유럽 주식시장에 관한 로이터 라이브 블로그를 보려면 LIVE/를 클릭하거나 뉴스 창에 LIVE/를 입력하라. 선물: 다우 0...",
    "keywords": [],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "트럼프",
-   "title": "이스라엘 총리 아이젠코트, 다음 주 플로리다에서 트럼프 대통령과 만날 가능성: 이스라엘 고위 당국자",
-   "source": "financial-juice",
-   "url": "https://www.saveticker.com/news/news_G4Wpa4h2ZCCA",
-   "date": "2026-12-14",
-   "time": "02:37",
-   "published_at": "2026-12-14T02:37:08+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [
-    "속보"
-   ],
-   "view_count": 525,
-   "summary": "",
-   "keywords": [
-    "트럼프"
-   ],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "트럼프",
-   "title": "이스라엘 방송사: 아이젠코트 이스라엘 총리, 다음 주 마러라고에서 트럼프 대통령 방문 예정",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_X7ptyMCvEqv1",
-   "date": "2026-12-14",
-   "time": "02:35",
-   "published_at": "2026-12-14T02:35:14+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [
-    "속보"
-   ],
-   "view_count": 295,
-   "summary": "",
-   "keywords": [
-    "트럼프"
-   ],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "미국 이란 전쟁",
-   "title": "사우디 국방장관, 트럼프 대통령 만나 이란 긴장 완화 촉구: 악시오스",
-   "source": "financial-juice",
-   "url": "https://www.saveticker.com/news/news_Z_0R31R-n6pn",
-   "date": "2026-12-14",
-   "time": "01:03",
-   "published_at": "2026-12-14T01:03:11+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [
-    "속보"
-   ],
-   "view_count": 859,
-   "summary": "",
-   "keywords": [
-    "미국 이란 전쟁",
-    "트럼프"
-   ],
    "companies": [],
    "is_top_story": false
   },
   {
    "keyword": "",
-   "title": "[2보] 미 무역대표부 수장, 베트남이 미국산 산업재 관세를 0으로 인하할 것이라고 밝혀",
+   "title": "[로이터 뉴스 스케줄] 그리니치 표준시 오전 11시/미 동부시간 오전 6시",
    "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_WojzcSQkLDR_",
+   "url": "https://www.saveticker.com/news/news_Pr1N1b7uVNT7",
    "date": "2026-12-14",
-   "time": "00:53",
-   "published_at": "2026-12-14T00:53:12+09:00",
+   "time": "20:01",
+   "published_at": "2026-12-14T20:01:43+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [
+    "종합"
+   ],
+   "view_count": 32,
+   "summary": "로이터 텍스트 서비스의 주요 뉴스와 예정된 취재 계획을 GMT 오전 11시/ET 오전 6시 기준으로 전한다. 전체 뉴스·행사 일정은 Reuter...",
+   "keywords": [],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "",
+   "title": "[이머징] 지역 경제지표 발표를 앞두고 신흥시장 주식·외환 상승; G20 정상회의에 관심 집중",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_gKqlXvnM1ZSE",
+   "date": "2026-12-14",
+   "time": "19:58",
+   "published_at": "2026-12-14T19:58:33+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [
+    "종합"
+   ],
+   "view_count": 30,
+   "summary": "남아프리카공화국 인플레이션 지표, 화요일 발표 예정 피치, 베냉 신용등급 상향…전망은 안정적 루마니아 11월 인플레이션 둔화, 금리 인하...",
+   "keywords": [],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "",
+   "title": "오라클 - 실적 컨센서스 (위스퍼링 넘버 및 내재 변동성)",
+   "source": "SAVE PICK",
+   "url": "https://www.saveticker.com/news/news_VoVYoFKH5Iuq",
+   "date": "2026-12-14",
+   "time": "19:52",
+   "published_at": "2026-12-14T19:52:33+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "정보"
+   ],
+   "view_count": 17303,
+   "summary": "",
+   "keywords": [],
+   "companies": [],
+   "is_top_story": true
+  },
+  {
+   "keyword": "엔비디아",
+   "title": "(카더라) 미 초당파 상원의원들, 상무장관에 엔비디아 AI 칩 수출 단속 강화 촉구",
+   "source": "워싱턴포스트",
+   "url": "https://www.saveticker.com/news/news_eKGyOWfjKgf9",
+   "date": "2026-12-14",
+   "time": "19:10",
+   "published_at": "2026-12-14T19:10:54+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "정보"
+   ],
+   "view_count": 6640,
+   "summary": "워싱턴포스트(WP)는 서한 초안을 확인해, 엘리자베스 워런 의원이 이끄는 미 초당파 상원의원들이 목요일 하워드 러트닉 상무장관의 상원 은행위원...",
+   "keywords": [
+    "엔비디아"
+   ],
+   "companies": [
+    "NVDA"
+   ],
+   "is_top_story": false
+  },
+  {
+   "keyword": "",
+   "title": "[글로벌] 중앙은행 회의를 앞두고 글로벌 주식 상승, 유로화는 21개월 저점 부근 유지",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_BhN68vm83suV",
+   "date": "2026-12-14",
+   "time": "19:09",
+   "published_at": "2026-12-14T19:09:25+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [
+    "종합"
+   ],
+   "view_count": 68,
+   "summary": "첫 문단을 다시 쓰고 배경 설명을 추가 유럽 증시 소폭 상승, 기술주 강세…월가 선물 상승세 오라클·마이크론 실적과 루트닉 증언 주목 ...",
+   "keywords": [],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "트럼프",
+   "title": "[수정] 트럼프 대통령, G20 정상회의 위해 플로리다 남부에 세계 지도자들 소집",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news__ZW6hGYCa6k5",
+   "date": "2026-12-14",
+   "time": "19:00",
+   "published_at": "2026-12-14T19:00:24+09:00",
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 124,
-   "summary": "배경과 맥락을 포함해 계속 업데이트 안드레아 샬랄, 프란체스코 과라스시오 기자 플로리다주 도럴, 12월 13일 (로이터) - 미국의 최고...",
+   "view_count": 188,
+   "summary": "6항의 오타 수정: 'wold'가 아니라 'would' 트럼프 대통령, 월요일 베트남과 무역협정 서명 예정 트럼프 대통령과 시진핑, 화요...",
+   "keywords": [
+    "트럼프"
+   ],
+   "companies": [
+    "NVDA"
+   ],
+   "is_top_story": false
+  },
+  {
+   "keyword": "트럼프",
+   "title": "금일 백악관 일정",
+   "source": "SAVE PICK",
+   "url": "https://www.saveticker.com/news/news_tkbaX-F0SRlI",
+   "date": "2026-12-14",
+   "time": "18:20",
+   "published_at": "2026-12-14T18:20:35+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "정보"
+   ],
+   "view_count": 4534,
+   "summary": "26년 12월 15일 (화) - 한국시간 00:00 - 미국 - 트럼프 대통령 'G20 환영식' 04:15 - 미국 - 트럼프 대통령 '튀르...",
+   "keywords": [
+    "트럼프"
+   ],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "트럼프",
+   "title": "트럼프 “인도와 무역협상 타결에 매우 근접”",
+   "source": "블룸버그",
+   "url": "https://www.saveticker.com/news/news_vYcyFHdG0WdZ",
+   "date": "2026-12-14",
+   "time": "17:41",
+   "published_at": "2026-12-14T17:41:19+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "정보"
+   ],
+   "view_count": 5134,
+   "summary": "트럼프 대통령은 G20 정상회의 참석을 위해 마이애미에 도착한 뒤 1년 넘게 이어진 인도와의 무역협상 타결에 매우 가까워졌다고 밝혔으며, 정상회...",
+   "keywords": [
+    "트럼프"
+   ],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "엔비디아",
+   "title": "(카더라) 삼성전자, 내년 3월 HBM4E 세계 최초 양산 추진",
+   "source": "서울경제",
+   "url": "https://www.saveticker.com/news/news_Bx-k6GUegxYb",
+   "date": "2026-12-14",
+   "time": "17:38",
+   "published_at": "2026-12-14T17:38:05+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "정보"
+   ],
+   "view_count": 15763,
+   "summary": "서울경제는 관계자를 인용해 삼성전자가 엔비디아의 차세대 AI 가속기 '베라 루빈 울트라' 출시에 맞춰 7세대 고대역폭메모리(HBM4E) 양산 시...",
+   "keywords": [
+    "엔비디아",
+    "HBM"
+   ],
+   "companies": [
+    "005930"
+   ],
+   "is_top_story": true
+  },
+  {
+   "keyword": "",
+   "title": "시진핑, 미·중 회동 앞두고 EU·독일 정상과 연쇄 회동",
+   "source": "블룸버그",
+   "url": "https://www.saveticker.com/news/news_0KX98HDr4S4N",
+   "date": "2026-12-14",
+   "time": "17:18",
+   "published_at": "2026-12-14T17:18:41+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "정보"
+   ],
+   "view_count": 3097,
+   "summary": "시진핑 중국 국가주석은 미국 플로리다 G20 정상회의를 앞두고 마이애미에서 EU 지도부와 1년여 만에 회담했으며, 프리드리히 메르츠 독일 총리와...",
    "keywords": [],
    "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "",
+   "title": "베이징의 시장 안정화 약속 이후 중국 주식 상승; G20 회의에 관심 집중",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news__XDD0bdCNNim",
+   "date": "2026-12-14",
+   "time": "17:18",
+   "published_at": "2026-12-14T17:18:21+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [],
+   "view_count": 72,
+   "summary": "종가 업데이트 상하이, 12월 14일 (로이터) - 베이징이 시장 안정화 공약을 재차 밝힌 뒤 월요일 중국과 홍콩 증시가 상승한 가운데, 거...",
+   "keywords": [],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "",
+   "title": "유가, 후티 반군의 추가 공격 우려에 반등",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_6Qr1JHtGj6NI",
+   "date": "2026-12-14",
+   "time": "17:03",
+   "published_at": "2026-12-14T17:03:20+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "에너지"
+   ],
+   "view_count": 5924,
+   "summary": "유가는 지난 금요일 약 6% 급락하며 4개월 만의 최저치로 밀렸으나, 후티 반군의 사우디아라비아 추가 공격 우려가 미국과 이스라엘의 정치적 변화...",
+   "keywords": [],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "",
+   "title": "[칼럼] 민주당은 미국 핵심 광물 거래를 무산시키지 말고 바로잡아야 한다: 모에렌하우트와 젤러",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_k3bJWaunviri",
+   "date": "2026-12-14",
+   "time": "17:02",
+   "published_at": "2026-12-14T17:02:16+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [],
+   "view_count": 83,
+   "summary": "ROI-민주당은 미국 핵심 광물 거래를 무산시키지 말고 바로잡아야 한다: 모에렌하우트와 젤러 여기 표현된 견해는 컬럼비아대학교 글로벌 에너지 정...",
+   "keywords": [],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "트럼프",
+   "title": "[2보] 베트남, 미국 무역 협정에 앞서 보잉 계약과 트럼프 타워 승인 발표",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_laLuo5Xxl_ME",
+   "date": "2026-12-14",
+   "time": "16:44",
+   "published_at": "2026-12-14T16:44:20+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [],
+   "view_count": 126,
+   "summary": "하노이 지방정부, 9억 달러 규모 트럼프 타워 개발 승인 베트남 항공사 선푸꾸옥, 최대 20대의 보잉 777-9 항공기 주문…가치 195억 ...",
+   "keywords": [
+    "트럼프"
+   ],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "트럼프",
+   "title": "베트남, 대미 무역협정 앞두고 228억 달러 규모 보잉 항공기 계약 발표",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_WKHbV1S1m0rM",
+   "date": "2026-12-14",
+   "time": "16:21",
+   "published_at": "2026-12-14T16:21:10+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "정보"
+   ],
+   "view_count": 3538,
+   "summary": "베트남 정부는 미국과의 무역협정 체결을 앞두고 월요일 대규모 보잉 항공기 구매·리스 계약과 하노이 내 9억 달러 규모의 트럼프타워 건설 승인을 ...",
+   "keywords": [
+    "트럼프"
+   ],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "엔비디아",
+   "title": "AI 칩 담보 대출·리스 금융 2,000억 달러 돌파… 대부분 올해 조달",
+   "source": "파이낸셜타임스",
+   "url": "https://www.saveticker.com/news/news_8ygcnTjMlvfq",
+   "date": "2026-12-14",
+   "time": "16:02",
+   "published_at": "2026-12-14T16:02:00+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "정보"
+   ],
+   "view_count": 9005,
+   "summary": "파이낸셜타임스(FT) 집계에 따르면 AI 기업과 신생 클라우드 업체들이 엔비디아·구글의 반도체 구매 자금을 부채로 조달하면서, AI 반도체 담보...",
+   "keywords": [
+    "엔비디아"
+   ],
+   "companies": [
+    "NVDA",
+    "AVGO"
+   ],
+   "is_top_story": false
+  },
+  {
+   "keyword": "",
+   "title": "[귀금속] 연준 금리 인상 우려에 금값 하락…인플레이션 데이터에 주목",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_EdEUYvySHuLC",
+   "date": "2026-12-14",
+   "time": "15:49",
+   "published_at": "2026-12-14T15:49:28+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [
+    "시황/분석"
+   ],
+   "view_count": 99,
+   "summary": "가격 업데이트 연준 정책 결정자들, 인플레이션 경로에 우려 표명 미국 생산자물가지수 데이터 화요일 발표 예정 현물 금, 3,639달러...",
+   "keywords": [],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "미국 이란 전쟁",
+   "title": "트럼프, 이란 군사작전 제한 시 국방수권법 거부권 행사 가능성 시사",
+   "source": "블룸버그",
+   "url": "https://www.saveticker.com/news/news_p8_9xxFAzeYc",
+   "date": "2026-12-14",
+   "time": "15:46",
+   "published_at": "2026-12-14T15:46:43+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "정보"
+   ],
+   "view_count": 19444,
+   "summary": "트럼프 대통령은 이란에 대한 공격적 군사작전을 제한하는 조항이 국방수권법(NDAA)에 포함될 경우 거부권을 행사할 수 있다고 시사함 - 민주...",
+   "keywords": [
+    "미국 이란 전쟁",
+    "트럼프"
+   ],
+   "companies": [],
+   "is_top_story": true
+  },
+  {
+   "keyword": "",
+   "title": "오픈AI 신형 AI 모델 순항…성능·비용 경쟁력 입증",
+   "source": "블룸버그",
+   "url": "https://www.saveticker.com/news/news_j_wYJJb0MyI_",
+   "date": "2026-12-14",
+   "time": "15:35",
+   "published_at": "2026-12-14T15:35:28+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "정보"
+   ],
+   "view_count": 8340,
+   "summary": "오픈AI의 최신 모델 'GPT-6.3 아스트라'가 벤치마크에서 좋은 성적을 거두고 초기 사용자들의 호평을 받으며, 불과 몇 주 전 출시된 이전 ...",
+   "keywords": [],
+   "companies": [],
+   "is_top_story": true
+  },
+  {
+   "keyword": "",
+   "title": "앤트로픽 CEO \"출시를 포기할 정도로 위험한 AI 모델은 없다\"",
+   "source": "블룸버그/CBS",
+   "url": "https://www.saveticker.com/news/news_18Ks-PdoBueF",
+   "date": "2026-12-14",
+   "time": "15:22",
+   "published_at": "2026-12-14T15:22:16+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "정보"
+   ],
+   "view_count": 12111,
+   "summary": "앤트로픽의 다리오 아모데이 CEO는 CBS '60미닛' 인터뷰에서 출시하기에 너무 위험하거나 예측 불가능하다고 판단한 자사 AI 모델은 없다고 ...",
+   "keywords": [],
+   "companies": [],
+   "is_top_story": true
+  },
+  {
+   "keyword": "",
+   "title": "월가 기술주 반등과 낙관적인 단칸 조사에 일본 닛케이 상승",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_8VC4pumJsgNP",
+   "date": "2026-12-14",
+   "time": "12:09",
+   "published_at": "2026-12-14T12:09:28+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [],
+   "view_count": 391,
+   "summary": "록키 스위프트 기자 도쿄, 12월 14일 (로이터) - 일본 닛케이 평균주가는 월요일 미국 기술주 반등에 발맞춰 상승했으며, 기업 심리가 3...",
+   "keywords": [],
+   "companies": [
+    "NVDA"
+   ],
+   "is_top_story": false
+  },
+  {
+   "keyword": "",
+   "title": "[3보] CEO의 약 9억 달러 규모 상장폐지 인수 제안 후 Maas Group 주가 급등",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_ioYI0eThosjb",
+   "date": "2026-12-14",
+   "time": "10:14",
+   "published_at": "2026-12-14T10:14:14+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [],
+   "view_count": 180,
+   "summary": "주가는 장중 19개월 만에 가장 큰 상승률을 기록했다 이번 제안은 12월 11일 종가보다 26.5% 높은 가격이다 50억 달러 규모 Fi...",
+   "keywords": [],
+   "companies": [
+    "NVDA"
+   ],
    "is_top_story": false
   },
   {
@@ -130,7 +551,7 @@
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 602,
+   "view_count": 654,
    "summary": "트럼프 대통령과 시진핑, 칩·대만 둘러싼 긴장 속 올해 네 번째 대면 회동 푸틴은 원격으로 참석할 예정…우크라이나 관련 진전 전망 어두워져 ...",
    "keywords": [
     "트럼프"
@@ -151,54 +572,12 @@
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 441,
+   "view_count": 486,
    "summary": "17항에는 푸틴 대통령이 원격으로 참석할 것이라는 내용이 추가되고, 23항에는 영국의 버넘이 AI 규제에서 영국이 주도적 역할을 맡도록 모색한다...",
    "keywords": [],
    "companies": [
     "NVDA"
    ],
-   "is_top_story": false
-  },
-  {
-   "keyword": "트럼프",
-   "title": "(카더라) G20 미·중 정상회동 앞두고 양국 AI 협의 교착",
-   "source": "파이낸셜타임스",
-   "url": "https://www.saveticker.com/news/news_NFQxLlXFJz5C",
-   "date": "2026-12-13",
-   "time": "23:36",
-   "published_at": "2026-12-13T23:36:11+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE PICK",
-   "labels": [
-    "정보"
-   ],
-   "view_count": 5173,
-   "summary": "파이낸셜타임스(FT)는 소식통을 인용해, G20 정상회의에서 트럼프 대통령과 시진핑 국가주석의 회동을 앞두고 미·중 간 공식 AI 협의가 교...",
-   "keywords": [
-    "트럼프"
-   ],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "트럼프",
-   "title": "시진핑-트럼프 마이애미 회담 앞두고 미·중 AI 대화 교착: FT",
-   "source": "financial-juice",
-   "url": "https://www.saveticker.com/news/news_8F0gxuhXMDeT",
-   "date": "2026-12-13",
-   "time": "23:22",
-   "published_at": "2026-12-13T23:22:09+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [
-    "속보"
-   ],
-   "view_count": 708,
-   "summary": "",
-   "keywords": [
-    "트럼프"
-   ],
-   "companies": [],
    "is_top_story": false
   },
   {
@@ -212,7 +591,7 @@
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 2116,
+   "view_count": 2201,
    "summary": "블룸버그 통신에 따르면, AI 투자 열풍을 타고 세계 최대 단일 종목 레버리지 펀드로 커졌던 홍콩 상장 SK하이닉스 2배 레버리지 상품이 폭락...",
    "keywords": [],
    "companies": [
@@ -231,67 +610,12 @@
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 3224,
+   "view_count": 3339,
    "summary": "연합뉴스는 소식통을 인용해, 삼성전자가 국내 반도체 스타트업 리벨리온에 약 3,000억 원 규모의 지분 투자를 검토하고 있다고 보도함 - 삼...",
    "keywords": [],
    "companies": [
     "005930"
    ],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "[로이터 뉴스 스케줄] 그리니치 표준시 11시/미 동부시간 6시",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_HtuN-vsmAACq",
-   "date": "2026-12-13",
-   "time": "20:02",
-   "published_at": "2026-12-13T20:02:17+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [
-    "종합"
-   ],
-   "view_count": 180,
-   "summary": "로이터 텍스트 서비스의 주요 기사와 향후 취재 계획을 1100 GMT/0600 ET 기준으로 소개한다. 뉴스와 행사 전체 일정은 로이터 커넥트의...",
-   "keywords": [],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "[2보] 영국의 버넘, 야심 찬 AI 목표를 안고 G20으로 향해",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_62SvRnfqLd2w",
-   "date": "2026-12-13",
-   "time": "18:24",
-   "published_at": "2026-12-13T18:24:17+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [],
-   "view_count": 342,
-   "summary": "영국 지도자, G20서 AI에 대한 인간 통제 원칙 추진 번햄, 프런티어 AI 안전 기준을 갖고 참석 총리, 우크라이나 우려도 제기할 예...",
-   "keywords": [],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "[로이터 뉴스 스케줄] 그리니치 표준시 오전 6시/동부 시간 오후 2시",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_2FRATh_dEhMr",
-   "date": "2026-12-13",
-   "time": "15:01",
-   "published_at": "2026-12-13T15:01:09+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [
-    "종합"
-   ],
-   "view_count": 199,
-   "summary": "오전 6시 GMT/오후 2시 SGT 기준 로이터 텍스트 서비스의 주요 기사와 예정 취재 계획을 전한다. 뉴스와 행사 전체 일정은 로이터 커넥트의...",
-   "keywords": [],
-   "companies": [],
    "is_top_story": false
   },
   {
@@ -307,7 +631,7 @@
    "labels": [
     "정보"
    ],
-   "view_count": 14415,
+   "view_count": 15459,
    "summary": "월스트리트저널(WSJ)은 사안에 정통한 소식통들을 인용해, 소프트뱅크가 모듈형 데이터센터 스타트업 스카이볼트(SkyVault)를 인수한 뒤 전...",
    "keywords": [],
    "companies": [
@@ -326,7 +650,7 @@
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 1412,
+   "view_count": 1431,
    "summary": "제품 경쟁력, 비전, 리더십 및 시장 성과 인정 AI 메모리 포트폴리오 전반에서 HBM 기술 리더십을 확대하고 사상 최고 실적 달성 차세...",
    "keywords": [
     "HBM"
@@ -334,78 +658,6 @@
    "companies": [
     "000660"
    ],
-   "is_top_story": false
-  },
-  {
-   "keyword": "트럼프",
-   "title": "트럼프, 15일 시진핑과 만찬 회동…미·중 무역 현안 논의",
-   "source": "CNBC",
-   "url": "https://www.saveticker.com/news/news_NN3CiKOYjY_-",
-   "date": "2026-12-13",
-   "time": "08:28",
-   "published_at": "2026-12-13T08:28:35+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE PICK",
-   "labels": [
-    "정보"
-   ],
-   "view_count": 11626,
-   "summary": "CNBC는 백악관 관계자들을 인용해, 트럼프 대통령이 다음 주 플로리다에서 열리는 G20 정상회의에서 베트남과 무역협정을 체결하고 시진핑 중국...",
-   "keywords": [
-    "트럼프"
-   ],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "[5보] 캐나다와 인도, 농산물 관세 양보와 투자 약속을 담은 무역 협정 체결",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_LVCM-TP1f-oJ",
-   "date": "2026-12-13",
-   "time": "07:21",
-   "published_at": "2026-12-13T07:21:12+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [],
-   "view_count": 139,
-   "summary": "양국 교역의 95%에 부과되는 관세 인하 또는 철폐될 것이라고 카니 총리 밝혀 인도, 이번 합의가 경제 통합을 촉진할 것이라고 밝혀 양국...",
-   "keywords": [],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "캐니 “캐나다, 인도와 무역협정 협상 마무리”",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_nQmNIieF9q3-",
-   "date": "2026-12-13",
-   "time": "07:02",
-   "published_at": "2026-12-13T07:02:12+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [],
-   "view_count": 116,
-   "summary": "오타와, 12월 12일 (로이터) - 캐나다는 인도와 포괄적 무역협정 협상을 마무리했다고 마크 카니 캐나다 총리가 토요일 나렌드라 모디 인도 총...",
-   "keywords": [],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "[4보] 워싱턴이 관세 압박을 강화하면서 G20에서 미국·멕시코 무역 합의 가능성 낮아",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_mPB6ek0GFoCn",
-   "date": "2026-12-13",
-   "time": "04:43",
-   "published_at": "2026-12-13T04:43:10+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [],
-   "view_count": 102,
-   "summary": "무역 합의가 불투명한 것으로 보이는 가운데 내용을 다시 구성하고, 멕시코의 논평을 추가했으며, 전반에 배경과 세부 사항을 보탬 미국 무역대표...",
-   "keywords": [],
-   "companies": [],
    "is_top_story": false
   },
   {
@@ -421,7 +673,7 @@
    "labels": [
     "일정"
    ],
-   "view_count": 20514,
+   "view_count": 26444,
    "summary": "",
    "keywords": [],
    "companies": [],
@@ -438,7 +690,7 @@
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 1521,
+   "view_count": 1530,
    "summary": "로이터 통신은 소식통과 내부 자료를 토대로, 엔비디아 AI 칩 중국 밀반입 의혹을 받는 앨리스 황이 싱가포르 클라우드 업체 메가스피드에서 공식 ...",
    "keywords": [
     "엔비디아"
@@ -461,7 +713,7 @@
    "labels": [
     "정보"
    ],
-   "view_count": 45157,
+   "view_count": 47640,
    "summary": "적용일: 2026년 12월 21일(월) 개장 전 ■ 편입 종목 - 앤트로픽 (ANT) - 제너럴 모터스 (GM) - 힐튼 월드와이드 (HLT)...",
    "keywords": [],
    "companies": [],
@@ -480,7 +732,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 36355,
+   "view_count": 37883,
    "summary": "월스트리트저널(WSJ)은 내부 자료를 인용해 오픈AI가 신규 모델인 GPT-6.2의 출시 부진과 올해 단행한 가격 인하 등의 여파로 지난 11월...",
    "keywords": [],
    "companies": [],
@@ -499,7 +751,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 641,
+   "view_count": 655,
    "summary": "",
    "keywords": [
     "엔비디아"
@@ -520,7 +772,7 @@
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 160,
+   "view_count": 162,
    "summary": "12월 11일 (로이터) - -- 출처 링크: https://tinyurl.com/4vbrd7h7 -- 참고: 로이터는 이 기사를 검증하지 ...",
    "keywords": [
     "엔비디아"
@@ -543,7 +795,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 305,
+   "view_count": 313,
    "summary": "",
    "keywords": [
     "엔비디아"
@@ -564,7 +816,7 @@
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 253,
+   "view_count": 257,
    "summary": "12월 11일(로이터) - 엔비디아가 지원하는 Nscale에 대한 익스포저 우려가 커진 가운데 델(DELL.N) 주가는 금요일 7% 하락했다. ...",
    "keywords": [
     "엔비디아"
@@ -573,261 +825,112 @@
     "NVDA"
    ],
    "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "JP모건, SK하이닉스 목표주가 260달러에서 175달러로 인하",
-   "source": "financial-juice",
-   "url": "https://www.saveticker.com/news/news_CW2MRrIpFuOf",
-   "date": "2026-12-12",
-   "time": "01:30",
-   "published_at": "2026-12-12T01:30:17+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [
-    "속보"
-   ],
-   "view_count": 1169,
-   "summary": "",
-   "keywords": [],
-   "companies": [
-    "000660"
-   ],
-   "is_top_story": false
-  },
-  {
-   "keyword": "엔비디아",
-   "title": "미국 하원의원 워터스, 트럼프 대통령의 엔비디아 주식 보유에 우려 제기 - WSJ",
-   "source": "financial-juice",
-   "url": "https://www.saveticker.com/news/news_Ll8G3SL_Ci0u",
-   "date": "2026-12-12",
-   "time": "00:04",
-   "published_at": "2026-12-12T00:04:09+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [
-    "속보"
-   ],
-   "view_count": 606,
-   "summary": "",
-   "keywords": [
-    "엔비디아",
-    "트럼프"
-   ],
-   "companies": [
-    "NVDA"
-   ],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "SK 최태원 회장 \"AI 에이전트와 휴머노이드가 메모리 반도체 수요 촉진할 것\"",
-   "source": "블룸버그",
-   "url": "https://www.saveticker.com/news/news_6CHFD9CCCo-F",
-   "date": "2026-12-11",
-   "time": "22:45",
-   "published_at": "2026-12-11T22:45:36+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE PICK",
-   "labels": [
-    "정보"
-   ],
-   "view_count": 13076,
-   "summary": "최태원 SK그룹 회장은 금요일 서울에서 한국은행과 대한상공회의소가 공동 주최한 세미나에서 AI 에이전트와 휴머노이드 로봇이 막대한 신규 수요를 ...",
-   "keywords": [],
-   "companies": [
-    "000660"
-   ],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "[칼럼] 이스라엘의 개편, 정크본드 불안과 고금리 장기화 연준: 차트 5개로 보는 금융 한 주",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_92UNd58i5klc",
-   "date": "2026-12-11",
-   "time": "20:47",
-   "published_at": "2026-12-11T20:47:26+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [],
-   "view_count": 116,
-   "summary": "여기에 표현된 의견은 저자들의 견해다. 안나 시만스키 기자 12월 11일(로이터) - 매주 금요일 로이터 오픈 인터레스트(ROI)는 지난...",
-   "keywords": [],
-   "companies": [
-    "NVDA"
-   ],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "AI 우려와 연준 금리 인상 베팅에 글로벌 주식형 펀드에서 자금 유출 재개",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_mOzi-Jhuydt9",
-   "date": "2026-12-11",
-   "time": "20:02",
-   "published_at": "2026-12-11T20:02:33+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [],
-   "view_count": 279,
-   "summary": "12월 11일 (로이터) - AI 투자 붐에 대한 우려가 커지고 연준의 추가 금리 인상 예상이 투자 심리를 위축시키면서, 12월 9일까지 한 주...",
-   "keywords": [],
-   "companies": [
-    "NVDA"
-   ],
-   "is_top_story": false
-  },
-  {
-   "keyword": "미국 이란 전쟁",
-   "title": "유가, 미 하원 이란 전쟁 중단 결의안 통과·네타냐후 실각에 급락",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_47Bv5PLCKlIf",
-   "date": "2026-12-11",
-   "time": "18:01",
-   "published_at": "2026-12-11T18:01:54+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE PICK",
-   "labels": [
-    "에너지"
-   ],
-   "view_count": 39754,
-   "summary": "유가는 미 하원의 이란 전쟁 중단 결의안 통과와 베냐민 네타냐후 이스라엘 총리의 실각으로 지난 3월부터 시장을 지탱해 온 지정학적 위험 프리미엄...",
-   "keywords": [
-    "미국 이란 전쟁"
-   ],
-   "companies": [],
-   "is_top_story": true
-  },
-  {
-   "keyword": "",
-   "title": "다섯 가지 짚어보기: 2026년의 마지막 행보",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_LhSh29I6cAdY",
-   "date": "2026-12-11",
-   "time": "16:55",
-   "published_at": "2026-12-11T16:55:17+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [],
-   "view_count": 616,
-   "summary": "12월 11일 (로이터) - 시장에서 연말 둔화 조짐은 거의 보이지 않는다. 유럽과 아시아 전역의 중앙은행 회의, 마이애미에서 열리는 G20 정...",
-   "keywords": [],
-   "companies": [
-    "MU",
-    "NVDA"
-   ],
-   "is_top_story": false
-  },
-  {
-   "keyword": "엔비디아",
-   "title": "(카더라) 메가스피드, 기소된 중국 기업인과 관계 부인했지만 거래 기록 확인",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_Mueu_h3R1UR-",
-   "date": "2026-12-11",
-   "time": "16:31",
-   "published_at": "2026-12-11T16:31:56+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE PICK",
-   "labels": [
-    "정보"
-   ],
-   "view_count": 7958,
-   "summary": "로이터 통신은 싱가포르 기반 기업 메가스피드가 엔비디아 칩 중국 밀수 혐의로 미 법무부에 기소된 중국 기업인 샤오수웨이(Shuwei Shao)와...",
-   "keywords": [
-    "엔비디아"
-   ],
-   "companies": [
-    "NVDA"
-   ],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "[내용 추가] 텍사스 전력망(ERCOT), AI 프로젝트 18건 연기",
-   "source": "블룸버그",
-   "url": "https://www.saveticker.com/news/news_2IMPA4J305hc",
-   "date": "2026-12-11",
-   "time": "08:26",
-   "published_at": "2026-12-11T08:26:53+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE PICK",
-   "labels": [
-    "속보"
-   ],
-   "view_count": 41611,
-   "summary": "텍사스 전력신뢰성위원회(ERCOT)가 목요일 그레그 애벗 텍사스 주지사의 감사 지시 이후 AI 관련 프로젝트 18개를 연기함 - 이번에 연기...",
-   "keywords": [],
-   "companies": [],
-   "is_top_story": true
-  },
-  {
-   "keyword": "엔비디아",
-   "title": "젠슨 황 사과에도 미 의회 비판 지속…일부 의원 CEO 사퇴 요구",
-   "source": "블룸버그",
-   "url": "https://www.saveticker.com/news/news_jZUaA2PHHFxe",
-   "date": "2026-12-11",
-   "time": "08:23",
-   "published_at": "2026-12-11T08:23:57+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE PICK",
-   "labels": [
-    "정보"
-   ],
-   "view_count": 14574,
-   "summary": "젠슨 황 엔비디아 CEO가 목요일 미 하원 정보위원회 비공개 청문회를 앞두고 발표한 성명에서 중국 스파이 의혹을 받는 메가스피드 전 임원 앨리스...",
-   "keywords": [
-    "엔비디아"
-   ],
-   "companies": [
-    "NVDA"
-   ],
-   "is_top_story": true
-  },
-  {
-   "keyword": "",
-   "title": "(카더라) 엔스케일, 자금난에 핵심 AI 데이터센터 부지 매각 검토",
-   "source": "파이낸셜타임스",
-   "url": "https://www.saveticker.com/news/news_2RPHJnZejibK",
-   "date": "2026-12-11",
-   "time": "04:32",
-   "published_at": "2026-12-11T04:32:53+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE PICK",
-   "labels": [
-    "속보"
-   ],
-   "view_count": 22547,
-   "summary": "파이낸셜타임스(FT)는 소식통을 인용해 영국 AI 클라우드 업체 엔스케일(Nscale) 이사회가 AI 투매 등 시장 변동성으로 350억 달러 규...",
-   "keywords": [],
-   "companies": [
-    "NVDA"
-   ],
-   "is_top_story": true
-  },
-  {
-   "keyword": "",
-   "title": "젠슨 황 CEO - 의회 성명문",
-   "source": "SAVE PICK",
-   "url": "https://www.saveticker.com/news/news_CSNykU1HDYpB",
-   "date": "2026-12-11",
-   "time": "03:54",
-   "published_at": "2026-12-11T03:54:53+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE PICK",
-   "labels": [
-    "정보"
-   ],
-   "view_count": 22244,
-   "summary": "크로퍼드 위원장님, 켈리 부위원장님, 하임스 간사님, 그리고 위원 여러분, 오늘 이 자리에 출석해 질의에 답변드릴 기회를 주셔서 감사합니다. 먼...",
-   "keywords": [],
-   "companies": [
-    "NVDA"
-   ],
-   "is_top_story": true
   }
  ],
  "top_stories": [
+  {
+   "keyword": "",
+   "title": "오라클 - 실적 컨센서스 (위스퍼링 넘버 및 내재 변동성)",
+   "source": "SAVE PICK",
+   "url": "https://www.saveticker.com/news/news_VoVYoFKH5Iuq",
+   "date": "2026-12-14",
+   "time": "19:52",
+   "published_at": "2026-12-14T19:52:33+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "정보"
+   ],
+   "view_count": 17303,
+   "summary": "",
+   "keywords": [],
+   "companies": [],
+   "is_top_story": true
+  },
+  {
+   "keyword": "엔비디아",
+   "title": "(카더라) 삼성전자, 내년 3월 HBM4E 세계 최초 양산 추진",
+   "source": "서울경제",
+   "url": "https://www.saveticker.com/news/news_Bx-k6GUegxYb",
+   "date": "2026-12-14",
+   "time": "17:38",
+   "published_at": "2026-12-14T17:38:05+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "정보"
+   ],
+   "view_count": 15763,
+   "summary": "서울경제는 관계자를 인용해 삼성전자가 엔비디아의 차세대 AI 가속기 '베라 루빈 울트라' 출시에 맞춰 7세대 고대역폭메모리(HBM4E) 양산 시...",
+   "keywords": [
+    "엔비디아",
+    "HBM"
+   ],
+   "companies": [
+    "005930"
+   ],
+   "is_top_story": true
+  },
+  {
+   "keyword": "미국 이란 전쟁",
+   "title": "트럼프, 이란 군사작전 제한 시 국방수권법 거부권 행사 가능성 시사",
+   "source": "블룸버그",
+   "url": "https://www.saveticker.com/news/news_p8_9xxFAzeYc",
+   "date": "2026-12-14",
+   "time": "15:46",
+   "published_at": "2026-12-14T15:46:43+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "정보"
+   ],
+   "view_count": 19444,
+   "summary": "트럼프 대통령은 이란에 대한 공격적 군사작전을 제한하는 조항이 국방수권법(NDAA)에 포함될 경우 거부권을 행사할 수 있다고 시사함 - 민주...",
+   "keywords": [
+    "미국 이란 전쟁",
+    "트럼프"
+   ],
+   "companies": [],
+   "is_top_story": true
+  },
+  {
+   "keyword": "",
+   "title": "오픈AI 신형 AI 모델 순항…성능·비용 경쟁력 입증",
+   "source": "블룸버그",
+   "url": "https://www.saveticker.com/news/news_j_wYJJb0MyI_",
+   "date": "2026-12-14",
+   "time": "15:35",
+   "published_at": "2026-12-14T15:35:28+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "정보"
+   ],
+   "view_count": 8340,
+   "summary": "오픈AI의 최신 모델 'GPT-6.3 아스트라'가 벤치마크에서 좋은 성적을 거두고 초기 사용자들의 호평을 받으며, 불과 몇 주 전 출시된 이전 ...",
+   "keywords": [],
+   "companies": [],
+   "is_top_story": true
+  },
+  {
+   "keyword": "",
+   "title": "앤트로픽 CEO \"출시를 포기할 정도로 위험한 AI 모델은 없다\"",
+   "source": "블룸버그/CBS",
+   "url": "https://www.saveticker.com/news/news_18Ks-PdoBueF",
+   "date": "2026-12-14",
+   "time": "15:22",
+   "published_at": "2026-12-14T15:22:16+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "정보"
+   ],
+   "view_count": 12111,
+   "summary": "앤트로픽의 다리오 아모데이 CEO는 CBS '60미닛' 인터뷰에서 출시하기에 너무 위험하거나 예측 불가능하다고 판단한 자사 AI 모델은 없다고 ...",
+   "keywords": [],
+   "companies": [],
+   "is_top_story": true
+  },
   {
    "keyword": "",
    "title": "📌2026년 12월 3주 차 주요 일정",
@@ -841,7 +944,7 @@
    "labels": [
     "일정"
    ],
-   "view_count": 20514,
+   "view_count": 26444,
    "summary": "",
    "keywords": [],
    "companies": [],
@@ -860,7 +963,7 @@
    "labels": [
     "정보"
    ],
-   "view_count": 45157,
+   "view_count": 47640,
    "summary": "적용일: 2026년 12월 21일(월) 개장 전 ■ 편입 종목 - 앤트로픽 (ANT) - 제너럴 모터스 (GM) - 힐튼 월드와이드 (HLT)...",
    "keywords": [],
    "companies": [],
@@ -879,115 +982,10 @@
    "labels": [
     "속보"
    ],
-   "view_count": 36355,
+   "view_count": 37883,
    "summary": "월스트리트저널(WSJ)은 내부 자료를 인용해 오픈AI가 신규 모델인 GPT-6.2의 출시 부진과 올해 단행한 가격 인하 등의 여파로 지난 11월...",
    "keywords": [],
    "companies": [],
-   "is_top_story": true
-  },
-  {
-   "keyword": "미국 이란 전쟁",
-   "title": "유가, 미 하원 이란 전쟁 중단 결의안 통과·네타냐후 실각에 급락",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_47Bv5PLCKlIf",
-   "date": "2026-12-11",
-   "time": "18:01",
-   "published_at": "2026-12-11T18:01:54+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE PICK",
-   "labels": [
-    "에너지"
-   ],
-   "view_count": 39754,
-   "summary": "유가는 미 하원의 이란 전쟁 중단 결의안 통과와 베냐민 네타냐후 이스라엘 총리의 실각으로 지난 3월부터 시장을 지탱해 온 지정학적 위험 프리미엄...",
-   "keywords": [
-    "미국 이란 전쟁"
-   ],
-   "companies": [],
-   "is_top_story": true
-  },
-  {
-   "keyword": "",
-   "title": "[내용 추가] 텍사스 전력망(ERCOT), AI 프로젝트 18건 연기",
-   "source": "블룸버그",
-   "url": "https://www.saveticker.com/news/news_2IMPA4J305hc",
-   "date": "2026-12-11",
-   "time": "08:26",
-   "published_at": "2026-12-11T08:26:53+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE PICK",
-   "labels": [
-    "속보"
-   ],
-   "view_count": 41611,
-   "summary": "텍사스 전력신뢰성위원회(ERCOT)가 목요일 그레그 애벗 텍사스 주지사의 감사 지시 이후 AI 관련 프로젝트 18개를 연기함 - 이번에 연기...",
-   "keywords": [],
-   "companies": [],
-   "is_top_story": true
-  },
-  {
-   "keyword": "엔비디아",
-   "title": "젠슨 황 사과에도 미 의회 비판 지속…일부 의원 CEO 사퇴 요구",
-   "source": "블룸버그",
-   "url": "https://www.saveticker.com/news/news_jZUaA2PHHFxe",
-   "date": "2026-12-11",
-   "time": "08:23",
-   "published_at": "2026-12-11T08:23:57+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE PICK",
-   "labels": [
-    "정보"
-   ],
-   "view_count": 14574,
-   "summary": "젠슨 황 엔비디아 CEO가 목요일 미 하원 정보위원회 비공개 청문회를 앞두고 발표한 성명에서 중국 스파이 의혹을 받는 메가스피드 전 임원 앨리스...",
-   "keywords": [
-    "엔비디아"
-   ],
-   "companies": [
-    "NVDA"
-   ],
-   "is_top_story": true
-  },
-  {
-   "keyword": "",
-   "title": "(카더라) 엔스케일, 자금난에 핵심 AI 데이터센터 부지 매각 검토",
-   "source": "파이낸셜타임스",
-   "url": "https://www.saveticker.com/news/news_2RPHJnZejibK",
-   "date": "2026-12-11",
-   "time": "04:32",
-   "published_at": "2026-12-11T04:32:53+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE PICK",
-   "labels": [
-    "속보"
-   ],
-   "view_count": 22547,
-   "summary": "파이낸셜타임스(FT)는 소식통을 인용해 영국 AI 클라우드 업체 엔스케일(Nscale) 이사회가 AI 투매 등 시장 변동성으로 350억 달러 규...",
-   "keywords": [],
-   "companies": [
-    "NVDA"
-   ],
-   "is_top_story": true
-  },
-  {
-   "keyword": "",
-   "title": "젠슨 황 CEO - 의회 성명문",
-   "source": "SAVE PICK",
-   "url": "https://www.saveticker.com/news/news_CSNykU1HDYpB",
-   "date": "2026-12-11",
-   "time": "03:54",
-   "published_at": "2026-12-11T03:54:53+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE PICK",
-   "labels": [
-    "정보"
-   ],
-   "view_count": 22244,
-   "summary": "크로퍼드 위원장님, 켈리 부위원장님, 하임스 간사님, 그리고 위원 여러분, 오늘 이 자리에 출석해 질의에 답변드릴 기회를 주셔서 감사합니다. 먼...",
-   "keywords": [],
-   "companies": [
-    "NVDA"
-   ],
    "is_top_story": true
   }
  ],
@@ -1049,7 +1047,7 @@
    "date": "2026-12-15",
    "time": "22:30",
    "datetime": "2026-12-15T22:30:00+09:00",
-   "note": "이전: 6.5% 예측: 6.5%",
+   "note": "이전: 6.5% 예측: 6.0%",
    "importance": 3
   },
   {
@@ -1159,7 +1157,7 @@
    "date": "2026-12-17",
    "time": "00:00",
    "datetime": "2026-12-17T00:00:00+09:00",
-   "note": "이전: 0.5% 예측: 0.3%",
+   "note": "이전: 0.5% 예측: 0.6%",
    "importance": 2
   },
   {
@@ -1209,7 +1207,7 @@
    "date": "2026-12-17",
    "time": "22:30",
    "datetime": "2026-12-17T22:30:00+09:00",
-   "note": "이전: 1.1% 예측: -0.1%",
+   "note": "이전: 1.1% 예측: -0.3%",
    "importance": 2
   },
   {
@@ -1259,7 +1257,7 @@
    "date": "2026-12-17",
    "time": "22:30",
    "datetime": "2026-12-17T22:30:00+09:00",
-   "note": "예측: 8.8%",
+   "note": "예측: 7.8%",
    "importance": 2
   },
   {
@@ -1279,7 +1277,7 @@
    "date": "2026-12-18",
    "time": "00:00",
    "datetime": "2026-12-18T00:00:00+09:00",
-   "note": "이전: -4.7% 예측: -3.1%",
+   "note": "이전: -4.7% 예측: 0.8%",
    "importance": 2
   },
   {
@@ -1289,7 +1287,7 @@
    "date": "2026-12-18",
    "time": "00:00",
    "datetime": "2026-12-18T00:00:00+09:00",
-   "note": "이전: -16.7% 예측: -15.0%",
+   "note": "이전: -16.7% 예측: -18.0%",
    "importance": 2
   },
   {
@@ -1329,7 +1327,7 @@
    "date": "2026-12-18",
    "time": "22:30",
    "datetime": "2026-12-18T22:30:00+09:00",
-   "note": "이전: $-246B 예측: $ -310.0B",
+   "note": "이전: $-246B 예측: $-310.0B",
    "importance": 2
   },
   {
@@ -1433,6 +1431,16 @@
    "importance": 1
   },
   {
+   "id": "12488",
+   "title": "국채 20년물 발행금리 ★★",
+   "market": "us",
+   "date": "2026-12-23",
+   "time": "03:00",
+   "datetime": "2026-12-23T03:00:00+09:00",
+   "note": "이전: 5.459%",
+   "importance": 2
+  },
+  {
    "id": "12475",
    "title": "11월 내구재수주 ★★",
    "market": "us",
@@ -1513,16 +1521,6 @@
    "importance": 3
   },
   {
-   "id": "12488",
-   "title": "국채 20년물 발행금리 ★★",
-   "market": "us",
-   "date": "2026-12-24",
-   "time": "03:00",
-   "datetime": "2026-12-24T03:00:00+09:00",
-   "note": "",
-   "importance": 2
-  },
-  {
    "id": "12489",
    "title": "베이커휴즈 총시추기수 ★★",
    "market": "us",
@@ -1561,5 +1559,6 @@
  "status": "live",
  "errors": [],
  "account": "SAVE 로그인 세션(카카오)",
- "note": "saveticker.com 은 Cloudflare 봇 차단 뒤에 있어 GitHub Actions(익명 요청)에서는 403 입니다. 이 스냅샷은 사용자 로그인 브라우저 세션에서 /api/news/* 응답을 받아 만듭니다."
+ "note": "saveticker.com 은 Cloudflare 봇 차단 뒤에 있어 GitHub Actions(익명 요청)에서는 403 입니다. 이 스냅샷은 사용자 로그인 브라우저 세션에서 /api/news/* 응답을 받아 만듭니다.",
+ "check_url": "https://www.saveticker.com/news"
 }
