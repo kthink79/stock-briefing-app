@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-16T07:02:06+09:00",
+ "generated_at": "2026-12-16T18:48:40+09:00",
  "source": "Google News RSS (news.google.com) + SAVE(세이브티커)",
  "match": [
   "엔비디아",
@@ -359,7 +359,8 @@
    ],
    "fetched_at": "2026-12-16T06:58:53+09:00",
    "keyword": "엔비디아",
-   "id": "trace_nvda"
+   "id": "trace_nvda",
+   "stale": true
   },
   "HBM": {
    "query": "HBM",
@@ -652,7 +653,8 @@
    ],
    "fetched_at": "2026-12-16T06:58:56+09:00",
    "keyword": "HBM",
-   "id": "trace_hbm"
+   "id": "trace_hbm",
+   "stale": true
   },
   "미국 이란 전쟁": {
    "query": "이란",
@@ -943,7 +945,8 @@
    ],
    "fetched_at": "2026-12-16T06:58:59+09:00",
    "keyword": "미국 이란 전쟁",
-   "id": "trace_iran"
+   "id": "trace_iran",
+   "stale": true
   },
   "트럼프": {
    "query": "트럼프",
@@ -1291,29 +1294,12 @@
      "date": "2026-12-16",
      "time": "03:54",
      "published_at": "2026-12-16T03:54:49+09:00"
-    },
-    {
-     "keyword": "트럼프",
-     "title": "李 발언 끝나자… 트럼프 \"Very nice\"",
-     "source": "머니투데이",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1hb2NjOUVFNWluV2ZCSUg5THRRRGhaMm1sdG5aX1RoMG9namNlVVFXMFV4dXBnd1M0TUFTR2JOT2ltWkxYM3JMMDhTTFV2ZW05clZXUkxOa1duRDVXYVhUakRyS1NJMUZEYWxyWdIBckFVX3lxTE53Z2tCM1NZVlVxZjlycDAxR3Zjam5LcnI3ZDd6QmE0TEp5SGxReFRJdHZyR3o1dHJRT3MtZTV2U1NUUFg4ZlpDRlllTm85X1F6d1o2dmhYaUlBdF9DTXlaNUVGcmlPc0RrbHBWREk3SFlGUQ?oc=5",
-     "date": "2026-12-16",
-     "time": "03:45",
-     "published_at": "2026-12-16T03:45:00+09:00"
-    },
-    {
-     "keyword": "트럼프",
-     "title": "트럼프 “AI 안전장치 중국과 논의…과도한 규제는 전면 거부”",
-     "source": "KBS 뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFd01OR1FyVWFST2tnQTAtM2lyYmt3U3ZUWHcxanlodGpjV3lCeENqZXhUV1Fsc3ZhcmlXOU53UE0wMDhoM29OaS1VNndJQ0NsdDdBc2Y5b0pRWjQ?oc=5",
-     "date": "2026-12-16",
-     "time": "03:43",
-     "published_at": "2026-12-16T03:43:00+09:00"
     }
    ],
    "fetched_at": "2026-12-16T06:59:02+09:00",
    "keyword": "트럼프",
-   "id": "trace_trump"
+   "id": "trace_trump",
+   "stale": true
   }
  },
  "sectors": [
@@ -1394,7 +1380,8 @@
     }
    ],
    "fetched_at": "2026-12-16T06:59:05+09:00",
-   "tag": "반도체"
+   "tag": "반도체",
+   "stale": true
   },
   {
    "query": "코스피 외국인",
@@ -1473,7 +1460,8 @@
     }
    ],
    "fetched_at": "2026-12-16T06:59:08+09:00",
-   "tag": "국내증시"
+   "tag": "국내증시",
+   "stale": true
   },
   {
    "query": "AI 데이터센터 투자",
@@ -1552,7 +1540,8 @@
     }
    ],
    "fetched_at": "2026-12-16T06:59:11+09:00",
-   "tag": "AI"
+   "tag": "AI",
+   "stale": true
   }
  ],
  "companies": {
@@ -1809,7 +1798,8 @@
     }
    ],
    "fetched_at": "2026-12-12T05:12:17+09:00",
-   "code": "012450"
+   "code": "012450",
+   "stale": true
   },
   "005380": {
    "query": "현대차 실적",
@@ -2318,7 +2308,8 @@
     }
    ],
    "fetched_at": "2026-12-11T12:47:36+09:00",
-   "code": "TSLA"
+   "code": "TSLA",
+   "stale": true
   },
   "AAPL": {
    "query": "애플 실적",
@@ -3195,7 +3186,8 @@
     }
    ],
    "fetched_at": "2026-12-11T12:47:39+09:00",
-   "keyword": "금리"
+   "keyword": "금리",
+   "stale": true
   },
   "환율": {
    "query": "환율",
@@ -3486,7 +3478,8 @@
     }
    ],
    "fetched_at": "2026-12-10T19:32:43+09:00",
-   "keyword": "현대차"
+   "keyword": "현대차",
+   "stale": true
   },
   "방산": {
    "query": "방산",
@@ -3583,7 +3576,8 @@
     }
    ],
    "fetched_at": "2026-12-10T19:32:46+09:00",
-   "keyword": "방산"
+   "keyword": "방산",
+   "stale": true
   },
   "조선": {
    "query": "조선",
@@ -5139,8 +5133,8 @@
   }
  },
  "save": {
-  "status": "live",
-  "stale": false,
+  "status": "cached",
+  "stale": true,
   "fetched_at": "2026-12-16T08:41:02+09:00",
   "fetched_via": "browser-session",
   "count": 40,
@@ -5826,10 +5820,12 @@
    ]
   },
   "added": {
-   "keywords": 2,
-   "companies": 1
+   "keywords": 0,
+   "companies": 0
   },
-  "errors": [],
+  "errors": [
+   "SAVE 직접 조회 불가: Cloudflare 봇 차단(Just a moment) — 익명 요청으로는 접근 불가"
+  ],
   "site": "https://www.saveticker.com"
  },
  "filter": {
@@ -5837,9 +5833,22 @@
   "removed": 0,
   "buckets": {}
  },
- "errors": [],
+ "errors": [
+  "뉴스 수집 실패(엔비디아): HTTP 503 https://news.google.com/rss/search?q=%EC%97%94%EB%B9%84%EB%94%94%EC%95%84&hl=ko&gl=KR&ceid=KR%3Ako",
+  "뉴스 수집 실패(HBM): HTTP 503 https://news.google.com/rss/search?q=HBM&hl=ko&gl=KR&ceid=KR%3Ako",
+  "뉴스 수집 실패(미국 이란 전쟁): HTTP 503 https://news.google.com/rss/search?q=%EC%9D%B4%EB%9E%80&hl=ko&gl=KR&ceid=KR%3Ako",
+  "뉴스 수집 실패(트럼프): HTTP 503 https://news.google.com/rss/search?q=%ED%8A%B8%EB%9F%BC%ED%94%84&hl=ko&gl=KR&ceid=KR%3Ako",
+  "뉴스 수집 실패(반도체): TimeoutError: The read operation timed out (https://news.google.com/rss/search?q=%EB%B0%98%EB%8F%84%EC%B2%B4+%EC%88%98%EC%B6%9C&hl=ko&gl=KR&ceid=KR%3Ako)",
+  "뉴스 수집 실패(국내증시): TimeoutError: The read operation timed out (https://news.google.com/rss/search?q=%EC%BD%94%EC%8A%A4%ED%94%BC+%EC%99%B8%EA%B5%AD%EC%9D%B8&hl=ko&gl=KR&ceid=KR%3Ako)",
+  "뉴스 수집 실패(AI): TimeoutError: The read operation timed out (https://news.google.com/rss/search?q=AI+%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0+%ED%88%AC%EC%9E%90&hl=ko&gl=KR&ceid=KR%3Ako)",
+  "뉴스 수집 실패(한화에어로스페이스 실적): TimeoutError: The read operation timed out (https://news.google.com/rss/search?q=%ED%95%9C%ED%99%94%EC%97%90%EC%96%B4%EB%A1%9C%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4+%EC%8B%A4%EC%A0%81&hl=ko&gl=KR&ceid=KR%3Ako)",
+  "뉴스 수집 실패(테슬라 실적): HTTP 503 https://news.google.com/rss/search?q=%ED%85%8C%EC%8A%AC%EB%9D%BC+%EC%8B%A4%EC%A0%81&hl=ko&gl=KR&ceid=KR%3Ako",
+  "뉴스 수집 시간 예산 소진(금리) — 직전 값 유지",
+  "뉴스 수집 시간 예산 소진(현대차) — 직전 값 유지",
+  "뉴스 수집 시간 예산 소진(방산) — 직전 값 유지"
+ ],
  "briefing": {
-  "headline": "미국 증시 마감: 다우 47,713.51 (-1.62%), 나스닥 23,106.43 (-0.87%), S&P500 6,893.46 (-1.30%), SOX 8,840.19 (-0.52%) / 코스피 5,010.04 (-2.36%), 코스닥 740.52 (+0.86%)",
+  "headline": "미국 증시 마감: 다우 47,713.51 (-1.62%), 나스닥 23,106.43 (-0.87%), S&P500 6,893.46 (-1.30%), SOX 8,840.19 (-0.52%) / 코스피 5,039.69 (+0.59%), 코스닥 732.52 (-1.08%)",
   "checkpoints": [
    {
     "title": "반도체·기술주 흐름",
@@ -5851,11 +5860,11 @@
    },
    {
     "title": "금리·환율",
-    "detail": "미 10년물 4.835% (-2.37bp), 미 2년물 4.677%, 원/달러 1,341.00원 (+1.17%)."
+    "detail": "미 10년물 4.843% (+0.42bp), 미 2년물 4.685%, 원/달러 1,357.10원 (+1.20%)."
    },
    {
     "title": "국내 증시",
-    "detail": "국내 추적 종목 낙폭 최대는 셀트리온 -5.30%, 장전 시간외 삼성전자 -1.99%, SK하이닉스 -3.44%, 한화에어로스페이스 -3.15%."
+    "detail": "국내 추적 종목 낙폭 최대는 카카오 -5.27%, 장전 시간외 삼성전자 +1.81%, SK하이닉스 +2.34%, 한화에어로스페이스 -2.67%."
    }
   ],
   "sector_news": [
