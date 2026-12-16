@@ -378,7 +378,7 @@
      "labels": [
       "정보"
      ],
-     "view_count": 20698,
+     "view_count": 21062,
      "summary": "서울경제는 관계자를 인용해 삼성전자가 엔비디아의 차세대 AI 가속기 '베라 루빈 울트라' 출시에 맞춰 7세대 고대역폭메모리(HBM4E) 양산 시...",
      "keywords": [
       "엔비디아",
@@ -672,7 +672,7 @@
      "labels": [
       "정보"
      ],
-     "view_count": 20973,
+     "view_count": 21138,
      "summary": "트럼프 대통령은 이란에 대한 공격적 군사작전을 제한하는 조항이 국방수권법(NDAA)에 포함될 경우 거부권을 행사할 수 있다고 시사함 - 민주...",
      "keywords": [
       "미국 이란 전쟁",
@@ -1009,7 +1009,7 @@
      "labels": [
       "정보"
      ],
-     "view_count": 20973,
+     "view_count": 21138,
      "summary": "트럼프 대통령은 이란에 대한 공격적 군사작전을 제한하는 조항이 국방수권법(NDAA)에 포함될 경우 거부권을 행사할 수 있다고 시사함 - 민주...",
      "keywords": [
       "미국 이란 전쟁",
@@ -1561,7 +1561,7 @@
      "labels": [
       "정보"
      ],
-     "view_count": 20698,
+     "view_count": 21062,
      "summary": "서울경제는 관계자를 인용해 삼성전자가 엔비디아의 차세대 AI 가속기 '베라 루빈 울트라' 출시에 맞춰 7세대 고대역폭메모리(HBM4E) 양산 시...",
      "keywords": [
       "엔비디아",
@@ -2239,7 +2239,7 @@
      "labels": [
       "속보"
      ],
-     "view_count": 18444,
+     "view_count": 19226,
      "summary": "테슬라는 EU 회원국들이 표결을 통해 유럽 전역에서의 주행 보조 기능 도입을 승인했다고 밝힘 - EU 집행위원회가 승인 결정을 공식 발표하는...",
      "keywords": [],
      "companies": [
@@ -5133,12 +5133,79 @@
   }
  },
  "save": {
-  "status": "cached",
-  "stale": true,
-  "fetched_at": "2026-12-16T08:41:02+09:00",
+  "status": "live",
+  "stale": false,
+  "fetched_at": "2026-12-16T21:45:10+09:00",
   "fetched_via": "browser-session",
   "count": 40,
   "top_stories": [
+   {
+    "keyword": "엔비디아",
+    "title": "(카더라) 젠슨 황, 대만·슬로베니아 여성과의 관계 추가 인정",
+    "source": "CNBC",
+    "url": "https://www.saveticker.com/news/news_6MJyHgxj5uTW",
+    "date": "2026-12-16",
+    "time": "16:17",
+    "published_at": "2026-12-16T16:17:23+09:00",
+    "origin": "SAVE",
+    "badge": "SAVE PICK",
+    "labels": [
+     "정보"
+    ],
+    "view_count": 26642,
+    "summary": "CNBC는 소식통을 인용해 젠슨 황 엔비디아 CEO가 지난 목요일 미 하원 정보위원회 비공개 청문회에서 기존에 알려진 것보다 더 많은 외국인과 ...",
+    "keywords": [
+     "엔비디아"
+    ],
+    "companies": [
+     "NVDA"
+    ],
+    "is_top_story": true
+   },
+   {
+    "keyword": "트럼프",
+    "title": "중국 “트럼프, 시진핑과의 만찬서 반도체 분야 협력 약속”",
+    "source": "신화통신",
+    "url": "https://www.saveticker.com/news/news_uIeffRuoixvL",
+    "date": "2026-12-16",
+    "time": "15:38",
+    "published_at": "2026-12-16T15:38:50+09:00",
+    "origin": "SAVE",
+    "badge": "SAVE PICK",
+    "labels": [
+     "정보"
+    ],
+    "view_count": 13408,
+    "summary": "중국 관영 신화통신은 트럼프대통령과 시진핑 주석이 G20 정상회의 직후 열린 비공개 만찬(올해 네 번째 회동)에서 상호 이익을 위해 반도체 분야...",
+    "keywords": [
+     "트럼프"
+    ],
+    "companies": [],
+    "is_top_story": true
+   },
+   {
+    "keyword": "엔비디아",
+    "title": "(카더라) 젠슨 황, 다른 외국인 여성들과의 성관계도 인정",
+    "source": "뉴욕타임스",
+    "url": "https://www.saveticker.com/news/news_ZFUpE5EmAdRm",
+    "date": "2026-12-16",
+    "time": "09:17",
+    "published_at": "2026-12-16T09:17:46+09:00",
+    "origin": "SAVE",
+    "badge": "SAVE PICK",
+    "labels": [
+     "속보"
+    ],
+    "view_count": 39191,
+    "summary": "뉴욕타임스는 복수의 소식통을 인용해 젠슨 황 엔비디아 CEO가 지난주 미 하원 정보위원회 비공개 청문회에서 중국 정보기관과 접촉한 의혹을 받는 ...",
+    "keywords": [
+     "엔비디아"
+    ],
+    "companies": [
+     "NVDA"
+    ],
+    "is_top_story": true
+   },
    {
     "keyword": "",
     "title": "윌리엄스 총재, 내년 추가 긴축 필요…2029년 물가 2% 복귀 전망",
@@ -5153,7 +5220,7 @@
      "속보",
      "연준"
     ],
-    "view_count": 13336,
+    "view_count": 17610,
     "summary": "뉴욕 연은 윌리엄스 총재는 물가 상승세가 좀처럼 꺾이지 않는 가운데 미국 경기는 오히려 더 견조해지고 있다며, 내년 추가 긴축 필요성을 시사함 ...",
     "keywords": [],
     "companies": [],
@@ -5172,7 +5239,7 @@
     "labels": [
      "정보"
     ],
-    "view_count": 15720,
+    "view_count": 16669,
     "summary": "",
     "keywords": [],
     "companies": [],
@@ -5191,7 +5258,7 @@
     "labels": [
      "속보"
     ],
-    "view_count": 18444,
+    "view_count": 19226,
     "summary": "테슬라는 EU 회원국들이 표결을 통해 유럽 전역에서의 주행 보조 기능 도입을 승인했다고 밝힘 - EU 집행위원회가 승인 결정을 공식 발표하는...",
     "keywords": [],
     "companies": [
@@ -5212,7 +5279,7 @@
     "labels": [
      "정보"
     ],
-    "view_count": 22996,
+    "view_count": 23411,
     "summary": "파이낸셜타임스(FT)는 소식통을 인용해 엔비디아가 시장 지배력을 유지하고 주요 고객사의 AI 인프라 구축 초기 비용 부담을 덜어주기 위해, 통상...",
     "keywords": [
      "엔비디아"
@@ -5236,24 +5303,57 @@
      "실적",
      "속보"
     ],
-    "view_count": 47427,
+    "view_count": 47806,
     "summary": "2027회계연도 연간 전망 - 매출: 900억 달러 초과 전망 (기존 전망: 최소 900억 달러, 예상: 903억 8,000만 달러) - 조정 ...",
     "keywords": [],
     "companies": [],
     "is_top_story": true
+   },
+   {
+    "keyword": "",
+    "title": "오라클 - 실적 컨센서스 (위스퍼링 넘버 및 내재 변동성)",
+    "source": "SAVE PICK",
+    "url": "https://www.saveticker.com/news/news_VoVYoFKH5Iuq",
+    "date": "2026-12-14",
+    "time": "19:52",
+    "published_at": "2026-12-14T19:52:33+09:00",
+    "origin": "SAVE",
+    "badge": "SAVE PICK",
+    "labels": [
+     "정보"
+    ],
+    "view_count": 36621,
+    "summary": "",
+    "keywords": [],
+    "companies": [],
+    "is_top_story": true
+   },
+   {
+    "keyword": "엔비디아",
+    "title": "(카더라) 삼성전자, 내년 3월 HBM4E 세계 최초 양산 추진",
+    "source": "서울경제",
+    "url": "https://www.saveticker.com/news/news_Bx-k6GUegxYb",
+    "date": "2026-12-14",
+    "time": "17:38",
+    "published_at": "2026-12-14T17:38:05+09:00",
+    "origin": "SAVE",
+    "badge": "SAVE PICK",
+    "labels": [
+     "정보"
+    ],
+    "view_count": 21062,
+    "summary": "서울경제는 관계자를 인용해 삼성전자가 엔비디아의 차세대 AI 가속기 '베라 루빈 울트라' 출시에 맞춰 7세대 고대역폭메모리(HBM4E) 양산 시...",
+    "keywords": [
+     "엔비디아",
+     "HBM"
+    ],
+    "companies": [
+     "005930"
+    ],
+    "is_top_story": true
    }
   ],
   "calendar": [
-   {
-    "id": "12577",
-    "title": "윌리엄스 총재 (중립/투표권 O)",
-    "market": "us",
-    "date": "2026-12-16",
-    "time": "03:15",
-    "datetime": "2026-12-16T03:15:00+09:00",
-    "note": "",
-    "importance": 0
-   },
    {
     "id": "12256",
     "title": "11월 소매판매 MoM ★★★",
@@ -5823,9 +5923,7 @@
    "keywords": 0,
    "companies": 0
   },
-  "errors": [
-   "SAVE 직접 조회 불가: Cloudflare 봇 차단(Just a moment) — 익명 요청으로는 접근 불가"
-  ],
+  "errors": [],
   "site": "https://www.saveticker.com"
  },
  "filter": {
