@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-19T10:34:56+09:00",
- "generated_at_kst": "2026-12-19(토) 10:34",
+ "generated_at": "2026-12-19T15:54:48+09:00",
+ "generated_at_kst": "2026-12-19(토) 15:54",
  "source": "네이버 금융 실시간 (polling.finance.naver.com)",
  "market": {
   "indices": {
@@ -103,7 +103,7 @@
     "change": 0.0142,
     "pct": 0.29,
     "currency": null,
-    "market_status": "OPEN",
+    "market_status": "CLOSE",
     "as_of": "2026-12-18T17:05:00-05:00",
     "bp": 1.42
    },
@@ -113,7 +113,7 @@
     "change": 0.0307,
     "pct": 0.64,
     "currency": null,
-    "market_status": "OPEN",
+    "market_status": "CLOSE",
     "as_of": "2026-12-18T17:05:00-05:00",
     "bp": 3.07
    }
@@ -478,7 +478,7 @@
     "url": "https://markets.newyorkfed.org/api/rates/unsecured/effr/last/1.json",
     "status": "ok",
     "stale": false,
-    "checked_at": "2026-12-19T10:31:57+09:00"
+    "checked_at": "2026-12-19T15:53:10+09:00"
    },
    "KR": {
     "rate": 3.25,
@@ -487,7 +487,7 @@
     "url": "https://www.bok.or.kr/portal/singl/baseRate/list.do?dataSeCd=01&menuNo=200643",
     "status": "ok",
     "stale": false,
-    "checked_at": "2026-12-19T10:31:57+09:00"
+    "checked_at": "2026-12-19T15:53:10+09:00"
    }
   },
   "session": {
@@ -858,24 +858,24 @@
   "sector_news": [
    {
     "tag": "반도체",
-    "text": "美, 엔비디아 관련 메가스피드 제재 확대...中 AI 반도체 우회 접근 차단",
+    "text": "삼성 1천330억弗·SK 440억弗…트럼프 무역적자 압박에 꺼낸 한국의 카드",
     "date": "2026-12-19",
-    "source": "M이코노미뉴스",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5vYkRTeFRyZU1ZY2Q0MWNkZy0yTnl2R3E4Q1RETnBldnF4VVZvSVFIOU9SNDF3d3VPSlBxNURuc0pnWDFEV3hVX00xSXZyYk5tVmlQd0xGbEFrbFBQaEIwdnZONkFtcEE?oc=5"
+    "source": "KB Think",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBOSU5Pd2tMTVB4N29uX0ZhV2tGdTJlZUJDNWd4TEwtV0NJNlVfQkJ5ZWdpbmZGdFd0RmdONDNMMDRwdUxBR0VGX1QySDc1bFhYcXVrbnJ5Y1diNjFmMVBIdWFlNlk2VGJjU2ctbWk2cmN0UQ?oc=5"
    },
    {
     "tag": "국내증시",
-    "text": "美 반도체 11% 뛸 때 코스피 1.7%…외국인 11일째 '팔자'",
+    "text": "코스피 주간 1.7% 올라 5,150선…외국인 11거래일 연속 '팔자'",
     "date": "2026-12-19",
-    "source": "ISSUE ON (이슈온)",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ReGxROFlCWkJvQzdBMXFpbGhmZGJ2UDcyWmxDVTlMTzRaaWZVWnNOMFFKa1JkaklBaFpURkEzNEx3dkdfd1RuMDJDUVgxaFJyMV9Oa1ZlX21oUUhyNTlMcDlMTUVpeXR3aW1j?oc=5"
+    "source": "공감신문",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GV3BqLUVUWjgwcVZ1Y2VFYVJqZ0tJNUg1RzZQdTRVMlp0amZaWEV4d1ZtdmVFQWEzbTRtaTJicVI1cTlhTDBaa19ISXN2TzJYUENUMm4zOG1VUUJGZkVyd2RUazBhelNC?oc=5"
    },
    {
     "tag": "AI",
-    "text": "AI 데이터센터 폭증에 'K변압기' 3년 뒤 수요까지 대비",
+    "text": "현대차그룹, 새만금 AI 데이터센터 투자 10조원으로 확대…2027년 3월 착공",
     "date": "2026-12-19",
-    "source": "머니투데이",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Dc1hoM2NHTkFuZktWczE3MDNxdzdvWjk5MmxlT2ZyTXVXOEMyd2x0SmZXY21yZ3phYmN2WnVrNkpVbXVXemxnelJKYlQwYTA2djRub0VqTXhTY3NEWkloOVFQbllRRXdWVEd4N9IBckFVX3lxTFB3WWJJdGktekRGOFVzdF9iOVYyNk81SmNVc0V6Nm5INnhOUHZNYlI4S19TZkJBaXoyQ0psbS1nWkR4bDVwQTk1LW9nN1VaZEVjLS1fdndpcGQzVlYzaTNJZlJub05MdkplS1pkWWY5VFA3UQ?oc=5"
+    "source": "웹이코노미",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE13eEtkLXBNNGpCakI2OFBDOU5NNFNydGpmajVGdmhFdkpSY1dLeERMWVRXSmZ2RUNJMlhwTTNvZ1BtZDExZ0RISXdGdkw3VlljOVZ4Vnd4STI5WGwwUDMyeXA2X3BRVkhZWGw2RUZyWmpRUQ?oc=5"
    }
   ]
  }
