@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-19T15:54:48+09:00",
- "generated_at_kst": "2026-12-19(토) 15:54",
+ "generated_at": "2026-12-19T21:58:36+09:00",
+ "generated_at_kst": "2026-12-19(토) 21:58",
  "source": "네이버 금융 실시간 (polling.finance.naver.com)",
  "market": {
   "indices": {
@@ -478,7 +478,7 @@
     "url": "https://markets.newyorkfed.org/api/rates/unsecured/effr/last/1.json",
     "status": "ok",
     "stale": false,
-    "checked_at": "2026-12-19T15:53:10+09:00"
+    "checked_at": "2026-12-19T21:57:10+09:00"
    },
    "KR": {
     "rate": 3.25,
@@ -487,7 +487,7 @@
     "url": "https://www.bok.or.kr/portal/singl/baseRate/list.do?dataSeCd=01&menuNo=200643",
     "status": "ok",
     "stale": false,
-    "checked_at": "2026-12-19T15:53:10+09:00"
+    "checked_at": "2026-12-19T21:57:10+09:00"
    }
   },
   "session": {
@@ -858,24 +858,24 @@
   "sector_news": [
    {
     "tag": "반도체",
-    "text": "삼성 1천330억弗·SK 440억弗…트럼프 무역적자 압박에 꺼낸 한국의 카드",
+    "text": "美 통상 압박 속 현지화 속도 내는 韓 기업들···수출 넘어 생산·수주 거점 확대",
     "date": "2026-12-19",
-    "source": "KB Think",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBOSU5Pd2tMTVB4N29uX0ZhV2tGdTJlZUJDNWd4TEwtV0NJNlVfQkJ5ZWdpbmZGdFd0RmdONDNMMDRwdUxBR0VGX1QySDc1bFhYcXVrbnJ5Y1diNjFmMVBIdWFlNlk2VGJjU2ctbWk2cmN0UQ?oc=5"
+    "source": "시사저널e",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5IYVZkZGVoWXoxMWFFUC1kak1jZ25CV0llVzdHSTJCVW9yQVc5bUs1ZGF0eGt0WG1PWnoxZ2tDZlZDbENoSE43OTB5ZjN3djdaamItdjJvX3R5Sk1KcmEwQ0xFeFQwVkZFZmJ5MTI1TW9sd9IBdkFVX3lxTE84bDdGQUxkMTE1bnBZTHBMNHpkSTZXYzI1eGp4ckNISzdYZjhSQnd3SFI4eld5bElOUzNFdWIzUGp2dHpDODNab3hyTUMxenFlRmQ4U0VNLTNDTU04MWp1MXhScnEzOHBxME5zbjB1bm16Vmc1Tnc?oc=5"
    },
    {
     "tag": "국내증시",
-    "text": "코스피 주간 1.7% 올라 5,150선…외국인 11거래일 연속 '팔자'",
+    "text": "[마켓360] 외국인 코스피 11일째 매도…코스닥엔 매수",
     "date": "2026-12-19",
-    "source": "공감신문",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GV3BqLUVUWjgwcVZ1Y2VFYVJqZ0tJNUg1RzZQdTRVMlp0amZaWEV4d1ZtdmVFQWEzbTRtaTJicVI1cTlhTDBaa19ISXN2TzJYUENUMm4zOG1VUUJGZkVyd2RUazBhelNC?oc=5"
+    "source": "www.newsphere.kr",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aN3dvQ2Jaa3NTMUktSG5RWUFGVVJ0RDJ3OF8yRGtNYUF1ai1xcHljd3pWRmp1S0MwWG5vcmd3VHBGV0tmLTVzNFdRTWt2eXI1b3ZsSmJHbjdxUXhNNUY0bWFIOWc0YUV0?oc=5"
    },
    {
     "tag": "AI",
-    "text": "현대차그룹, 새만금 AI 데이터센터 투자 10조원으로 확대…2027년 3월 착공",
+    "text": "강릉 AI데이터센터 발목 잡는 정치공방…투자유치 골든타임 놓치나",
     "date": "2026-12-19",
-    "source": "웹이코노미",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE13eEtkLXBNNGpCakI2OFBDOU5NNFNydGpmajVGdmhFdkpSY1dLeERMWVRXSmZ2RUNJMlhwTTNvZ1BtZDExZ0RISXdGdkw3VlljOVZ4Vnd4STI5WGwwUDMyeXA2X3BRVkhZWGw2RUZyWmpRUQ?oc=5"
+    "source": "강원신문",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9yZFkyMHRTbDRxTFBSakcyV2p2SjFxTEluWDhPVmpydk9NRUJtNjd6Mk9Sd19jN28ySDZsanZHNjZyeGZrazV0NE8xdGd2RDJvX1pYcG5hSGswclNRME5fVWptNDZPT093?oc=5"
    }
   ]
  }
