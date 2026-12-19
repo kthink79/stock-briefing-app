@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-20T05:28:06+09:00",
- "generated_at_kst": "2026-12-20(일) 05:28",
+ "generated_at": "2026-12-20T08:20:11+09:00",
+ "generated_at_kst": "2026-12-20(일) 08:20",
  "source": "네이버 금융 실시간 (polling.finance.naver.com)",
  "market": {
   "indices": {
@@ -478,7 +478,7 @@
     "url": "https://markets.newyorkfed.org/api/rates/unsecured/effr/last/1.json",
     "status": "ok",
     "stale": false,
-    "checked_at": "2026-12-20T05:26:20+09:00"
+    "checked_at": "2026-12-20T08:17:01+09:00"
    },
    "KR": {
     "rate": 3.25,
@@ -487,7 +487,7 @@
     "url": "https://www.bok.or.kr/portal/singl/baseRate/list.do?dataSeCd=01&menuNo=200643",
     "status": "ok",
     "stale": false,
-    "checked_at": "2026-12-20T05:26:20+09:00"
+    "checked_at": "2026-12-20T08:17:01+09:00"
    }
   },
   "session": {
@@ -858,24 +858,24 @@
   "sector_news": [
    {
     "tag": "반도체",
-    "text": "美, 중국 유출 AI 반도체 작동 차단 추진…GPU 사용까지 통제",
+    "text": "대만 반도체 우회 수출 조사 착수…미국, 12개 기업·개인 무역 제한",
     "date": "2026-12-20",
-    "source": "이데일리",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOGpfR21vbkt3R2UwbmdvZWNJX3BrRlAtTkJYdGQ5SG84aVVJUzRyNTJmZHRoVnNEYkNDN1RudURaUkR3eDItd0xPalhGWlhTRE1JNmZUd3Fpel9vZ3lLOXU4Y2IwRW1DYlFvTmJRRmc2akFBYmtSeTJZS19UX1oyVQ?oc=5"
+    "source": "제민일보",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4Q0ZkSTJpa3c3WVozY20xUU9ISDN1Mk51Vnh1WEMzWVpVQ3dhRlk3dGI5UzI0TkY2NV81Q1NIbVZKQ0xMWHl5a0FsVGFqTVRncC1wR2VIeGsyakxscENTRXJOUy13RHc?oc=5"
    },
    {
     "tag": "국내증시",
-    "text": "[마켓360] 외국인 코스피 11일째 매도…코스닥엔 매수",
-    "date": "2026-12-19",
-    "source": "https://www.newsphere.kr/",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aN3dvQ2Jaa3NTMUktSG5RWUFGVVJ0RDJ3OF8yRGtNYUF1ai1xcHljd3pWRmp1S0MwWG5vcmd3VHBGV0tmLTVzNFdRTWt2eXI1b3ZsSmJHbjdxUXhNNUY0bWFIOWc0YUV0?oc=5"
+    "text": "11일간 외국인 11조원 팔았다…연말 수급 공백 우려",
+    "date": "2026-12-20",
+    "source": "조세일보",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pcl9mWC1UeW9kaUswYnM5c2dVRGNZTldVTVVNYmpoZ2k5aExrZ3BkMzVWbUlpcW1XWExRVE1fRnBfNkJPY1M0Wm5oRW5aM0pDZWFIRVdmV08tX2g2MGpR?oc=5"
    },
    {
     "tag": "AI",
-    "text": "현대차그룹, 새만금 AI 데이터센터에 10조 투자…내년 3월 착공",
-    "date": "2026-12-19",
-    "source": "IT타임스",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GcTY4QjlwcV9sSUwyR0Rad0M0aG51R0RkUE1ZU3NRa2FJcWhtWXRlV1MwR05YN0otUDZNdnBnMTdXZ1pzWjlURHVvdXlmOXpabWxVT1A1dlB3S2xUaVY5U1djdXY5Q1g0?oc=5"
+    "text": "글로벌 반도체부터 AI 데이터센터까지…ETF 8종목 출격",
+    "date": "2026-12-20",
+    "source": "데일리안",
+    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOYzBLX0U1ZWpONkNoOGJSb1E3TlB4RXJyTGVtUXlCcVlZQ25xWlVNZFgzRlpFODk5cEVmTFRidHVPc1FVb25ObWVJcTdfb2FwYU9wUlhYU3ZkRjhXbmNjYW1aQ2pQV3ctdE95ckpzeUl3YW5MYkhXVTktOHdDVFhKMGJTbThHQ3ItanY1X041Z0NJa1BNcUs1bWtmSGpQUFlXWDJoTnJtaTNJRF9wc2V6TnhsS0QyOXhCVHh6c1dySUo4cVpJa1VJdy1waVEwRjRDRTl4S01UQi1NQ1c5Qi1EMXBhcUxaNHlxNF9VQkZ0SHlueTZPZlRkNEN6clowWi0xWUJJ?oc=5"
    }
   ]
  }

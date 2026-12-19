@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-20T05:28:06+09:00",
+ "generated_at": "2026-12-20T08:20:11+09:00",
  "source": "Google News RSS (news.google.com) + SAVE(세이브티커)",
  "match": [
   "엔비디아",
@@ -143,6 +143,42 @@
     },
     {
      "keyword": "엔비디아",
+     "title": "엔비디아 이사회 \"젠슨 황 복귀 어쩔 수 없었다\"",
+     "source": "MBC 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5CWUFSRGZwZU11VUYxUjMzRnpGTGdQQ3BXTG1uOGdNWXJJSGx1TVFESm4xbVRoSVdKdnY4MEVCaVVtamZtMy00RURCck9PcEdpMzhGTGxLVTRsREZYdGFCYVZ6N1lPTmd1b3ZhUG9nZGlQNHVGWXlidF80TdIBe0FVX3lxTE0tZFZ4WXJuRXpDMnJJR29oZ0VEWU9GRWJxVW5COWFSSGNCczZRSGRDT2FYZFhPRUxtQWlXZE10YUhtRjk0dG4yMmwtSmR6VzNoZDZ6QVNRdWI5OGxtZW1KTTh5TWdFbDlyY2hzeEpKRm5WNUZaRkVaSEw1QQ?oc=5",
+     "date": "2026-12-20",
+     "time": "07:07",
+     "published_at": "2026-12-20T07:07:59+09:00"
+    },
+    {
+     "keyword": "엔비디아",
+     "title": "엔비디아, 2027년 성장 제동 걸리나…AI 데이터센터 투자 전망 40% 급감",
+     "source": "제민일보",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaeWM1emVoeG11a0tTeEgxM2tZcG5OQXZ2UVQ0YTZTNlRTTTFtUDFBamlwaHhyVjZDVmU5TG1pWTNSakJxM1ZmZHU4aS1xNlRMSm41eXFpRkdZNWtpZktIQzJ1TTZfRkU?oc=5",
+     "date": "2026-12-20",
+     "time": "07:06",
+     "published_at": "2026-12-20T07:06:23+09:00"
+    },
+    {
+     "keyword": "엔비디아",
+     "title": "엔비디아 젠슨 황 재선임 후폭풍…미 상원, 백악관 개입 경위 추궁",
+     "source": "제민일보",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zZVVZUDdaSkZxVF9HVDBKLU1RM0lZQTlsdjR0Y2NKZUwyQUxlVE1RUUJQeWVwZGROVTBMYlNmdEsyZGU5a09idEpaVzNtak5NQ2pBLWRCU1dEajRnR3BRcERfNXRRVms?oc=5",
+     "date": "2026-12-20",
+     "time": "06:14",
+     "published_at": "2026-12-20T06:14:47+09:00"
+    },
+    {
+     "keyword": "엔비디아",
+     "title": "이창섭, 주식 고수였네…\"젠슨 황 사임때 엔비디아 매일 사\"",
+     "source": "머니투데이",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95UDJ1ZmxkMmhjTWRNdTNEdV9kOHA1LS10QUhwMzNqS29ZSDhFZmlXN1Q0VDVmTHI5Zk1pdUFuZXVLYnQ1aVF3d0NlcWxyLUZaTVZqN1VtWnJEdGRJQ3VGd1R4ZkFuRzB6ck1hZkJzeGpSc2fSAXhBVV95cUxNdlZXc3JZZC1kd29qNzRETGVvMlZXaXV1SWd5N3FOVFB6NU1vZHphVjI3bHJRTnpOUTF0V1JVUEZDek4xZ29tWmhxcGk5U3JQVWxkSXl3bGlTZGFkZjZ2NFkxMXBwV3VZNGVSOWtTS1N3cWxuTVJXX28?oc=5",
+     "date": "2026-12-20",
+     "time": "05:34",
+     "published_at": "2026-12-20T05:34:05+09:00"
+    },
+    {
+     "keyword": "엔비디아",
      "title": "엔비디아 이사회 “젠슨 황 복귀 어쩔 수 없었어”…美 행정부와 접촉 첫 인정",
      "source": "KBS 뉴스",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmclFVQ0IwZkd1YXVmdldBT2VhYWFCeDNYUTVTV2tHS1ZjNDlMc2dKdFZFbVU2YXBkVVdTOFdXWl9CWGJacnNBY2F6M2FOaEZESzBYbk1HeUt4V28?oc=5",
@@ -162,7 +198,7 @@
     {
      "keyword": "엔비디아",
      "title": "美 행정부 ‘엔비디아 스캔들’ 내홍 격화…러트닉 책임 전가에 베선트 격분·마러라고 급행",
-     "source": "www.sisaworld.kr",
+     "source": "https://www.sisaworld.kr/",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1iMi04b0ZWdV9QNThSOXhxSjktZ3UxNVZsbXBUOEkwT3FuSVNQcmtacl9BT0ZxVkJ6NmxHdHBsQmFiSENrV0N5T3RjNmlQNkdBVWtFd21GcmdXVDFnbmVrRUhaOF9mQWRvRlE?oc=5",
      "date": "2026-12-20",
      "time": "04:38",
@@ -179,12 +215,12 @@
     },
     {
      "keyword": "엔비디아",
-     "title": "엔비디아 이사회 \"젠슨 황 복귀 어쩔 수 없었다\"",
-     "source": "news.sbs.co.kr",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOXRRVVp2M2ZEQzMxN09TdXQ1bjRQZk5VWDh1ZHRURUUxcjlRRDYzeUoyVXBrWDhyVkR1YW9CeWI0UVR4bTF2X041bll3LV9xaGt6NVFzRjZWWnZhbFA0bVJzNTI2ejdkaTVwRFJjLVlnVlBLUTUxZUZzWHFkN1MydkZNVTR2MndFdXpENk1uRQ?oc=5",
+     "title": "엔비디아 이사회, 의회 서한서 \"젠슨황 복귀 어쩔 수 없었다\"",
+     "source": "MBC 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kbC03M1oxRVFGQXY0M1hVXzVEMEtoZE0xZ3l3b2FiUFFLRDRlSU5pVkdmSmh3TkVXX3JDUGxCYVBIRmRkNXFOekd5RGNaS29Na1M4dzJxcmowOHk2WndqejFlVjdjeGNDdU1RRlQ3ZktGQy1qdHfSAXZBVV95cUxNdkhaOHFBTW5yaU5qNkgzTUNrNDM4cWFNN0NQYS00dzdCejZjNDItZnJfNklodERDZnlmS0p6UFFqa1FtaHlIZVEyc1JFSUFwWXBsUXY2NWFoRjZLYzNQbXMxdkIzUHMwVWNTM1RDdTZCai1XMC1n?oc=5",
      "date": "2026-12-20",
-     "time": "04:09",
-     "published_at": "2026-12-20T04:09:23+09:00"
+     "time": "03:42",
+     "published_at": "2026-12-20T03:42:29+09:00"
     },
     {
      "keyword": "엔비디아",
@@ -194,24 +230,6 @@
      "date": "2026-12-20",
      "time": "03:42",
      "published_at": "2026-12-20T03:42:00+09:00"
-    },
-    {
-     "keyword": "엔비디아",
-     "title": "엔비디아 이사회, 의회 서한서 \"젠슨황 복귀 어쩔 수 없었다\"",
-     "source": "연합뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GdlIxb2FsRkZsdDZZckMyTDExNmlqNG9RcUJvYXVsWVA2aHQ4NmE0blVZM1lPam9KOEJZdHlsRkpDRV8yZGUyWWNLamVxZHdRV0h6cXhBdjVsNVHSAWBBVV95cUxNTExOLWU3b3ZLbjA5bHJWSEc5Z2x0Rk92bzlDdmVCeTMxR0JzeXhYWEpvWHFjRkptMWRudnY3TlNzSWFYNDduTWZRYUhCQnVnV2VmNmxKM091OTlPSm8xQVY?oc=5",
-     "date": "2026-12-20",
-     "time": "03:28",
-     "published_at": "2026-12-20T03:28:45+09:00"
-    },
-    {
-     "keyword": "엔비디아",
-     "title": "이창섭, 주식 고수였네…\"젠슨 황 사임때 엔비디아 매일 사\"",
-     "source": "머니투데이",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95UDJ1ZmxkMmhjTWRNdTNEdV9kOHA1LS10QUhwMzNqS29ZSDhFZmlXN1Q0VDVmTHI5Zk1pdUFuZXVLYnQ1aVF3d0NlcWxyLUZaTVZqN1VtWnJEdGRJQ3VGd1R4ZkFuRzB6ck1hZkJzeGpSc2fSAXhBVV95cUxNdlZXc3JZZC1kd29qNzRETGVvMlZXaXV1SWd5N3FOVFB6NU1vZHphVjI3bHJRTnpOUTF0V1JVUEZDek4xZ29tWmhxcGk5U3JQVWxkSXl3bGlTZGFkZjZ2NFkxMXBwV3VZNGVSOWtTS1N3cWxuTVJXX28?oc=5",
-     "date": "2026-12-20",
-     "time": "02:31",
-     "published_at": "2026-12-20T02:31:06+09:00"
     },
     {
      "keyword": "엔비디아",
@@ -239,24 +257,6 @@
      "date": "2026-12-19",
      "time": "19:25",
      "published_at": "2026-12-19T19:25:56+09:00"
-    },
-    {
-     "keyword": "엔비디아",
-     "title": "CNN “베센트, ‘엔비디아 책임 전가’에 격분…급히 마러라고행”",
-     "source": "KBS 뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95UUZkcDZaX3pZY0RWbDFCSHBqNWU5bThKVTdkOTFlaEVDSHZWQ2ZYbkVqMV9fSHh4TDNWUVZvMk11UThrZU83amNpR3F4VXYybTFfTGEtN2tGcGM?oc=5",
-     "date": "2026-12-19",
-     "time": "18:45",
-     "published_at": "2026-12-19T18:45:00+09:00"
-    },
-    {
-     "keyword": "엔비디아",
-     "title": "젠슨 황 불륜 파문 후..이창섭 \"엔비디아 매일매일 사, 하이닉스도 단타로 벌어\"",
-     "source": "스타뉴스",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2VFNsZVFYRHFGZjlpVW4yME9lZ2RfbmZHWUFEeEVZOGNMQ0FEdzlVSkFmQjNBQ2xDbFg5SU5pQnhXeldxUXRsM3hXRlhyVGZfRGhTTG9sNXBlM242QUd1c0VDQkI1Z3ljbXl3cUR1eHNaTTg?oc=5",
-     "date": "2026-12-19",
-     "time": "18:00",
-     "published_at": "2026-12-19T18:00:51+09:00"
     },
     {
      "keyword": "엔비디아",
@@ -358,7 +358,7 @@
      "published_at": "2026-12-19T11:09:59+09:00"
     }
    ],
-   "fetched_at": "2026-12-20T05:26:23+09:00",
+   "fetched_at": "2026-12-20T08:17:03+09:00",
    "keyword": "엔비디아",
    "id": "trace_nvda"
   },
@@ -387,6 +387,24 @@
       "MU"
      ],
      "is_top_story": false
+    },
+    {
+     "keyword": "HBM",
+     "title": "미국으로 넓어지는 HBM 패키징…한미반도체 지원 거점 검토",
+     "source": "재경일보",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5EWkJKRjR6MklFWUhDM2wwNm42MDBRRDRPSkhiRHBqTjF1aWNrRGx2dkNDRnRNUlFUMlRoMURXN1pPTkVBNDhtQTczRQ?oc=5",
+     "date": "2026-12-20",
+     "time": "06:32",
+     "published_at": "2026-12-20T06:32:00+09:00"
+    },
+    {
+     "keyword": "HBM",
+     "title": "마이크론, 미국내 첫 HBM 패키징공장…한국 장비업계에 새 기회",
+     "source": "매일경제 마켓",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5pM3NEbmstNFdrQTRXbk16TTFGQ1lCcHJETGExNDJfLXdmYmZUaW8wTXJUQ1lIZkhCakNPN3dIVG8wSG1QckZURkV4eFVncmg2YUE?oc=5",
+     "date": "2026-12-20",
+     "time": "06:11",
+     "published_at": "2026-12-20T06:11:01+09:00"
     },
     {
      "keyword": "HBM",
@@ -426,6 +444,15 @@
     },
     {
      "keyword": "HBM",
+     "title": "마이크론, 내년 HBM 완판…美에 올인원 패키징 팹 짓는다",
+     "source": "서울경제",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBGNjd4UTRyZy1SLXU1TUhoekZyZnh4RUlxT1N3dGc4VHU3OVZkNGNSdlNjVGdzX1hkelVCX3JqTUpCUlhCUXVBLUpSNW10MmF5ZlHSAVNBVV95cUxQWTNxeU5zNUJXcDNEajZaNUVjTEVXWUR2MVl0Wl9Cek96VkRCVndOUHhiOTNKMl9CanZZR2cyN0lYZE02VGp4S3VNX2R1WlFMd0hKRQ?oc=5",
+     "date": "2026-12-19",
+     "time": "10:13",
+     "published_at": "2026-12-19T10:13:29+09:00"
+    },
+    {
+     "keyword": "HBM",
      "title": "[특파원] 마이크론, 울프스피드에 6억달러 베팅…HBM '방열·美거점' 동시 선점",
      "source": "알파경제",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5iZ3FjQnREQ3NMb3RkRUp3TnVsWE9MZE1TamFqdi1scnVyNTE5YjdGeTNHSl9aOHF5N0ZQQTNka0h5RmJqcW5XOVhlYzVqUUFGajZiNGpFeW5nc0Z6Vmw0MUtJRjBzbW8xRGJNWjhB?oc=5",
@@ -453,15 +480,6 @@
     },
     {
      "keyword": "HBM",
-     "title": "\"내년 HBM 완판\"… 美 마이크론, 7분기 연속 최대 매출",
-     "source": "조선일보",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQlNFU3A2eGx2cVdpcnE2dUZwalkydmRIUS1WckN5c21FN3NBM2xJN0FfN1NWTVRUM3Vmd0gzQXpDWG9kMDVXV3NkM2lGVDF0N01pUXM3ajRUa0xLWVk1S1FyUE9lalpVLUZBeEUwMm5MMDBnd1NMaE82QVlFVTY3VVl1RQ?oc=5",
-     "date": "2026-12-19",
-     "time": "00:34",
-     "published_at": "2026-12-19T00:34:00+09:00"
-    },
-    {
-     "keyword": "HBM",
      "title": "마이크론, AI용 HBM 성장 기대 반영…목표주가 상향 -BofA",
      "source": "이데일리",
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQXlSOFNZOUM2eEw0b3FMTWl0Yl9qMXF5RFQ0Wk5hZ2ktM1JrbkdXV0xPUWFCSzhkMWZXLThZVXdKMGdiVmFTSHotWVdVTnRuUFlJRFBEazdvbFdzMU5ZU0lId1ZZdkVFcWtDVmlGamRNTW51VUUtV1BEazNMLUlrWA?oc=5",
@@ -477,15 +495,6 @@
      "date": "2026-12-18",
      "time": "18:51",
      "published_at": "2026-12-18T18:51:37+09:00"
-    },
-    {
-     "keyword": "HBM",
-     "title": "마이크론 “내년 HBM 물량 완판”…20년 만에 미국 내 패키징 팹 짓는다",
-     "source": "서울경제",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBReEZqVU5HbzN6Q3RCQ25tVHFpR1h1Y2JfaGR5Q09uNzFHT0JrMUJ3VUI1XzQ3RnVKSmpYRGdsal9HcE9OYjVVd0UydUh4T3BCNkHSAVNBVV95cUxOX09Ia0ZUUUtXakVfMEJSMG5KSmZ5b1cwaDlnSnUtRHJqdEpLTllpWFRTc2Z5bC10TW5hck1aQXFJZkZaSmlsMTIxbjJXRm16b3F2aw?oc=5",
-     "date": "2026-12-18",
-     "time": "18:34",
-     "published_at": "2026-12-18T18:34:54+09:00"
     },
     {
      "keyword": "HBM",
@@ -639,24 +648,24 @@
      "date": "2026-12-18",
      "time": "08:55",
      "published_at": "2026-12-18T08:55:00+09:00"
-    },
-    {
-     "keyword": "HBM",
-     "title": "미국서 20년 만의 대규모 패키징 공장…마이크론, HBM 첨단 패키징 위해 250억달러 투자",
-     "source": "디지털데일리",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wZlZkOUtHLTBYc1loUmRoYXFnOWFvaTdYRjItMUpuel9idm1fcW1FcU5MT2NaRmhRY3JSdEN0N1FBaTFvTUdZSDhXWEItbTVrdDFvY0ZUTkVqTWdLVWhoREhmQVM?oc=5",
-     "date": "2026-12-18",
-     "time": "08:48",
-     "published_at": "2026-12-18T08:48:03+09:00"
     }
    ],
-   "fetched_at": "2026-12-20T05:26:26+09:00",
+   "fetched_at": "2026-12-20T08:17:07+09:00",
    "keyword": "HBM",
    "id": "trace_hbm"
   },
   "미국 이란 전쟁": {
    "query": "이란",
    "articles": [
+    {
+     "keyword": "이란",
+     "title": "이란, 호르무즈서 하루 새 유조선 4척 폭발…공격 범위 확대에 원유 물동량 꺾일 위험",
+     "source": "뉴시안",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PdzVYdVZIbFlSUzNzS1FRVHZGTU5fc0ZYTnpKM2hVTmp4Z3A5VF8tS2JqLTNtYkFZdFJuT1V0clYyS2k1TWFsanYxNkVOVmRCZGFTU1hCSXpycVlWMllQd0JaR1VXdlZNNkcxOA?oc=5",
+     "date": "2026-12-20",
+     "time": "06:15",
+     "published_at": "2026-12-20T06:15:23+09:00"
+    },
     {
      "keyword": "이란",
      "title": "이란 혁명수비대 \"호르무즈서 하루 새 유조선 4척 폭발\"",
@@ -695,6 +704,15 @@
     },
     {
      "keyword": "이란",
+     "title": "이란 혁명수비대 “호르무즈 해협서 유조선 4척 폭발”",
+     "source": "KBS 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80SGd3MkxkWllSRXRSaGxhUXZOeFlpb0d6LW1JWVJyTWc5ZWlkWWhZSmItZlhnbm9ZWmJTaHp1SzQwWU1oQ0VuVXcwbTY3QmMwOGh6QVpXUmR6LU0?oc=5",
+     "date": "2026-12-20",
+     "time": "03:22",
+     "published_at": "2026-12-20T03:22:00+09:00"
+    },
+    {
+     "keyword": "이란",
      "title": "美국방수권법, 65년만에 첫 무산 위기…'이란 전쟁' 놓고 의회 교착",
      "source": "이데일리",
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYnRzbWFOc19JcHJqOWxpRkt1UHVnS1pTbG56Q0haSzBSaVlQVHdwQm1tVVd2NjBfX0w3SWNtSHVqcDJ0R2V4a2tXeFBJenVvY09XOGg4UGRUU2J4eW0yS3JEcEpFZ3NsbS1vTFRuTlJnV2NNbURtVTVzRFZhckpwXw?oc=5",
@@ -728,6 +746,15 @@
      "date": "2026-12-19",
      "time": "21:27",
      "published_at": "2026-12-19T21:27:30+09:00"
+    },
+    {
+     "keyword": "이란",
+     "title": "AFP “호르무즈 선박 피해, 기뢰 충돌이라는 이란 주장 근거 희박”",
+     "source": "KBS 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1VeXB6cllTbHhBUG54Z3B4Rld5eGx5Y1lLUXdnQWhqa3QwQWRjS2VmTFdwV1pUazgzZU5ZelloUXF1MjhtclhqRjF3aE9hUFRtUjdxb3dId2x5ekk?oc=5",
+     "date": "2026-12-19",
+     "time": "21:11",
+     "published_at": "2026-12-19T21:11:00+09:00"
     },
     {
      "keyword": "이란",
@@ -899,36 +926,9 @@
      "date": "2026-12-19",
      "time": "02:16",
      "published_at": "2026-12-19T02:16:22+09:00"
-    },
-    {
-     "keyword": "이란",
-     "title": "국제 유가 하루만에 4% 넘게 치솟아… 이란의 유조선 8척 공격에 공급 우려",
-     "source": "동아일보",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqcnY3X1FMUW1TVlZfXzNtTEtDelVPVWJQYTVRRDRFVlRRZVNrTkZDRlEtakhUS3g5cUNQTWMwem54OFFuRUxGa01uV1lZLWNzUlBJR05IVzBLSjJNbDFoaUNPSjI1TkdPVWg0WDZ6Y1gtNjNPUWfSAWZBVV95cUxQTkZHQkEwTEdWaktBdjdtSVgwdHAzY3BfTlBWeVo0T0dFWXlzQmMyTjZtZ2lCUDBCLUxablNtYWZyMk1OLWlXTkxRZExCTjVMT2VaTFItWlRmMnZuQUU1eEYzdnpOUHc?oc=5",
-     "date": "2026-12-19",
-     "time": "01:40",
-     "published_at": "2026-12-19T01:40:00+09:00"
-    },
-    {
-     "keyword": "이란",
-     "title": "이집트·파키스탄 외무장관, 베를린서 미·이란 협상 재개 논의",
-     "source": "뉴스1",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1JNzdQWDRFcDFIZG1YSVZvWFFhUjlQUmhUVW9lN1huX2JEb2Jhb2VtYlJvYUpXcERXckFRQVFUUDVRdk55MlJyd1JaaFBlMVBKSjlZ?oc=5",
-     "date": "2026-12-19",
-     "time": "00:47",
-     "published_at": "2026-12-19T00:47:47+09:00"
-    },
-    {
-     "keyword": "이란",
-     "title": "\"국제사회, 핵 문제엔 이란보다 北에 관대\"",
-     "source": "조선일보",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZ09PX08wa1hTLXFNbWlUSUYtVzZKal8teTQyc1FEOUdhaFFCWDkzVllvNUZFcVZWMjB6dEJpTzF6bVJxb2o4RUppQkN2dlpRSWRfeW9wYkNKVk1mOHlxVll0N3dFVjg3RWNZbkJTV3dKS3FfTlVOdGxLUlEwWmdtUnRtNVhZaVdMc3d0eTJheXpjRl9NRWlkRlJzb2dxQQ?oc=5",
-     "date": "2026-12-19",
-     "time": "00:36",
-     "published_at": "2026-12-19T00:36:00+09:00"
     }
    ],
-   "fetched_at": "2026-12-20T05:26:29+09:00",
+   "fetched_at": "2026-12-20T08:17:10+09:00",
    "keyword": "미국 이란 전쟁",
    "id": "trace_iran"
   },
@@ -1057,12 +1057,129 @@
     },
     {
      "keyword": "트럼프",
+     "title": "“900억 달러 적자” 6번 말했다…트럼프가 보낸 불길한 사인 셋",
+     "source": "중앙일보",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZQkRjM1lNX3BSZnhjeWFuZ0w4X2VIdDBhMzBwdDYzZ3A0enowbGluRXBzMENMQjFIaE5Bbk5OSEhzUW1UaENfX0pJa3ZxU3E2dFF5U0FR?oc=5",
+     "date": "2026-12-20",
+     "time": "08:04",
+     "published_at": "2026-12-20T08:04:33+09:00"
+    },
+    {
+     "keyword": "트럼프",
+     "title": "7분간 세워두고 '라이브 쇼'…트럼프식 영접?",
+     "source": "SBS 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0xYUdYZUF4ZURlWUg3SUJTQnJUamo4c2d2YlhINDJ0M1FxcFhvUFMyMGVxRXdSQ0c3ZThDVFhJMVdmaEU3Q29PdXJJRDY3QkwyMW5yMTVVVHJZVllfMjM3QUNOclpvT3hEUUHSAWZBVV95cUxPN2c1RHI3N3lMMlpFWkFUOE9jWUlWU19VODBxeXZJOEg3UDlYZHBER0t2MGZGWWJZT3FkUl9oR0hQTGFDTGphVktPM29lSzJJRUFWTVhkcnljazBGaDdSUUlhYjd0NXc?oc=5",
+     "date": "2026-12-20",
+     "time": "07:53",
+     "published_at": "2026-12-20T07:53:34+09:00"
+    },
+    {
+     "keyword": "트럼프",
+     "title": "트럼프 \"무역적자 해결 안 되면 주한미군 철수\"",
+     "source": "SBS 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0VzRJYWZjTDNnNU5lQTdrbWgyOEJlMlRjWTJGaE9hSWVNSU4xSGNuWndzN0F5QVByRWlkS3llZm1wRmJJYTBDZ0VTZnFKQlk2U3lZR2dWbkJBRk5oMm1VNmFTUVpGQWF0Y2fSAWZBVV95cUxQZG5rOGRQaGIwOW8zSk9ZNlJKRUhBcEdPVjdfdm8wM21TRmNuckZsYzR6eGdMWjZSbEl1aVhkLW1aNG9RNHhvZE5PbnlEVWMyNDI1TzhEdHJCeGYwMGxjYklKQnVxU2c?oc=5",
+     "date": "2026-12-20",
+     "time": "07:53",
+     "published_at": "2026-12-20T07:53:30+09:00"
+    },
+    {
+     "keyword": "트럼프",
+     "title": "트럼프 행정부, 핵잠 검토 포함한 일본 안보 문서 개정에 환영",
+     "source": "YTN",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrZ09mNVo2Xy15SHhTZmFod1ZxQWFldDNWb1BBNGhDOFlZa3dtTTh0TU1oY3NINUZZeXB5cjZSSXNPM2RpMjluUmNrQ19ZLXpfT0h2YmJhN3hTdk9uRlE?oc=5",
+     "date": "2026-12-20",
+     "time": "07:51",
+     "published_at": "2026-12-20T07:51:00+09:00"
+    },
+    {
+     "keyword": "트럼프",
+     "title": "트럼프, 李대통령과 골프 회동 불발 하루 만에 골프장行",
+     "source": "Chosunbiz",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQUkySmpQQWdIVm1kUVNZc3d4Sm13UTFMNTN5UDlFcm9BZlFCcE94dmJOTTAybTY0b3FVbU5TZkJ4UWtXTzEzM2FPYlJZR3dXZVVsVGVPWFIzQUxrY3NVTkNObl9jNTFYNUZ0OXpLMnZab1A1VUJ1U3Y1MVZ2NHJvcWliQXFSNVZUTV9vZ1RfeWNJaGpHc0pwa2lLMC1Rd9IBsgFBVV95cUxOVTFkTDczNzZBOVNSMk5nM0VIVEdKek11N3ZHazZOQktSSUo5akNNUmNtN2ZCNWk5anlOeWt1N004d0xrR3FxZi1SeDYwWGJCenRoYm16MnVYcS1Qc2xPM0d3NXRJQmt4RDZwRjVRLXZ3a1JkMW10SEUxdm9YbWNWanVHUXZQdm9wSHZZMDYxV2QyS0l3cE9Pak5PdFM5bEs2TDZkWHlJdW1wMTN1QnFYaUVn?oc=5",
+     "date": "2026-12-20",
+     "time": "07:48",
+     "published_at": "2026-12-20T07:48:00+09:00"
+    },
+    {
+     "keyword": "트럼프",
      "title": "압박하던 트럼프, 카메라 꺼지자...\"오르더부즈 가져오라\" 분위기 반전",
      "source": "머니투데이",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9pSmYyZ2twb1pyRnVhOWg1YWlFNHplU1pUbnFpZXdYbmxZQjVpMzRYeUpXMFc0Rl9vM1JMOUpvOVZnMkkzYTFEdDNQTERQZW54WnRDSkJlUU1IWXlqUFNMNjRab1FzakZvMkZWSdIBckFVX3lxTE9ZUmxmTUxudmh1NXRGMHdCY3NvTXM1QXVtNTlKRFhqS29XVFNOWHhjdjQtbkxLbGp1dzAxbUdibUJDRG5xbGFQdE1aT3JUcnkwMXVoaGRzQ1dILWpxeHJ4VXlXZ0JBZUZyQWhObXBnNkYtZw?oc=5",
      "date": "2026-12-20",
-     "time": "04:49",
-     "published_at": "2026-12-20T04:49:35+09:00"
+     "time": "07:41",
+     "published_at": "2026-12-20T07:41:08+09:00"
+    },
+    {
+     "keyword": "트럼프",
+     "title": "“트럼프, 극단적 거래주의로 회귀…전작권 전환에도 대가 요구할 수도”",
+     "source": "한겨레",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBSUmtkRXFVb0NVb2lfQWNQeVp6djFxb2lPbEtVUG1ZdDBOTDVWdlZmTzZpLU9fMzBVcDQ4TzZ4Zl9FbXNLdmhVZ1FKby0yR3laN3p6UjVqTS1PbGh1WWtCVkRFaDhTSXVsR3RleGthbw?oc=5",
+     "date": "2026-12-20",
+     "time": "07:16",
+     "published_at": "2026-12-20T07:16:00+09:00"
+    },
+    {
+     "keyword": "트럼프",
+     "title": "[특파원 시선] 내년 G7 정상회의도 트럼프 리조트서 열릴까",
+     "source": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCZm9oYVlzMDhyM2tsa3FrU1BIZk14OGhiMTd0OTc5VTNhVzhKQl9uNzJnR0x1QV8weXQ2d2RndnA0QkNEVy1LNEo3eTRZVVcxOUlFNVlSVENILTDSAWBBVV95cUxNcXdvSk5XVHRWbGg4SWZYUmNtZG9sZG9qUlFJNjRzdWNVUDZvTEZwYWYxeDNDNktLMmpXSzA2UlE5WXFsYlp4RFlBQTVPT21kd0QtSjR3QlkyTm1ObnVsX1I?oc=5",
+     "date": "2026-12-20",
+     "time": "07:00",
+     "published_at": "2026-12-20T07:00:03+09:00"
+    },
+    {
+     "keyword": "트럼프",
+     "title": "핵잠·전작권 ‘속도’ 공감했지만…트럼프 ‘무역적자’ 새 청구서 내밀었다",
+     "source": "한겨레",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rbmM5SE44Mkd0WHh1cGVHV0VRUklQREZxSTJPNmkxd1dka3B6eWhuMnNZT3Bzd3pBelh3U3ZHeWUzN3RJTFh4dEJrTkU0VUc1dkJMUThEZUlGLTk3OEhKWXdaVkV4MU1mUzNn?oc=5",
+     "date": "2026-12-20",
+     "time": "06:53",
+     "published_at": "2026-12-20T06:53:00+09:00"
+    },
+    {
+     "keyword": "트럼프",
+     "title": "미 전문가 \"트럼프, 동맹에 대한 거래주의‥북미회담 재개는 김정은 결정\"",
+     "source": "MBC 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tV1dfTkNkOEZiY0J6WUhFNHlUNE5xSDhsSEZzMW5oZjNxSFBkeDIyVHBxbVhuUnh6TFB5cXpEUHZUSTUwR05Xa21qcF9Oek05cE5QN2p0ZVJvMEp6ek12NVZGOXpiTnBoNFpqaHVjUUU5Vm5zQ2fSAXZBVV95cUxQOHJXSHlOVUNRVHFWZU5mZDhiY2NxNUFXNEp0VFI1ZFNZNFJfSG13ZXo4VGJFNV94UmZQUkRoMDVFV19ZMnhaR3ZxUXVwV1hBbEowUm5uX25pTUdDWEhKRmV0YWQ2SVFXY0ZxbkxfUnB4RWZnSlln?oc=5",
+     "date": "2026-12-20",
+     "time": "06:49",
+     "published_at": "2026-12-20T06:49:48+09:00"
+    },
+    {
+     "keyword": "트럼프",
+     "title": "[뉴스분석] 한·미 간 현안으로 등장한 '무역 적자'...트럼프, 韓 추가 부담 요구",
+     "source": "뉴스핌",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9QZUZIQTZPTUdIbWNSaXBMUUpmM0QtUHBZTjh4V29SWHBlb3VNdFdWLWUxN2lhQ0JueFczREFjUXdXMVBxRHF6Mzh0NlI5elNVSU4zSnBaTW5vOGNx?oc=5",
+     "date": "2026-12-20",
+     "time": "06:48",
+     "published_at": "2026-12-20T06:48:00+09:00"
+    },
+    {
+     "keyword": "트럼프",
+     "title": "트럼프 “민감 문서 몇 주 내 공개”…백악관 TF 활동 1월 28일까지 연장",
+     "source": "Investing.com 한국어",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9hZndmb2dHY1N0OFNOWkVLaFIyRjRIOVlndmczUU56Sy1lN1NnbzhnZmlVa3JFS3FJZm5sbWN5T2tRc01EV21Xc2hFNzM2N1hiQkg5WFpOZHJ3MGZYNU9KSlR5WmdQWjRTRkE?oc=5",
+     "date": "2026-12-20",
+     "time": "06:28",
+     "published_at": "2026-12-20T06:28:00+09:00"
+    },
+    {
+     "keyword": "트럼프",
+     "title": "트럼프 \"무역적자·안보 부담 불공정\"...李대통령 \"국방비 GDP 3.5% 목표\"",
+     "source": "머니투데이",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzNzhlbmxHQTZnNm9fTUVwNEU3UkJ5elBXdTZkNDNyMFJCN05mRk9QMmhwXzAyTHhESEpiMjlzaENqbDI2ZGJJamk0a2Fib1YyWWpuX1BkMXdlVnN6QlhIMER4bjZESmR3d2syeNIBckFVX3lxTFA2QVQyQzhYQXNHYWpaOUtiSXF0b0UzRVJnV0xGdEdia0NTOHZ1MFZaQ1ZGbTFsclZzanNDWWo4NThVcnA3TEtseDNHcl85SDU1c0VEcTRuS2VzSmNudC1fNzRrNXhCeklNZTBvZ1UwbHpTQQ?oc=5",
+     "date": "2026-12-20",
+     "time": "06:20",
+     "published_at": "2026-12-20T06:20:07+09:00"
+    },
+    {
+     "keyword": "트럼프",
+     "title": "미군 철수 거론한 트럼프...20년 전 미·중·북 비밀 외교 재연되나",
+     "source": "조선일보",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeVZSS0lrZHVKY0t0cElIdkNZcWJnXzdhVFZSTFZPU1pmeUhfLWJiVGhzQWV4elROZmk3amtHUjVDV1BsNFg3NnNUOFRTQnNqZnZoang3TXYxdTF0Q19lRDV5ZFE2alFsRVlzbnJKVE5UdkJ5OVNCdWdnTzNVVlVyQVBoYW84Y0JQbmxXWktINGFhdw?oc=5",
+     "date": "2026-12-20",
+     "time": "05:52",
+     "published_at": "2026-12-20T05:52:00+09:00"
     },
     {
      "keyword": "트럼프",
@@ -1072,24 +1189,6 @@
      "date": "2026-12-20",
      "time": "04:45",
      "published_at": "2026-12-20T04:45:27+09:00"
-    },
-    {
-     "keyword": "트럼프",
-     "title": "‘이재명 명예훼손’ 출국정지 모스 탄 질문에…트럼프 “무슨 말?”",
-     "source": "한겨레",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzRVlrR2FlX3VoYU02VXV4enRwMUVaNEUtNzJHZmV4Q1k5OU1hNmhyS0JUTXlYc3hTX29FTmUxZzZWOTFLUE15MzJpaksxM2NBYXhURGFsYzl1ZFdnZlpOVzJWZVRONm1NM05WbmlqZw?oc=5",
-     "date": "2026-12-20",
-     "time": "04:20",
-     "published_at": "2026-12-20T04:20:00+09:00"
-    },
-    {
-     "keyword": "트럼프",
-     "title": "우크라이나, 트럼프 대러 행보에 불신 고조…'항복 협상' 우려 확산",
-     "source": "글로벌이코노믹",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVVhadnVUQ3NDcURPQVhfWXFCbUN6SlYzSnRwY0p4b2tGZmJmZEh1RVQ5NEdRSnFZckswbVhFZmNCeHBPTUVMZVJMQ1NocFoxT2M4MUpXUG8tTnBLU3pha1g4OEdYQ1VSU21Xek83UF9PT3R6WDlsRVVsQnE2TDdHOUV3?oc=5",
-     "date": "2026-12-20",
-     "time": "03:12",
-     "published_at": "2026-12-20T03:12:33+09:00"
     },
     {
      "keyword": "트럼프",
@@ -1105,15 +1204,6 @@
      "title": "아르헨 대통령, G20서 트럼프와 회동 불발…사흘 더 머물렀지만 귀국",
      "source": "KBS 뉴스",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UeE1McTY4d3U2ck5HZ1NLeHQzLTY1VDVCa3JwQnBMeUZNajVlNmR5d2lqV2p0T1dPWFRWWk02akZURG1Na0YySnFHdld5RGdQRE41eTlLQjNOWXc?oc=5",
-     "date": "2026-12-20",
-     "time": "01:11",
-     "published_at": "2026-12-20T01:11:00+09:00"
-    },
-    {
-     "keyword": "트럼프",
-     "title": "핵잠·전작권 ‘속도’ 공감했지만, 트럼프, ‘무역적자’ 새 청구서 내밀었다",
-     "source": "한겨레",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rbmM5SE44Mkd0WHh1cGVHV0VRUklQREZxSTJPNmkxd1dka3B6eWhuMnNZT3Bzd3pBelh3U3ZHeWUzN3RJTFh4dEJrTkU0VUc1dkJMUThEZUlGLTk3OEhKWXdaVkV4MU1mUzNn?oc=5",
      "date": "2026-12-20",
      "time": "01:11",
      "published_at": "2026-12-20T01:11:00+09:00"
@@ -1180,99 +1270,9 @@
      "date": "2026-12-19",
      "time": "23:27",
      "published_at": "2026-12-19T23:27:00+09:00"
-    },
-    {
-     "keyword": "트럼프",
-     "title": "李, 트럼프에 ‘황금빛 드라이버’ 등 골프용품 선물",
-     "source": "조선일보",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUDFDeGRONFVYVXJHQTRJcExpdmhEeFk2b3IyREZwa01LUnhWV1BJX2tRTlpBQzV1SThaNnZzeUYxMFBtWjlZMVZaZ0lyZU12NGpVY055dWo3Y1I5OXNJdEFkMnA3NXVXdmZwejlteU03TC1jcjQzQjlPZWcyODdPM1VZbENkVGFNTnZ5bnNOZDE?oc=5",
-     "date": "2026-12-19",
-     "time": "23:16",
-     "published_at": "2026-12-19T23:16:00+09:00"
-    },
-    {
-     "keyword": "트럼프",
-     "title": "트럼프, 한미 정상회담서 무역적자·주한미군철수 카드 꺼내며 압박(종합)",
-     "source": "SPN 서울평양뉴스",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBMbVkyLUxFdTdzZ1RwZmFRV2ZaX2xvMlp0aUY1R2VMek8tTWY1UEQtTjFtak5hRm43Ym1PMU1FVC1JRGZqQ214M1UzdEd0ZUdSdzF0Um1WaDhZZ1hiYndzdjd5SGRSdlN2NVlV?oc=5",
-     "date": "2026-12-19",
-     "time": "22:42",
-     "published_at": "2026-12-19T22:42:54+09:00"
-    },
-    {
-     "keyword": "트럼프",
-     "title": "또 '주한미군 철수' 언급한 트럼프...과거와 다른 점은?",
-     "source": "YTN",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE82TFVYTHJ3WHRLNDNNQlRFekVESFJhd1BCaGZQY1ZGRnFYdUlmR1FCTHloOTRtanZqSkQxUUNCN3NvaDZQZW1sdldiX1NGcVliWmt3UDRLb1RqU3k2MGc?oc=5",
-     "date": "2026-12-19",
-     "time": "22:18",
-     "published_at": "2026-12-19T22:18:00+09:00"
-    },
-    {
-     "keyword": "트럼프",
-     "title": "회담 전부터 압박한 트럼프...\"안보 협의는 가속화\"",
-     "source": "YTN",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ZSjFwbTJWTDRsLUZHYUxDZURLM0Y4aUczZkt3dldPUmowNTZYOC1IdmFSbEIybm1SNm9IS1c0YVRWeERVZ1owTkpBYm1SNWN1MWllaDVZUFlUYV9GMnc?oc=5",
-     "date": "2026-12-19",
-     "time": "22:16",
-     "published_at": "2026-12-19T22:16:00+09:00"
-    },
-    {
-     "keyword": "트럼프",
-     "title": "트럼프 '주한미군 철수'에 외신 \"무역 협상카드\"…김정은 만날까?",
-     "source": "KBC광주방송",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95LTRZQzROSWtqZWI4YUlUZ1lmdm03eENzVnBSanlKV0VGc01pcDhNQ0ZHeWN0X3dCd1U4ZGtDWkZoTFhhd3g3UERxb0ZhVDgtM01FcWxwQktnZ1BFWXJFZw?oc=5",
-     "date": "2026-12-19",
-     "time": "21:46",
-     "published_at": "2026-12-19T21:46:21+09:00"
-    },
-    {
-     "keyword": "트럼프",
-     "title": "트럼프 “무역적자 해결 못하면 주한미군 철수”…이 대통령 “핵잠·원자력 논의 가속”",
-     "source": "KBS 뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtOTdaUEM3RElxNC1lNzF3WnNOaVd6MzJTQ0VndndZX204aEtqYjBvV0NrS2ZBZUZOWWpuc0xXVFhxTGt6SGpTMXIwUkhTdjNlUDhXZGNLN2dMY2s?oc=5",
-     "date": "2026-12-19",
-     "time": "21:32",
-     "published_at": "2026-12-19T21:32:00+09:00"
-    },
-    {
-     "keyword": "트럼프",
-     "title": "내년에 정말 만나나…트럼프 “김정은과 내년 회동 잡힐 듯”",
-     "source": "KBS 뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50NDY4cjctVFJvVFFJZHBRMTltNWg1WG93MHh5UDlxZGdfY2tSSVM0cDJoQllfOC1nTzVFUDBFeF9iUmRub04xQmdwVkVUVnVWV2lJVnFxajU1LUU?oc=5",
-     "date": "2026-12-19",
-     "time": "21:05",
-     "published_at": "2026-12-19T21:05:00+09:00"
-    },
-    {
-     "keyword": "트럼프",
-     "title": "트럼프, 주한미군 철수 거론하며 ‘적자 해소’ 압박",
-     "source": "KBS 뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LRVNNTkgyYTNhNlM0QkR3X212ZjB6ZURBSkxBWnVBQW9nU1F2MUJqZXhCVmh1NWVPQTFVSVhINUdQLVpkbFlBdlozMWJxOG5UWmk3MVY0eXdQdms?oc=5",
-     "date": "2026-12-19",
-     "time": "21:02",
-     "published_at": "2026-12-19T21:02:00+09:00"
-    },
-    {
-     "keyword": "트럼프",
-     "title": "트럼프 \"내년 김정은 만날 듯\"‥이 대통령에게 \"대화해 봤냐\"",
-     "source": "MBC 뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lTnVQM2JZX3NCdVRuQ3gySGdrRHMzckdKMlZBdFRWVDF6ekJ5UWJnS0x0OFdESGQxVWI5c1Z1Q3EzRjJrc0t5MkFNcjVJc1R3d0x1MVBieUJzdC1FcXpnOGtELXluVC1xWUFPOHYyNURCZ0lEdWstMjZB0gF6QVVfeXFMTURXeXlaUlczekg0bkRsSklyZDQyNzRxNnExb0JYeEdhU0QxVi11aktsTVZwSU80bklRVThBNk43dUtOWlA3bHg1TjN3S0ZtakJOZ3A2NmJ4UWxxTk4xV3laUGFfN2RpN0p4TlNHeHcycDVaVTFwendWTVE?oc=5",
-     "date": "2026-12-19",
-     "time": "20:06",
-     "published_at": "2026-12-19T20:06:11+09:00"
-    },
-    {
-     "keyword": "트럼프",
-     "title": "외신 “트럼프, 주한미군 철수 카드로 무역 압박”",
-     "source": "경북매일",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1lcUg1Y20xQ3M5eVJzd0l4c0M5UDhBVktjbk9YejVkWFRrZ1MxUjU1ZXM2NFJXVUMyN2hZNThpOTF2eHdUR1dUSWFmVGYzRkxNa0xnc0tCNHVOUQ?oc=5",
-     "date": "2026-12-19",
-     "time": "19:55",
-     "published_at": "2026-12-19T19:55:00+09:00"
     }
    ],
-   "fetched_at": "2026-12-20T05:26:32+09:00",
+   "fetched_at": "2026-12-20T08:17:13+09:00",
    "keyword": "트럼프",
    "id": "trace_trump"
   }
@@ -1281,6 +1281,24 @@
   {
    "query": "반도체 수출",
    "articles": [
+    {
+     "keyword": "반도체 수출",
+     "title": "대만 반도체 우회 수출 조사 착수…미국, 12개 기업·개인 무역 제한",
+     "source": "제민일보",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4Q0ZkSTJpa3c3WVozY20xUU9ISDN1Mk51Vnh1WEMzWVpVQ3dhRlk3dGI5UzI0TkY2NV81Q1NIbVZKQ0xMWHl5a0FsVGFqTVRncC1wR2VIeGsyakxscENTRXJOUy13RHc?oc=5",
+     "date": "2026-12-20",
+     "time": "06:39",
+     "published_at": "2026-12-20T06:39:13+09:00"
+    },
+    {
+     "keyword": "반도체 수출",
+     "title": "[2026결산/반도체] 사상 최대 실적 쓴 K-반도체… `HBM4·비메모리·인프라` 3色 승부수",
+     "source": "디지털데일리",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE51dEt4ZGFFVWVxQVV2Y2dNS1B6VHhiWFU0dmdTanhMejJsVVVrank5OVdtV2N2YTFhVmMybDhNay1sWmZkTmdOU3d3dGMwRkl1YWp2V1lTMVlkbTJZa3BlbEFyU0M?oc=5",
+     "date": "2026-12-20",
+     "time": "06:00",
+     "published_at": "2026-12-20T06:00:00+09:00"
+    },
     {
      "keyword": "반도체 수출",
      "title": "美, 중국 유출 AI 반도체 작동 차단 추진…GPU 사용까지 통제",
@@ -1301,30 +1319,12 @@
     },
     {
      "keyword": "반도체 수출",
-     "title": "삼성 1천330억弗·SK 440억弗…트럼프 무역적자 압박에 꺼낸 한국의 카드",
-     "source": "KB Think",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBOSU5Pd2tMTVB4N29uX0ZhV2tGdTJlZUJDNWd4TEwtV0NJNlVfQkJ5ZWdpbmZGdFd0RmdONDNMMDRwdUxBR0VGX1QySDc1bFhYcXVrbnJ5Y1diNjFmMVBIdWFlNlk2VGJjU2ctbWk2cmN0UQ?oc=5",
-     "date": "2026-12-19",
-     "time": "14:01",
-     "published_at": "2026-12-19T14:01:25+09:00"
-    },
-    {
-     "keyword": "반도체 수출",
      "title": "美 AI 인프라 투자에 빚 늘었다…韓 반도체 수출에도 변수",
      "source": "산업일보",
      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1xbk1hSDJVLUhrVFJEYnA2NERwMlBJdDVSWFRPTDZLRFRlVGRubkM4b3AzYndJRWFNMERSNXVRU0ZwOVJh?oc=5",
      "date": "2026-12-19",
      "time": "12:14",
      "published_at": "2026-12-19T12:14:41+09:00"
-    },
-    {
-     "keyword": "반도체 수출",
-     "title": "마이크론, 호실적에도 주가 6.2% 급락…중국 반도체 수요·수출 규제 우려 부각",
-     "source": "제민일보",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWSXl5cjd3Z3dMZW10bXJuOS14d0w5NFpsSjJKeDFDZ0J4TVRQUDl3MktzcllJTEtjUkFPTWJmVzkxNTk5SHJFS1lHbUQ3cDFjbzVnME05YmJ0dDkxeE9EeGprSXctdw?oc=5",
-     "date": "2026-12-19",
-     "time": "07:23",
-     "published_at": "2026-12-19T07:23:02+09:00"
     },
     {
      "keyword": "반도체 수출",
@@ -1337,24 +1337,24 @@
     },
     {
      "keyword": "반도체 수출",
+     "title": "\"中 희토류 보복 감당 못 한다\"…러트닉 증언, 美 반도체 통제 한계 드러내",
+     "source": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBaUVNaLThCRGZZR0ZOd0wwWVNIb1lRU1U1b2Rkajk5UGtlN1hYQlZ3SDRNZkdrRFhsNVZnb3BBdUlxQmZRTllrNXFQcHBQb3JBcHYxd2g5aWRVQUIzWmo5c9IBeEFVX3lxTE9WZkdhRVdSaGROejRUaUxnMmZhSUZsRjJwdnJVRmxiWk1NRkVJQzRfVVhFMFpXYXNGQ1ZpblVGUVFTVkNoRGlTWlZXdGtRM2szUno4cjNNMURCSUFXcVl2QWhSZl93UjlUVzBZU1h3SVJVVndqamQzRw?oc=5",
+     "date": "2026-12-18",
+     "time": "15:34",
+     "published_at": "2026-12-18T15:34:50+09:00"
+    },
+    {
+     "keyword": "반도체 수출",
      "title": "수출 1조달러 시대 연 반도체 투톱",
      "source": "매일경제",
      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1sa1hlV21GS3hIdmdmaEsxMkcwcEFXRzh1TllRXzljMnVRWTd2UFBJTEdjRWQ0Y19KSnptbmNNTV9ranBHcFNOSkthYUdRbFl4aWUycg?oc=5",
      "date": "2026-12-18",
      "time": "14:30",
      "published_at": "2026-12-18T14:30:29+09:00"
-    },
-    {
-     "keyword": "반도체 수출",
-     "title": "미 상원 위원회, 中 반도체 수출 문제에 엔비디아 이사진 압박 수위 높여",
-     "source": "IT조선",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50dHJXcWh5VFdCLWh6by13bWFIdU5XVk9vWHdrXzNsYU8wV09LMmd0MUp1VWJVYUo5cUQxOGtLamNQR01ZbDhHWU45ODZBS2hneUdVV2hUUUwxdTNWRlpjc0NQd0ZKRTRUOFJ1RDBHQm_SAXRBVV95cUxPYkNNLXNTUWNldEVhUWJqMlZHc1NKc2hsV1J4dExvOFpfUkd5QllvR091QXM3TUpRalptaHZNT1pxMjRtcDhFbjBXN0liQkZQbHY2SGNRVERHb0NJQTg5ZV9DSnhmTnFRb3NycV9rSTBmR3VMcA?oc=5",
-     "date": "2026-12-18",
-     "time": "10:32",
-     "published_at": "2026-12-18T10:32:07+09:00"
     }
    ],
-   "fetched_at": "2026-12-20T05:26:35+09:00",
+   "fetched_at": "2026-12-20T08:17:16+09:00",
    "tag": "반도체"
   },
   {
@@ -1362,30 +1362,57 @@
    "articles": [
     {
      "keyword": "코스피 외국인",
-     "title": "[마켓360] 외국인 코스피 11일째 매도…코스닥엔 매수",
-     "source": "https://www.newsphere.kr/",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aN3dvQ2Jaa3NTMUktSG5RWUFGVVJ0RDJ3OF8yRGtNYUF1ai1xcHljd3pWRmp1S0MwWG5vcmd3VHBGV0tmLTVzNFdRTWt2eXI1b3ZsSmJHbjdxUXhNNUY0bWFIOWc0YUV0?oc=5",
-     "date": "2026-12-19",
-     "time": "16:35",
-     "published_at": "2026-12-19T16:35:32+09:00"
+     "title": "11일간 외국인 11조원 팔았다…연말 수급 공백 우려",
+     "source": "조세일보",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pcl9mWC1UeW9kaUswYnM5c2dVRGNZTldVTVVNYmpoZ2k5aExrZ3BkMzVWbUlpcW1XWExRVE1fRnBfNkJPY1M0Wm5oRW5aM0pDZWFIRVdmV08tX2g2MGpR?oc=5",
+     "date": "2026-12-20",
+     "time": "07:00",
+     "published_at": "2026-12-20T07:00:10+09:00"
     },
     {
      "keyword": "코스피 외국인",
-     "title": "코스피 주간 1.7% 올라 5,150선…외국인 11거래일 연속 '팔자'",
-     "source": "공감신문",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GV3BqLUVUWjgwcVZ1Y2VFYVJqZ0tJNUg1RzZQdTRVMlp0amZaWEV4d1ZtdmVFQWEzbTRtaTJicVI1cTlhTDBaa19ISXN2TzJYUENUMm4zOG1VUUJGZkVyd2RUazBhelNC?oc=5",
-     "date": "2026-12-19",
-     "time": "15:32",
-     "published_at": "2026-12-19T15:32:31+09:00"
+     "title": "5150선 회복한 코스피…연말 ‘산타랠리’ 가능할까 [선데이 머니카페]",
+     "source": "서울경제",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wTW5EaHE4UEktM0pQbzJ1ZEMxTzlhNTF0YXBsS0djLUNxRWdPSlNNTmhoTE1wZkw4ZUJaRTQxblhXUVQwZWRpbFR2SVFEZHA1cmfSAVNBVV95cUxNTV93NFl4WXNjN3ZYZV84dDhOVklKbU44VzEwWTRkRkRhTmFDenFWbEVqNDdrMkx4cFc5QjNQaHBKa29VZkptNTc3UjJOSzZ6T2s5TQ?oc=5",
+     "date": "2026-12-20",
+     "time": "07:00",
+     "published_at": "2026-12-20T07:00:02+09:00"
     },
     {
      "keyword": "코스피 외국인",
-     "title": "외국인 11일째 '팔자'에도…코스피, 5150선 복구 [주간 증시]",
-     "source": "블루밍비트",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9pSlRHYVR0cmpjU3FySkd6OTVkek9oYTB2S05iU0pERGZRUnVNbWxhbmFLYVN6RlYtbkpzam1pUjBVMGg2YUJMWU9yVUFiX2pG?oc=5",
+     "title": "외국인 12조원 매도…코스피 산타랠리 분수령",
+     "source": "경북매일",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yRW1sU0lIbkZ4SVg3Zkp0cmk0TWQ4WUdZSUZjOU9BUGJwOURoZTN1dHZDZXk3eFR0bThsN1BSTk5kMXZtTkxLYWx1Sk9kRkFTM1dUMFFHTURmdw?oc=5",
+     "date": "2026-12-20",
+     "time": "06:17",
+     "published_at": "2026-12-20T06:17:00+09:00"
+    },
+    {
+     "keyword": "코스피 외국인",
+     "title": "외국인 언제 돌아올까…\"내년에도 수급 측면 최대 변수\"",
+     "source": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rb3gwczc4eDZUZTE4anFLaHNMTTNzTGR5QmNUeDM5Yk1ueXJiTlVhbjNrcmNFQ3VTZHZBcEFnVG9lMmJwOUZyUWdMSXpwXzFEMUZLZ2w3aTdqUFnSAWBBVV95cUxOSHVsaU13emtuS2dnRmgtWkRkUU9OQXduTkhzOG4tM0lGNUUzNkJFUU1rN3puckxpa2dYNmpoN25BUmM3NlUtRmlHaXpKekVCV1Fwb29WQUppa21BUzZkMVc?oc=5",
+     "date": "2026-12-20",
+     "time": "06:10",
+     "published_at": "2026-12-20T06:10:01+09:00"
+    },
+    {
+     "keyword": "코스피 외국인",
+     "title": "[마켓인사이트] 美증시 사흘째 상승…코스피, 산타랠리 가능할까",
+     "source": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qcW5WU2pza2V0YmtuakFsYVdPWHV6T0JrMkRKMGt5Z1BZRGY2NXdYT3NFOE16R3dMVk1EWjVfYkVDTW9YbEpPaUxaN2tpMVBydGVmRG5ITzhLRDDSAWBBVV95cUxNSzlocmZBMUNRUVRCUHlGTndFRUFHNkVKdW10MG1MOWJFSVFtSzY1Q2RQQ0xIZ2ZHekpNMmNZa1lhQTB0RDJJX29HYW1xb3p3OTZEeWZrV0x3OXl4MTZSNzA?oc=5",
+     "date": "2026-12-20",
+     "time": "06:00",
+     "published_at": "2026-12-20T06:00:02+09:00"
+    },
+    {
+     "keyword": "코스피 외국인",
+     "title": "코스피, 외국인 1.5조 ‘팔자’에 하락 전환…6,600선 거래",
+     "source": "KBS 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBFWVloejlGY3N5cnF0ZmVfaFpNUnJoVXVrWVZrYmtocFBBZlMtdmxCRmNScnNVS2FKX1picUVXZmZhTnZSaHVtTy1kcHU2b1BKNEFhemVQcElNTTNWQldKOFZWU0E?oc=5",
      "date": "2026-12-19",
-     "time": "11:02",
-     "published_at": "2026-12-19T11:02:15+09:00"
+     "time": "17:24",
+     "published_at": "2026-12-19T17:24:25+09:00"
     },
     {
      "keyword": "코스피 외국인",
@@ -1404,41 +1431,41 @@
      "date": "2026-12-18",
      "time": "17:25",
      "published_at": "2026-12-18T17:25:15+09:00"
-    },
-    {
-     "keyword": "코스피 외국인",
-     "title": "코스피, 외국인 11거래일째 매도에 하락…5,150선 방어",
-     "source": "산경투데이",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05eUF5QVJnbjduNVFSWGRBNVFWbjVfMnF0MDdacEJuSnFaWHpXOVlxR0FLVXc5aDVaUTZhTjVQTEVjVjVuX3lTdlpmWE81eWlFSXFHT0V1WFpqblJValloWWFCRjJyNjBobkVKZnZ5TDbSAXRBVV95cUxQdHlvdFVoWHZXWm5LZ0pjeEdreGkxM0FvR0hMMVpESGtJdjNJUDVQX0hORUNrZzUtVnlVZ3NxMkxHYTJYcHlseEM0Yms0VERpUmN6M21SRDhEVUVrOHVGRHBvZ20xMEszZElMWjBtNHk1ZEpSQw?oc=5",
-     "date": "2026-12-18",
-     "time": "17:14",
-     "published_at": "2026-12-18T17:14:05+09:00"
-    },
-    {
-     "keyword": "코스피 외국인",
-     "title": "코스피, 美 반도체 훈풍에도 하락 마감…외국인 11일 연속 ‘팔자’",
-     "source": "더나은미래",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9oa0J2bWN3dHYwNjhhM01YUFZ2MnNWdEZUVHJubEoydXpTWl91Rzgxb05qOE5WbEJpa2hhV3ZGRFh2aHJyTHNCZnJVSTJkQnBFVlE?oc=5",
-     "date": "2026-12-18",
-     "time": "16:59",
-     "published_at": "2026-12-18T16:59:00+09:00"
-    },
-    {
-     "keyword": "코스피 외국인",
-     "title": "코스피 등진 외국인, 11거래일 '팔자'… 하이닉스 자사주 매입도 종료",
-     "source": "한국일보",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zdGIzVWhBcDlOLUF3eGlrTDhHc2F1OW1ZNVdfX1pPblZTdTgwcXhZcXBqZ1QyWVI5c3FhWXpveGpxSGt2bkF1RTJfdXBFd1B0T3VFYTFuX2NseVBZZXVRczJ0Q2JaZzlFRVFDdHNB0gFzQVVfeXFMT3lMSmVXRndnZ1ZFYXhNUGxBVVdTNW5vbVVpZXpFQnBMY3pIODEzVnlfNVZlNVN6MmstOVp6bVBxM2NiQV9NR3FMZ2hDR1RFS3ZNUEZTQzJjeUhjUXBYQ2hJRXVYTnJCYnhuUFBveGItbno2Zw?oc=5",
-     "date": "2026-12-18",
-     "time": "16:58",
-     "published_at": "2026-12-18T16:58:00+09:00"
     }
    ],
-   "fetched_at": "2026-12-20T05:26:38+09:00",
+   "fetched_at": "2026-12-20T08:17:19+09:00",
    "tag": "국내증시"
   },
   {
    "query": "AI 데이터센터 투자",
    "articles": [
+    {
+     "keyword": "AI 데이터센터 투자",
+     "title": "글로벌 반도체부터 AI 데이터센터까지…ETF 8종목 출격",
+     "source": "데일리안",
+     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOYzBLX0U1ZWpONkNoOGJSb1E3TlB4RXJyTGVtUXlCcVlZQ25xWlVNZFgzRlpFODk5cEVmTFRidHVPc1FVb25ObWVJcTdfb2FwYU9wUlhYU3ZkRjhXbmNjYW1aQ2pQV3ctdE95ckpzeUl3YW5MYkhXVTktOHdDVFhKMGJTbThHQ3ItanY1X041Z0NJa1BNcUs1bWtmSGpQUFlXWDJoTnJtaTNJRF9wc2V6TnhsS0QyOXhCVHh6c1dySUo4cVpJa1VJdy1waVEwRjRDRTl4S01UQi1NQ1c5Qi1EMXBhcUxaNHlxNF9VQkZ0SHlueTZPZlRkNEN6clowWi0xWUJJ?oc=5",
+     "date": "2026-12-20",
+     "time": "08:00",
+     "published_at": "2026-12-20T08:00:00+09:00"
+    },
+    {
+     "keyword": "AI 데이터센터 투자",
+     "title": "엔비디아, 2027년 성장 제동 걸리나…AI 데이터센터 투자 전망 40% 급감",
+     "source": "제민일보",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaeWM1emVoeG11a0tTeEgxM2tZcG5OQXZ2UVQ0YTZTNlRTTTFtUDFBamlwaHhyVjZDVmU5TG1pWTNSakJxM1ZmZHU4aS1xNlRMSm41eXFpRkdZNWtpZktIQzJ1TTZfRkU?oc=5",
+     "date": "2026-12-20",
+     "time": "07:06",
+     "published_at": "2026-12-20T07:06:23+09:00"
+    },
+    {
+     "keyword": "AI 데이터센터 투자",
+     "title": "[AI 대격변 2026] 미·중 AI 추격전 가열…인프라 투자 ‘올인’",
+     "source": "IT조선",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PZFk2N2VDQjMteXNfMExpdE5rTWVyT3Z5eFZRNnl1U0UxTHQwT0hpTkRnZXNMclY5UUFzb3dnaVdKVWhUVzlIdWZOMzRqNk9BRmxPblNOSXFJOXJGTmZTM1pFcnFHQ3NiV0RpazZkQkHSAXRBVV95cUxQSF9jN0c5eHR3aC1pSVFybU9QekRVUV9SV3dTVmZzRnNFV3pmX284MXRoLUNtLUFuVEFValpoVmV4TF95THhONHhqZEJrRDB0M05vZjVMd2R5RXhGTTFTQXNUcHh2TmhTd0VOak9WZjdxZjZGLQ?oc=5",
+     "date": "2026-12-20",
+     "time": "06:00",
+     "published_at": "2026-12-20T06:00:00+09:00"
+    },
     {
      "keyword": "AI 데이터센터 투자",
      "title": "현대차그룹, 새만금 AI 데이터센터에 10조 투자…내년 3월 착공",
@@ -1483,36 +1510,9 @@
      "date": "2026-12-19",
      "time": "20:52",
      "published_at": "2026-12-19T20:52:06+09:00"
-    },
-    {
-     "keyword": "AI 데이터센터 투자",
-     "title": "현대차그룹 새만금 AI 데이터센터 내년 3월 착공",
-     "source": "국토교통신문",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQMWxqWnNQaUdzRVFhcnZneGcteHQtaDNRRThTdkRXdUM2OEJPOFN6Xy1yNzJvSUl2cmpUOWZwZjFCZTVyc0NfcHBNZ203REwzNmVGVnBDdnQ2MUFUS1g4X18xaXM0WjA?oc=5",
-     "date": "2026-12-19",
-     "time": "18:17",
-     "published_at": "2026-12-19T18:17:19+09:00"
-    },
-    {
-     "keyword": "AI 데이터센터 투자",
-     "title": "현대차, 피지컬AI 역대급 투자…GPU 5만장으로 로봇·자율차 학습",
-     "source": "매일경제",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnbWl3QWh2LUNlWVZpMnNoeWZuYUZhRktwZUJTVmxQdjNMZ1hhMU1fckZFZXNqMS1PMDBmMlFTLTRaZElFdXBCcExkVlN6em5FTmhEWUp3?oc=5",
-     "date": "2026-12-19",
-     "time": "17:55",
-     "published_at": "2026-12-19T17:55:51+09:00"
-    },
-    {
-     "keyword": "AI 데이터센터 투자",
-     "title": "기름과 전기가 곧 경쟁력…GS그룹이 AI 데이터센터에 뛰어든 이유",
-     "source": "디지털데일리",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB5aGZqOGdqNUE3VjhHRms4VWJNajhNTE4tcGxQZDN3eWRCR3NJWnc2Z3RuYnBTMnFGdzVYYnlrWGNGdG5sRHhvdnFvVEw0dnFtUEZDanFMZlExTUI4eGVQVEZtV00?oc=5",
-     "date": "2026-12-19",
-     "time": "14:00",
-     "published_at": "2026-12-19T14:00:00+09:00"
     }
    ],
-   "fetched_at": "2026-12-20T05:26:41+09:00",
+   "fetched_at": "2026-12-20T08:17:22+09:00",
    "tag": "AI"
   }
  ],
@@ -1898,7 +1898,7 @@
      "published_at": "2026-12-16T14:27:00+09:00"
     }
    ],
-   "fetched_at": "2026-12-19T03:50:09+09:00",
+   "fetched_at": "2026-12-20T08:17:25+09:00",
    "code": "035420"
   },
   "042700": {
@@ -2234,10 +2234,10 @@
      "keyword": "테슬라 실적",
      "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
      "source": "다나와 자동차",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NMXNZS0NDT1RVaDR5RWtqclJxMGp2ZmlSOGlMRG1DX1pEN1JkWVNQMUpEc0NpYkZteVBZNzdpTWRsMkM2cWNYcE45eTFUZnFWT3MxbEptS1d5cXZxbUE?oc=5",
-     "date": "2026-12-18",
-     "time": "05:25",
-     "published_at": "2026-12-18T05:25:25+09:00"
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcTVRN0VKanVUSlJ0bXJJd0RYaGpqNWZvdVN6NFZhVlFLRjJKX0JFMmR2UWx2czVQR2NiSkI4Xzc0MFNheWZERzNuNnY0Q01WM29DaHExMWZNZEJhTm5aVXNGWk9IZWxTM0RBNlRTZDFKWlBFSFNaY2prZTNuSmwzWEdyTGVtQWpRM3lpcEVYa1FWN3Nlb2dSSy1n?oc=5",
+     "date": "2026-12-19",
+     "time": "14:01",
+     "published_at": "2026-12-19T14:01:48+09:00"
     },
     {
      "keyword": "테슬라 실적",
@@ -2250,6 +2250,15 @@
     },
     {
      "keyword": "테슬라 실적",
+     "title": "\"머스크도 시장은 못이겨\"…테슬라 합병 무산은 주식 교환 리스크 탓",
+     "source": "머니투데이",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83bVRnS1g4UnMxYWdfMGxobnRTMG5wWkJKVl9kUjB6UU5KYnloMTBYMkRMSzBwMWNKY1R3SmFmY0tpaWtCTGluSDRpaHhOS3pndnZwWUFEeHZrQ3dlc0s3eEF0MV90bTRD0gFuQVVfeXFMUE5DVTRJUzZlc0FYcWVSRlZ0OW5XZDU0MXRxWjdBVEM3bVVNN0cySFRxLWxKWGE0bnRTYmphX1c5dUlqUmVVOG45NzEtNllMRktTbk5SSXNyaFJtOXAwWUtRd0hEMGZza3N0d2p0NkE?oc=5",
+     "date": "2026-12-08",
+     "time": "17:00",
+     "published_at": "2026-12-08T17:00:00+09:00"
+    },
+    {
+     "keyword": "테슬라 실적",
      "title": "테슬라·스페이스X 합병 무산…가치평가 이견에 협상 종료",
      "source": "자본시장뉴스",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ZU28zYWdUNHJ2ME9DclRFaERFT2xuV1c5Q2h2Tm5Yc1lxMHh5YXRPWmhZOE9IaENoT252QTJMR1ZXdnNRZmxNeVhTSzhfcjVfYVpkNXhuU05ZSy0xSFgyX01lbGJranM?oc=5",
@@ -2259,15 +2268,15 @@
     },
     {
      "keyword": "테슬라 실적",
-     "title": "\"머스크도 시장은 못이겨\"…테슬라 합병 무산은 주식 교환 리스크 탓",
-     "source": "머니투데이",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83bVRnS1g4UnMxYWdfMGxobnRTMG5wWkJKVl9kUjB6UU5KYnloMTBYMkRMSzBwMWNKY1R3SmFmY0tpaWtCTGluSDRpaHhOS3pndnZwWUFEeHZrQ3dlc0s3eEF0MV90bTRD0gFuQVVfeXFMUE5DVTRJUzZlc0FYcWVSRlZ0OW5XZDU0MXRxWjdBVEM3bVVNN0cySFRxLWxKWGE0bnRTYmphX1c5dUlqUmVVOG45NzEtNllMRktTbk5SSXNyaFJtOXAwWUtRd0hEMGZza3N0d2p0NkE?oc=5",
-     "date": "2026-12-08",
-     "time": "14:18",
-     "published_at": "2026-12-08T14:18:58+09:00"
+     "title": "머스크 3.4조달러 합병…테슬라 주주 웃돈 20% 관건",
+     "source": "자본시장뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5uUjB1a19KZHRxM0hJYWYydy1sV1FHbW91UkViZzYwYzdDSll3VE9aV0FWdlF4UmQ4UEtOZGVXSURmZUl5VHU4QkozSG1lcDk3WFBrNHdiRUNrcUZKTHl2aTE3OEZmUzg?oc=5",
+     "date": "2026-12-01",
+     "time": "17:00",
+     "published_at": "2026-12-01T17:00:00+09:00"
     }
    ],
-   "fetched_at": "2026-12-18T23:07:44+09:00",
+   "fetched_at": "2026-12-20T08:17:28+09:00",
    "code": "TSLA"
   },
   "AAPL": {
@@ -3069,96 +3078,96 @@
    "articles": [
     {
      "keyword": "금리",
-     "title": "\"오늘 강행되면 내일은 금리\"...한은·정부, 지방이전 충돌",
-     "source": "YTN",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBIR3BNOE1VLXhnWVZpWG4zMEJ2aHViY25udlVJdFhxSm12dXBwa1licmZYN2t1S3FQZ3dxZjlSTUNRekVNcDQ0NWlPTEpsZlFZd1RrQ18tcGp4ckY4bXc?oc=5",
-     "date": "2026-12-18",
-     "time": "22:13",
-     "published_at": "2026-12-18T22:13:00+09:00"
-    },
-    {
-     "keyword": "금리",
-     "title": "佛중앙은행 총재 \"ECB 정책금리, 금리인상에도 여전히 매우 완만한 수준\"",
-     "source": "KB Think",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE03aHowVlRfN2ZKV2tUczRBMlh6YlI4SVU5OXFIUHE1eTdIUEd3Sy0ycm5odzlhOExUQ1VOQXhhX01iZGJQY2UyT1AyWm1rZm8tdjJ0Y2Q3eVo3M0V4OTZDdk0td1FFcWduaTNBeW1WaXVJZw?oc=5",
-     "date": "2026-12-18",
-     "time": "22:00",
-     "published_at": "2026-12-18T22:00:26+09:00"
-    },
-    {
-     "keyword": "금리",
-     "title": "비둘기파·매파·ECB…BCA가 짚은 유럽 금리 전망의 엇갈림",
-     "source": "Investing.com 한국어",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SZVpLeGVuQ1RwcU01ZXNvWGZoc3kxUkhOOWVBd1UzdzA1T2QwbWQ3ZXd1ZjUxWFNWLVNlNXBpOVpydXRZVU11SGdJNy1XaW03Y0VRVGFJUXRVWmhUMjFaVTZNOXhMZ2kydVE?oc=5",
-     "date": "2026-12-18",
-     "time": "21:43",
-     "published_at": "2026-12-18T21:43:00+09:00"
-    },
-    {
-     "keyword": "금리",
-     "title": "러, 기준금리 14%로 3회 연속 동결…\"물가 상승 압력 커져\"",
+     "title": "금리 인상 충격 9개월 뒤 최대…내년 봄이 두렵다[고금리 경고등]③",
      "source": "뉴스1",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5mYVJSdmstc1gwVHpvbDZweDBiWHlsWUlWNHRGemJNaWw4MnZwenV4MDhwbjRtODlJRmk5ZmhnU3V2VEN2aWd2ekYzblFwaFNVUTV3?oc=5",
-     "date": "2026-12-18",
-     "time": "21:22",
-     "published_at": "2026-12-18T21:22:27+09:00"
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9FNzVrTHJNNFZaaldQZFhFZ3NBSUlybk4tVVc3bHZkb2ZiWGxNdkZEeGN0MlBlNUphM21yNkYxTHRiaG5xNEJkOENHT1FGQ2tTVDkxcnk4S0hNM0hHNUJkaWZ3?oc=5",
+     "date": "2026-12-20",
+     "time": "07:33",
+     "published_at": "2026-12-20T07:33:17+09:00"
     },
     {
      "keyword": "금리",
-     "title": "예적금 금리 0.15%p 인상 속 10만 원으로 13만~15만 원 챙기는 세테크 BEST 4｜환급률 비교·마감일 팁",
-     "source": "고향사랑기부제 위기브",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jVnREV0c5WmNwTXluTHJZbTRXWVJ2dmc4YlVjQTVya0tRbVc2clFNZGpQOTBmRzdJeFlBLTFPRTUwY0NFbXQ2N0Rva1NRazNRdnhOeXNn?oc=5",
-     "date": "2026-12-18",
-     "time": "20:33",
-     "published_at": "2026-12-18T20:33:08+09:00"
+     "title": "12개월 최고 연 4.25%…OK저축은행 'OK e-안심앱플러스정기예금6 (변동금리)'[이주의 저축은행 예금금리-12월 3주]",
+     "source": "한국금융신문",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE55cy1qeVBLUzJ5dV9VS09CblU1djk0SlRmajlBTUotamt3b3U4c1BnWldXSlZIQUEyaF9rOWNORkN0YUFCWC1CWXlNd0xRNEwwMDVVdjBmNUJ2eU5vNVpMLVVwZXZCSEFGSDF4RXVOMEZ3U0tuWG5vQ283RWg?oc=5",
+     "date": "2026-12-20",
+     "time": "06:00",
+     "published_at": "2026-12-20T06:00:00+09:00"
     },
     {
      "keyword": "금리",
-     "title": "일본은 금리 올리고, 외국인은 짐 싸고 [12/18 G프터눈]｜Global Money Club",
-     "source": "중앙일보",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE02cDJqeXp0VERXdzJJYmRxZVVOTng4MGxtTC1XdmsxaHgtNnpQRHhvaHF4N19jR25RSGx0eVdSTFhFczVDTE1CVjgyck0tRGtOSDRoenNNSzNiZlk?oc=5",
-     "date": "2026-12-18",
-     "time": "20:13",
-     "published_at": "2026-12-18T20:13:10+09:00"
+     "title": "日, 31년 만에 최고금리…엔화 반등 신호탄 될까",
+     "source": "www.dt.co.kr",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9hRHBta0dXa1JDMTNQcFNSOEdUbk0zY20zLTBseWlKUkR5QUhiSk5DeUtXUm1vc1NHbW1EZ1dabkJBLWxONWhuLVYzVm0xdw?oc=5",
+     "date": "2026-12-20",
+     "time": "05:41",
+     "published_at": "2026-12-20T05:41:00+09:00"
     },
     {
      "keyword": "금리",
-     "title": "일본은행, 정책금리 1.5%로 인상",
-     "source": "NHKニュース",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UTlZ4a0xFWXZjOUtUanY1R285aFN2bFdzYXJDMXVjZmhud1Z6YzhhVUJpNGlvbjlVSlppUThqY0hEaUU2d1E1MEhxYmlDWmZGbHEtU3RXZ0xpS1dqeGdtVUIwUENzckE?oc=5",
-     "date": "2026-12-18",
-     "time": "19:57",
-     "published_at": "2026-12-18T19:57:18+09:00"
+     "title": "윌리엄스 뉴욕 연은 총재 “AI수요-물가압력, 추가 금리인상 필요할 수도”",
+     "source": "아세안익스프레스",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1jdDI3QkxyRXlnaVIyYVYyWGhkM2xqaEFkN1lUUkIyOEpVRzd3aFZXVkI0emNUdk5aUGc4Q2NlOThiZVhvai11aTFBYndJQlFUclNfd0Y0NWJ3a1lLNXZ4bnJNQjZzZksw?oc=5",
+     "date": "2026-12-20",
+     "time": "05:02",
+     "published_at": "2026-12-20T05:02:49+09:00"
     },
     {
      "keyword": "금리",
-     "title": "[코인 시황] 日 금리 31년래 최고…글로벌 긴축에 비트코인 반등 제한",
-     "source": "뉴스핌",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16bFRlNS1DbU9fUHJ0d0hCMHdWcUVxbG1uX1g0RTk3NmtRQkpVaFZ4SXhZOUdnQjVxS2FHMTdEckJLTGRUQm1iOXQ2S2tEUDl5MTU4WllIX0pfNFpl?oc=5",
-     "date": "2026-12-18",
-     "time": "19:49",
-     "published_at": "2026-12-18T19:49:00+09:00"
+     "title": "올해 2% 뛴 전세대출 금리 더 오른다…5억 차주 월 이자 80만원 증가",
+     "source": "글로벌이코노믹",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbkh5VEZRVzlFMWowRFRpVWFZWXpnLXpTdEpMTU9pZDFnMkVhUTlMaDFBd1F4NU15Q2RUYXJRaU5QcmpmMEtZR0dqRm85M3R6bl9vdm1MUlliYkRFdXhfQk1iVlJPV0RBZjFTQWVZS19Sb3MzQjdYNERBVW1FZGFTZXZqODQ?oc=5",
+     "date": "2026-12-20",
+     "time": "05:00",
+     "published_at": "2026-12-20T05:00:00+09:00"
     },
     {
      "keyword": "금리",
-     "title": "BOJ 총재 \"금리 인상 기조 유지…환율, 과거보다 물가에 더 큰 영향\"(상보)",
-     "source": "연합인포맥스",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1aklFc3A1Mmt1Z3ZBMzd6dDZVbkVfY2FpVEpDRVpXWmpjM2FjdkhxTVdPN1cwekRKMHp4MTRCZ2RvR0JjMGxYV0pBS0VEaEUtRnhuT0NGbFFnd2xFS2FUTGZHOFljcmlPRE14YWM4X2U?oc=5",
-     "date": "2026-12-18",
-     "time": "19:02",
-     "published_at": "2026-12-18T19:02:42+09:00"
+     "title": "금리 상승, 주식 위협 못 해…역사 데이터는 주식 우위",
+     "source": "조선일보",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZk9lTk5wanMzYXdIRkFXa1p4bmxKMkJMU0UwVjdBdWQzS09QYU9Ob3pBMGpXdDRwRWpDUVpya0N1bUx4cC1yTzZOR19WSlhUeUlrMnhaNHZsZDFIQWx1ckZPSUVFVlBuNGdBQ2FaVDhIYlIyelR6eWV6OWhPV01vWVo2OFpOZw?oc=5",
+     "date": "2026-12-20",
+     "time": "03:00",
+     "published_at": "2026-12-20T03:00:00+09:00"
     },
     {
      "keyword": "금리",
-     "title": "[채권-마감] 금리 상승…美 국채 금리 급등·外人 대거 매도",
-     "source": "연합인포맥스",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5hZFItXzRsRnNzdmIxU1dERWlaMWVodzRkb0dCOC1UOTVWdGlBVG5UX2tROGhlQjM4M3RYUzJ5WmR2TldTYVYyN3dqN1NHd3d2UDAwS2hQdDdTZm9xcHczeHhPcnU3Zlgxajlaems1SWI?oc=5",
-     "date": "2026-12-18",
-     "time": "18:57",
-     "published_at": "2026-12-18T18:57:56+09:00"
+     "title": "“고정할 걸 그랬나”…변동금리 차주 ‘이자 부담’ 직격타",
+     "source": "에너지경제신문",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IRUg2eUIxOXpNc0NGT3pHMHJIdl9rMXMzTm9TbzNkeGM4TFRHblpGV0pGVmFSVHd4bE9pVkp5SnJHb2tlY2dqOUZ2aDJlcWlyM3FiMVhxTGZvX2M?oc=5",
+     "date": "2026-12-19",
+     "time": "19:58",
+     "published_at": "2026-12-19T19:58:56+09:00"
+    },
+    {
+     "keyword": "금리",
+     "title": "“금리 인상은 바보짓”이라던 다카이치 4차례나 인상",
+     "source": "세상을 바꾸는 시민언론 민들레",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRVlo4M1FvMkpjWk1wMC14N0JRaFdFOGhHZ1VSMGZPb25lQmNiQjgxRkVxQ2o3VDFsU3RQOUxMeG1yU0NDY1NlQXVJaFFhemJka1l5RElKN29kcjlrNlNtTkR5SDNvS2llcEhacA?oc=5",
+     "date": "2026-12-19",
+     "time": "17:45",
+     "published_at": "2026-12-19T17:45:00+09:00"
+    },
+    {
+     "keyword": "금리",
+     "title": "일본은행 기준금리 1.50%로 인상… 31년 만의 최고치, 엔화는 161엔대",
+     "source": "이로운넷",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBfbnhEZ2xsbUhTdTdtRHc1bjVYMlBNWHpQajFoV3ZJLTZab1JQQ2xUYjNBUUhvTzd6OGJZS05jY2hBMWo0U0EyTURfcEJVNUtOdklDVjR2MmREa0pKbnlCY1ItQ3daUQ?oc=5",
+     "date": "2026-12-19",
+     "time": "13:17",
+     "published_at": "2026-12-19T13:17:00+09:00"
+    },
+    {
+     "keyword": "금리",
+     "title": "“금리만 결정하는 줄 알았는데요”…한은, 사상 초유 파업 돌입하면 무슨 일이 일어날까? [Deep Spot]",
+     "source": "헤럴드경제",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GYmNxanZuRW56T20xdGFYNXpPck1RYUhhQWRheUhiTWFMZklUSE1TclRBdVZpMzMtLXF0V2dTTWhPdVE3NFA4Zzdta3VSQXdtYkF0R1p3?oc=5",
+     "date": "2026-12-19",
+     "time": "13:02",
+     "published_at": "2026-12-19T13:02:13+09:00"
     }
    ],
-   "fetched_at": "2026-12-18T23:07:47+09:00",
+   "fetched_at": "2026-12-20T08:17:31+09:00",
    "keyword": "금리"
   },
   "환율": {
@@ -4136,96 +4145,96 @@
    "articles": [
     {
      "keyword": "코스피",
-     "title": "코스피, 보합권 등락하다 0.06%↓…사흘만에 하락 마감(종합)",
-     "source": "연합뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6Mml2ZmNobWRJT3BDZUVDcGNGa1FDOFVUVEVLRHg0VnlNOFpjVFc5N0RTem0yaXVyQXlNZW03RWFHdnhVT0ttdnB2Um4tZzd5WTJjQ3cwbFdiUGc?oc=5",
-     "date": "2026-12-18",
-     "time": "16:09",
-     "published_at": "2026-12-18T16:09:40+09:00"
+     "title": "코스피 5000선 위협, ‘마이크론 쇼크’보다 먼저 왔다… 진짜 방아쇠는 통화정책",
+     "source": "글로벌이코노믹",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb0hEMnJlel9BUkpuZUFVZTV5T3o2MXBYa1VhT3dLNkNiSzJ2cEZEbC1raktIWFVYUFBFUF9Xcm1IWjZTQXVtaS1NUmQyZUc4TzJnMDJqemRzTU5wcVp2Q09FVERXMmsxYi1rcS1yWVJMRmhJME5mcDJvdDRiRld5aFVn?oc=5",
+     "date": "2026-12-20",
+     "time": "07:41",
+     "published_at": "2026-12-20T07:41:05+09:00"
     },
     {
      "keyword": "코스피",
-     "title": "삼바 시총 7조 늘어도 못 담은 코스피…19년 만에 산식 바꾼다",
-     "source": "연합인포맥스",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBMSEZDMmttY3c3Nm1LNFhJTkN3VXRMVTlIYmpTUUN6a3YwMnByWGpmUXlsY1dNSDFwQW5yT09PSkoydUxxY0lTb0habGc1cnhuN3ZLWWluY3VUbndaelpJMTVoQ1YwWk44VmVRQzk4RlA?oc=5",
-     "date": "2026-12-18",
-     "time": "16:08",
-     "published_at": "2026-12-18T16:08:32+09:00"
-    },
-    {
-     "keyword": "코스피",
-     "title": "미 증시 반등에도 힘 못받은 코스피…마이크론 '셀 온'에 상승 탄력 꺾였다",
+     "title": "'산타랠리' 시동 거는 코스피…증권가 \"5800선 간다\" [주간전망]",
      "source": "한국경제",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rV1NSUnBkVWZ0N2JtZk00d3ZWRk0ySFRUbUZUV3pSVUpHS0xXeE5Sdy1pOERoTXRfVVBHbmJhZXdZeWRHRkVQS3l0dVFGTi15andMZkVnWWY5UQ?oc=5",
-     "date": "2026-12-18",
-     "time": "16:03",
-     "published_at": "2026-12-18T16:03:55+09:00"
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wMmN1a0owUEJLX1o2Rm9jSEw1RG1rdnoxanBYOTRVWXIyU2V3a3ZXVFZOLWttazNoZ1doX0lLZWJFaTRBMlBvTXIyeFVlbnR3cVh2T1R0RHM1QQ?oc=5",
+     "date": "2026-12-20",
+     "time": "07:26",
+     "published_at": "2026-12-20T07:26:07+09:00"
     },
     {
      "keyword": "코스피",
-     "title": "코스피 미 증시 훈풍에도 5150선 약보합 마감…외국인 11거래일 연속 순매도",
-     "source": "전자신문",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1sR3JJclJjRHhZSDEtVTFqb1JIbVhraXctRjBBUkNhZ1FpNTFJcXQzVGpoOUdZWlZCSzhQZnp6Uldsc2phRjNGZ0o4TlV6dw?oc=5",
-     "date": "2026-12-18",
-     "time": "16:00",
-     "published_at": "2026-12-18T16:00:36+09:00"
+     "title": "코스피 ‘산타랠리’ 분수령",
+     "source": "경북매일",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Oa1FabWRzY014N294bzFyTFhfWHJUdkV1dmx6eW05aEY0bUhMWGQySzFqSDNDVmx1V3oxU25kN1FNaXlTUTVQSk9YSDNNVmJxdEN3VnktVFhOQQ?oc=5",
+     "date": "2026-12-20",
+     "time": "07:13",
+     "published_at": "2026-12-20T07:13:00+09:00"
     },
     {
      "keyword": "코스피",
-     "title": "코스피, 사흘 만에 소폭 하락…5,150선 마감",
-     "source": "BBS불교방송",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RRXhFOEsyQ1dFNVl6a2lNX19VVHBQZ05ubFVJcVN3MnpsLVRMRk0zR3ZrampnVDNmQWRHUzM2dnBNeWRraWduaWpFUV9SWGdlTHVSLUM0WW9INlZ0WGFaZW42WTRSN29weWFN?oc=5",
-     "date": "2026-12-18",
-     "time": "15:55",
-     "published_at": "2026-12-18T15:55:56+09:00"
+     "title": "5150선 회복한 코스피…연말 ‘산타랠리’ 가능할까 [선데이 머니카페]",
+     "source": "서울경제",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wTW5EaHE4UEktM0pQbzJ1ZEMxTzlhNTF0YXBsS0djLUNxRWdPSlNNTmhoTE1wZkw4ZUJaRTQxblhXUVQwZWRpbFR2SVFEZHA1cmfSAVNBVV95cUxNTV93NFl4WXNjN3ZYZV84dDhOVklKbU44VzEwWTRkRkRhTmFDenFWbEVqNDdrMkx4cFc5QjNQaHBKa29VZkptNTc3UjJOSzZ6T2s5TQ?oc=5",
+     "date": "2026-12-20",
+     "time": "07:00",
+     "published_at": "2026-12-20T07:00:02+09:00"
     },
     {
      "keyword": "코스피",
-     "title": "[증시-마감] 美 증시훈풍에도 갈피 못잡은 코스피…사흘만에 소폭 하락",
-     "source": "연합인포맥스",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52S01OclBEWVNndW9JWEc3alJ3TmExQmpwZi1nS0JfREhCelNvRHNqa0pnb1p0TS0tYVBYakp5Nk5JQmtOOXRzTFgyc0sxbjFRYXRBaHZ1Z00wVHpBcjd2UElmQVcxeE00YjV6dHFxaHQ?oc=5",
-     "date": "2026-12-18",
-     "time": "15:55",
-     "published_at": "2026-12-18T15:55:30+09:00"
+     "title": "자사주 매입 한도 완화 한달…코스피 상장사 5곳 활용에 그쳐",
+     "source": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yYXR5WEZKRE9RTG1Rem1jVjF1cl9zMXZjV09VNWM2QktvNS1UZDhDQVRQWWx4UFl2QzRkTEh0c3RCOEJoZjhJRVZnNy1hNFlOR0xjRzRJaVNTYnfSAWBBVV95cUxOb2QxaHdWRzBwNzJ0b18ybzlWcEZuT2VFNjNURnJQN1lMeWlxTTJGc3A3b0ZhNFFvUnFpaDhVa0tyQ2daY2s0MExjR0dWTTVNcEdSMVh4REhXMm02N2ZtWEE?oc=5",
+     "date": "2026-12-20",
+     "time": "06:40",
+     "published_at": "2026-12-20T06:40:00+09:00"
     },
     {
      "keyword": "코스피",
-     "title": "美 반도체 훈풍에도 외인 이탈…코스피 약보합 마감",
-     "source": "머니투데이",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzQ3lfMEd5WFRSUU93bUdNMEdMUkI5SGJnTVVLenY2MkdRZnRoeGtselFpcEtEREY5bnptYWFXRlZuanl6dWR0TlJXTXU0eDNYdDk4cmRtMTZCSXFUR0xma01CZVpPSlpa0gFuQVVfeXFMTTFZWTE1bm91UDhEZERVeHQzcm9ad2czbTZpUlNMNV9iQ2U3amdHLWdkVXd4YlVHSl9ROVREalp2VTNsakowcUtOUVltQkpPdjlFQ0FLeWZMR2N4UnZNcURUTEZxd0JVY0x6RVBZRkE?oc=5",
-     "date": "2026-12-18",
-     "time": "15:55",
-     "published_at": "2026-12-18T15:55:29+09:00"
+     "title": "외국인 12조원 매도…코스피 산타랠리 분수령",
+     "source": "경북매일",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yRW1sU0lIbkZ4SVg3Zkp0cmk0TWQ4WUdZSUZjOU9BUGJwOURoZTN1dHZDZXk3eFR0bThsN1BSTk5kMXZtTkxLYWx1Sk9kRkFTM1dUMFFHTURmdw?oc=5",
+     "date": "2026-12-20",
+     "time": "06:17",
+     "published_at": "2026-12-20T06:17:00+09:00"
     },
     {
      "keyword": "코스피",
-     "title": "외인 11거래일째 ‘팔자’…코스피, 5200선 터치 후 하락 마감",
-     "source": "강원도민일보",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YbVVtUXpxQmxXSi1UUU5hTlUzT1BqTTFfT0RxMXktU3RzcjU5VFJZTWRyaWJ2NVpuSkNSVmtkOUplaE5scnpKS3JiYnI3bFB0S01SdGdFblRNZDV3Y1VvNHdudTFRb2M?oc=5",
-     "date": "2026-12-18",
-     "time": "15:54",
-     "published_at": "2026-12-18T15:54:51+09:00"
+     "title": "[주간증시전망] 코스피 5천선 지킬까… AI 불안 속 반등 모색",
+     "source": "IT조선",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6SEZoejNPSkxLNGJWcVl2WEFUaW1hSl95eHVfQ1c3N2N2c21fOEZqUlhHQ1htYnhMNDdpLXlDUkdrbTRaWl84Y1dDaTEtaWpNTHVMRExOWG84VDBHRmFEX3l6a0U0U0VwNVNPd21HNnXSAXRBVV95cUxOVDhZdGhLaks3aFRqVlJ1c0dHTEJ1d0lhNTBKSy1QdDl2TV80ZS1WWHRVcDc3RkR2UVVyeF9samcwX1NEV0RxS2d2cnVBeUw5MEtjakJfeWtwejVxTlc4TXdRaWQ3a196QjVFWTE2OTFmUzZXbw?oc=5",
+     "date": "2026-12-20",
+     "time": "06:10",
+     "published_at": "2026-12-20T06:10:00+09:00"
     },
     {
      "keyword": "코스피",
-     "title": "[증시 레이더] 코스피 5,150.48 약보합⋯美 반도체주 급등에도 숨 고르기",
-     "source": "포커스온경제",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ub1VubU5MWjRoS0EyZVFsZVFjU25SckFqZDJOZ1YtYmM1cGpkRnVab1Jzb2RRZ3hWUXdrLVh2MjdEQWtjcXpFQTVtcDN2dktiZ081ZzhyMTdQYVRZcVUw?oc=5",
-     "date": "2026-12-18",
-     "time": "15:54",
-     "published_at": "2026-12-18T15:54:49+09:00"
+     "title": "[마켓인사이트] 美증시 사흘째 상승…코스피, 산타랠리 가능할까",
+     "source": "매일경제 마켓",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBYT2xjeVJmMzZ5Y0ticzAwOG1DM0dWZVpWV05pQmc1cTZOQkVxTUxKcHRnb1VBUU03VHd3dmVoLXdGYXozb2pVR2RHMTAzUjVlSkE?oc=5",
+     "date": "2026-12-20",
+     "time": "06:00",
+     "published_at": "2026-12-20T06:00:02+09:00"
     },
     {
      "keyword": "코스피",
-     "title": "코스피, 상승폭 반납하고 약보합 마감…코스닥은↑",
-     "source": "아시아경제",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5Tm5pZmRUeU8xYndUMVZneTBqdlhfTG1obmQtQmJHc0U1R25rdWhNVm9ETTBTc1JqWk5vSnZoLVczV0pwNmpmRURINktFWlZyWDFBaHNub2Y0Xzd2ZTZISw?oc=5",
-     "date": "2026-12-18",
-     "time": "15:54",
-     "published_at": "2026-12-18T15:54:36+09:00"
+     "title": "10년간 4분기마다 줄던 코스피 영업익…올해는 반도체가 뒤집는다",
+     "source": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QalV4WGVQVDlRcjJ6QUczemJkZjBQWkNLallXN0ZaaEtZZEJKMjV4R0QtcDB1b0hRbTZkY3NBY2w1NWUwNDBqaUFsZkZPTExrQzJfd3FPelV0QThPUUdR?oc=5",
+     "date": "2026-12-20",
+     "time": "06:00",
+     "published_at": "2026-12-20T06:00:00+09:00"
+    },
+    {
+     "keyword": "코스피",
+     "title": "코스피 반등 발목잡는 추가 긴축 우려…PCE 물가에 촉각",
+     "source": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51dE5icWp2NmxyWUw1RXlTUUlkVkZCTGpNM3NOVmU2SVl6V3FMR2gwS1lRNld1c3RHM1k3VGhOQWdzb09BZEw5X0VsOWNpZ3dialVMS2xOS0MtVUk?oc=5",
+     "date": "2026-12-20",
+     "time": "06:00",
+     "published_at": "2026-12-20T06:00:00+09:00"
     }
    ],
-   "fetched_at": "2026-12-18T16:22:43+09:00",
+   "fetched_at": "2026-12-20T08:17:34+09:00",
    "keyword": "코스피"
   },
   "테슬라": {
@@ -4233,96 +4242,96 @@
    "articles": [
     {
      "keyword": "테슬라",
-     "title": "테슬라 무인택시, ‘회피 기동’ 뒤 방호벽 충돌…사고 지역 운행 중단",
-     "source": "한겨레",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9EWFNlRE83WElqOE5PMWlha0ljVVVoTzF0V2FYajJ2YVBxdFJzdzc1ekJxUkRyOTBQLVQ4eF9PNVJOakFZRVE1WDQxQzFFd29jV1FBb3BTQ3lldzd1MVRDRDh3?oc=5",
-     "date": "2026-12-18",
-     "time": "16:13",
-     "published_at": "2026-12-18T16:13:00+09:00"
+     "title": "테슬라 감독형 자율주행 EU 승인 임박…국내 중국산 적용은 별도 인증",
+     "source": "서울경제TV",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE42cGlsWVB5QjdqM0duOWdXc2UzSWd0SlR3NmQ1ZkphVWphdlFNNEFScm9kNjdpRlg3ZHhBRW1HTFUxQkxDb3k2REFhT2ZsSmtyTjk4YXBHcUdxdUlXanlhb3hPTW0?oc=5",
+     "date": "2026-12-20",
+     "time": "08:00",
+     "published_at": "2026-12-20T08:00:05+09:00"
     },
     {
      "keyword": "테슬라",
-     "title": "테슬라, 전기차는 뒷전?…일론 머스크가 밝힌 미래 \"매출 80%는 로봇\"",
-     "source": "디지털투데이",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9CUXBBRDZWaV9hMFpZdUJsZlp1Xzg4bEszV3hDR2VCWGNyaVdsYlhaYVBXZDlqNUN1QjhGUGJjdGh5MEg1cXhYQ3A0eWtCREVOdGliTTRoZDJHeDBMWW1HbDUyUXVMTFYtSGRGcV9ZMEpPWWs?oc=5",
-     "date": "2026-12-18",
-     "time": "15:17",
-     "published_at": "2026-12-18T15:17:47+09:00"
+     "title": "'생산중단' 테슬라 사이버트럭 몸값 역주행…중고가 21%↑",
+     "source": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wVEpMVFZlNnM5Z0ZuaExuUGRXR0ZPMGJlSFY1RG53WWdlRVRwWWRBOUFtM2FLc1RaWDI4bDYwUTVzT3lQYWdJc1djNjRkeV9XWEQ2bnZIN1I3SkHSAWBBVV95cUxQUTJLNVNZajduS0VNeUxoQngycnVMYlctSkVPVll2U0tYS0duaF9uM09kS3R1QnF6VEdjYVhzckYzVmMzT3B3ekFqTk1ERVFuUDZwWHhPYXBUR0E2eUhLQ3o?oc=5",
+     "date": "2026-12-20",
+     "time": "07:54",
+     "published_at": "2026-12-20T07:54:02+09:00"
     },
     {
      "keyword": "테슬라",
-     "title": "테슬라 사이버캡, 회피기동하다 방호벽 ‘쾅’…로보택시 확장 속도전에 제동?",
-     "source": "경향신문",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5razZRc2ExOXczZnlNbnpRSnNMWjRSbUNzTEpxWHFVYlpNV3VyS1ZiTmRsVlpjYV9heXhBcG5TSHFHcFFvYW04Ympoc3NmeVd3aktCSFNyQWF1UdIBX0FVX3lxTE5MM0hkZE9QYUdPSTM1RTZ4ZkFacXI3Rk1DUVllQXlMYS1UY0FCSjRiUG9EVkRYRXFkSEhuMDZCVjdQM1Jrdi1pREltRlNaOHUzQy1PZnFTekUwLVJQdFdN?oc=5",
-     "date": "2026-12-18",
-     "time": "15:10",
-     "published_at": "2026-12-18T15:10:00+09:00"
+     "title": "캐시 우드 “테슬라 2031년 목표가 4,400달러”…월가선 고평가 경고",
+     "source": "글로벌이코노믹",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOU1EUGJ4OWtvRVRjUGxvS3JwNHhJLTR1QUVOY1lOS1IwM3J5dTFKRENoSnZwTVhsLW16d3dwcmtqUVhLbWVZREtzRUlqa3dzdzZpUlVSbDJHVVRMVnA0ajFCTDlPUTRYU3J0RkNCOWU0MGN1eGJkYVZoajJjSEpleg?oc=5",
+     "date": "2026-12-20",
+     "time": "07:29",
+     "published_at": "2026-12-20T07:29:31+09:00"
     },
     {
      "keyword": "테슬라",
-     "title": "[NNA] 한국 국토교통부 중국산 테슬라 FSD, 국내 환경 맞는 안전성 검증 필요",
-     "source": "아주경제",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE84YmFXaHJSSHk5a01nVncyaWs1N1pzLXJnemNGWW5aeWJqQzZVc3MzTnhEUW5vd1JfeG1DcWpXOXBqd05rbnF3QzdiUzF5dE9RNk1HMF9VdEpxd9IBWEFVX3lxTE5tTVlVUVhjLTVNMDJJTmJSMjVzeGFJRF9CX2VkQk5xdHlUdG1YQTUxekxqN3d1d2Nnc0p2WEFXTDN1TTN5SUhIMjJ0M3duSlEtMkVzNFNJa2w?oc=5",
-     "date": "2026-12-18",
-     "time": "15:06",
-     "published_at": "2026-12-18T15:06:19+09:00"
+     "title": "테슬라 테라팹 연구용 팹 비용, 8개월 만에 30억에서 80억 달러로 167% 뛰었다",
+     "source": "위키트리",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1abUIwT0FGN0E1eGQ0RENUS3l6NFdkMEZaZTdnU24tQkJXbHJlTmtIaHNJQXMxbl9hYk1zN0lDV0xzTXgyTk1KZnkza3lvaXcwdXRpVkln?oc=5",
+     "date": "2026-12-20",
+     "time": "07:00",
+     "published_at": "2026-12-20T07:00:00+09:00"
     },
     {
      "keyword": "테슬라",
-     "title": "테슬라 FSD, 유럽 찍고 한국 겨눈다",
-     "source": "뉴스웨이",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FaVBPYU5XWm80bGtDWUV1anp4eVRDNG10TEhmMW1wVGRtZ2l0bTB4OEx2blVPS2VBZVhiTEpXMnU4QU9EanNuMTNKV2JUOF94d3FMTHJwU0wyT3M5YzNlNmxTTTBGaE52?oc=5",
-     "date": "2026-12-18",
-     "time": "13:59",
-     "published_at": "2026-12-18T13:59:23+09:00"
+     "title": "\"국내 소비자 10명 중 7명, 전기차 하면 테슬라 먼저 떠올려\"",
+     "source": "매일경제 마켓",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9IZk9WSjRPcTFPMC1kU3NJU3huSEtjY0hFdllJcWE2TlU1aDZLZDdMVFV4YUJuTVVyVFlWQlcwMENXZV9iSFRZTlhZWEZfX081c1E?oc=5",
+     "date": "2026-12-20",
+     "time": "06:45",
+     "published_at": "2026-12-20T06:45:01+09:00"
     },
     {
      "keyword": "테슬라",
-     "title": "테슬라 사이버캡 텍사스서 방호벽 충돌 : 자율주행 기술 안전성 시험대 올라",
-     "source": "Howl.Link",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5RSnFOWC1tNU9DbVg5czZ6akY3eHlQdmZudjh6bndUUXNGaHo0YVlYWXJIZ0Z5b3hrRTgw?oc=5",
-     "date": "2026-12-18",
-     "time": "13:42",
-     "published_at": "2026-12-18T13:42:44+09:00"
+     "title": "테슬라 '불나면 문 안 열려' 美서 또 피소…국내는 비상 개방 기준 공백",
+     "source": "www.ebn.co.kr",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkNWduSVZuMEcxQk9JTUpzSkE3SEUzNEtnTEZ1MVAxaGdXb1FEdjBHN3Zsc0RJWmpPTTRNUllPdDkzZlo5ejJlWUx5NGNMY01vazE2SjN4NjJ1cUlPanZJRXJpOHRGSFpl?oc=5",
+     "date": "2026-12-20",
+     "time": "06:00",
+     "published_at": "2026-12-20T06:00:00+09:00"
     },
     {
      "keyword": "테슬라",
-     "title": "“차세대 자율주행 칩 AI4.5 개발 접었다”..테슬라, 메모리 병목에 발목",
-     "source": "데일리카",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9iMERMNXpSaVJwdnZvLU9XajJNYTR0QlhPQnZ3bDdNYXoyUmJYZ3JuYjhjc1h4Qm1PM2dsME5zRUJYU1BkYUM5TjlnNEhYa3BxeTVTWmtWd3FPVVBHdmI4aFdaZFJqdWJGSUVMMjByY0xFajBNWlE?oc=5",
-     "date": "2026-12-18",
-     "time": "12:20",
-     "published_at": "2026-12-18T12:20:50+09:00"
+     "title": "테슬라 로보택시 ‘부상자 0명’…웨이모 기준으론 왜 2건일까",
+     "source": "글로벌이코노믹",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYUl6amFleEVKektFY01xNVA0dG9zaEtVd0Y3RmpoTTBQRE1hMy1BYmg0cTlLRVlFODRVZGtobW8tYTB5eG1mMnNzcTZBQURtTVBWa0JzbTNWbzZvV3ZQbWRDLUpnd1FUOW9nSzJvNm1LOGdNUDJDc0RZMTE0OTlqT1lB?oc=5",
+     "date": "2026-12-20",
+     "time": "03:00",
+     "published_at": "2026-12-20T03:00:00+09:00"
     },
     {
      "keyword": "테슬라",
-     "title": "“화면은 완벽한데 실제 운전은?” 테슬라 FSD가 넘어야 할 마지막 벽",
-     "source": "더드라이브",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Kdm16SU5QTE51OEtSanlwS0NLZTRjWWFQNmlsb3kyN3VNdVV4M1FzZnlFY29sVkdrdFU3TnNwTVplR1p4SnRSV3kzQUNJVjFWamttZWtGUnRscHFWeEdwZFItUVVMMllwUXh6NzVEaGbSAWtBVV95cUxPd0tyaU9fNmJMdXBRaTh1SmxfaU8wUXVhZWZ2MzFNVFNOX29FU1NjaFVtOWRJWFlQc0UtVW1DMU5RMWlkcW1pc2N6eXBqOVl6TS12eTh6b2E4NGVhTkJfN1o0SzItRmNlRHdQdw?oc=5",
-     "date": "2026-12-18",
-     "time": "11:56",
-     "published_at": "2026-12-18T11:56:15+09:00"
+     "title": "테슬라 '오토파일럿' 광고, 법원 \"실제로 소비자 오도\"…DMV 판단 유지 쪽으로",
+     "source": "라디오코리아",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5md3NlQV9wS3R1bVR6SDUtWE9pdE9yNkdnUU9Nbk9IODVWVDFnNTRZNS1BQzh3YUxMUG1rSU03M1JQSWh1RGVOY1BjSE80dENUTlN4cDdHMVJoeU1UdjFKZWlpUl8?oc=5",
+     "date": "2026-12-20",
+     "time": "01:47",
+     "published_at": "2026-12-20T01:47:03+09:00"
     },
     {
      "keyword": "테슬라",
-     "title": "테슬라코리아·한미반도체, 장애인 의무고용률 절반 못 채워",
-     "source": "Chosunbiz",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSXp1dngzREJZbG5WOHMybFltQlZQR3ZNYTY2STczUzJ6ZWU4SU1UeWk5cEpQTm1pNW9hb29OVlI3eGZfbEpzLVVSQVhwS05sTzRPRHFOZl9OZjdYV0dVcnlpWW5uby1yWnBhLVU5UUFmQW11OThKY0c3VWt0bktobDIybVFCNkxRcHfSAZ4BQVVfeXFMTy1YUDlSQ3BHOFpoVy1hZzh6NG5Cam8xTzc2N0xBM1YxVTF3aHZEQ1EtSENFaDdiMTdFRnV6Z1QtdDV0eF90QWQzUEVOZUdVNWlWR0I0VjctbVl6VnA4cTU2V3JLZlFNeXZhZ0ZQZmxrRVgwSnNYMzlZU2dzcUV1Q1NZdkRoWmN3RWVETkVITW9mWmdWVGxTQ2lNR3AzQ3c?oc=5",
-     "date": "2026-12-18",
-     "time": "11:43",
-     "published_at": "2026-12-18T11:43:00+09:00"
+     "title": "테슬라 모델3, 북미산 부품 75%로 ‘가장 미국적인 차’ 2년 연속 1위…모델Y도 2위",
+     "source": "위키트리",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfVThSMWFrZHlOLXJpSFdkZzZJQXh4UTFGaWV6YVZlbUdjMURpRi04Q0IzQktWWVJoYmZlWHhQNTZ0a2FWSzZ3X2xaWFd0XzhKNFFGeGJR?oc=5",
+     "date": "2026-12-20",
+     "time": "00:04",
+     "published_at": "2026-12-20T00:04:00+09:00"
     },
     {
      "keyword": "테슬라",
-     "title": "[데스크리포트 12월] 현대차그룹 '테슬라만큼 해?'에서 답 찾으면 안 된다, 정의선의 복잡한 셈법",
-     "source": "비즈니스포스트",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9xdzlIZk9DTXdLdjIzZWpyNXl1RklhZHM4OHRVa2EwQmFESTVYWXNuWVZ6TWZsbjdtUEhEcklKMjIxRFdsMEMtN2VFN1A5aUZWSjBPdy02cUF3VHA3RU1mRjkwdjB6TkstN3pjbWc5VERMNEk?oc=5",
-     "date": "2026-12-18",
-     "time": "11:03",
-     "published_at": "2026-12-18T11:03:39+09:00"
+     "title": "테슬라 산타 모드, 현실 뷰 도로 전체를 눈으로 덮었지만 차선·주차 구획은 흐릿해졌다",
+     "source": "위키트리",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAtclJKSVBRX0s1eU8tazNNVlVNbUhER3dZV1dDVEhDWDJFUVR0Rnp2M04yai1UY09qRnEwbUVXMVBsVWhuMDVlOGFWaVNhc0lSTDZxNkZR?oc=5",
+     "date": "2026-12-19",
+     "time": "23:06",
+     "published_at": "2026-12-19T23:06:00+09:00"
     }
    ],
-   "fetched_at": "2026-12-18T16:22:46+09:00",
+   "fetched_at": "2026-12-20T08:17:37+09:00",
    "keyword": "테슬라"
   },
   "애플": {
@@ -5584,7 +5593,7 @@
   },
   "added": {
    "keywords": 13,
-   "companies": 5
+   "companies": 0
   },
   "errors": [
    "SAVE 직접 조회 불가: Cloudflare 봇 차단(Just a moment) — 익명 요청으로는 접근 불가"
@@ -5620,24 +5629,24 @@
   "sector_news": [
    {
     "tag": "반도체",
-    "text": "美, 중국 유출 AI 반도체 작동 차단 추진…GPU 사용까지 통제",
+    "text": "대만 반도체 우회 수출 조사 착수…미국, 12개 기업·개인 무역 제한",
     "date": "2026-12-20",
-    "source": "이데일리",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOGpfR21vbkt3R2UwbmdvZWNJX3BrRlAtTkJYdGQ5SG84aVVJUzRyNTJmZHRoVnNEYkNDN1RudURaUkR3eDItd0xPalhGWlhTRE1JNmZUd3Fpel9vZ3lLOXU4Y2IwRW1DYlFvTmJRRmc2akFBYmtSeTJZS19UX1oyVQ?oc=5"
+    "source": "제민일보",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4Q0ZkSTJpa3c3WVozY20xUU9ISDN1Mk51Vnh1WEMzWVpVQ3dhRlk3dGI5UzI0TkY2NV81Q1NIbVZKQ0xMWHl5a0FsVGFqTVRncC1wR2VIeGsyakxscENTRXJOUy13RHc?oc=5"
    },
    {
     "tag": "국내증시",
-    "text": "[마켓360] 외국인 코스피 11일째 매도…코스닥엔 매수",
-    "date": "2026-12-19",
-    "source": "https://www.newsphere.kr/",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aN3dvQ2Jaa3NTMUktSG5RWUFGVVJ0RDJ3OF8yRGtNYUF1ai1xcHljd3pWRmp1S0MwWG5vcmd3VHBGV0tmLTVzNFdRTWt2eXI1b3ZsSmJHbjdxUXhNNUY0bWFIOWc0YUV0?oc=5"
+    "text": "11일간 외국인 11조원 팔았다…연말 수급 공백 우려",
+    "date": "2026-12-20",
+    "source": "조세일보",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pcl9mWC1UeW9kaUswYnM5c2dVRGNZTldVTVVNYmpoZ2k5aExrZ3BkMzVWbUlpcW1XWExRVE1fRnBfNkJPY1M0Wm5oRW5aM0pDZWFIRVdmV08tX2g2MGpR?oc=5"
    },
    {
     "tag": "AI",
-    "text": "현대차그룹, 새만금 AI 데이터센터에 10조 투자…내년 3월 착공",
-    "date": "2026-12-19",
-    "source": "IT타임스",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GcTY4QjlwcV9sSUwyR0Rad0M0aG51R0RkUE1ZU3NRa2FJcWhtWXRlV1MwR05YN0otUDZNdnBnMTdXZ1pzWjlURHVvdXlmOXpabWxVT1A1dlB3S2xUaVY5U1djdXY5Q1g0?oc=5"
+    "text": "글로벌 반도체부터 AI 데이터센터까지…ETF 8종목 출격",
+    "date": "2026-12-20",
+    "source": "데일리안",
+    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOYzBLX0U1ZWpONkNoOGJSb1E3TlB4RXJyTGVtUXlCcVlZQ25xWlVNZFgzRlpFODk5cEVmTFRidHVPc1FVb25ObWVJcTdfb2FwYU9wUlhYU3ZkRjhXbmNjYW1aQ2pQV3ctdE95ckpzeUl3YW5MYkhXVTktOHdDVFhKMGJTbThHQ3ItanY1X041Z0NJa1BNcUs1bWtmSGpQUFlXWDJoTnJtaTNJRF9wc2V6TnhsS0QyOXhCVHh6c1dySUo4cVpJa1VJdy1waVEwRjRDRTl4S01UQi1NQ1c5Qi1EMXBhcUxaNHlxNF9VQkZ0SHlueTZPZlRkNEN6clowWi0xWUJJ?oc=5"
    }
   ]
  }
