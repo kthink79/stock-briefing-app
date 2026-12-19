@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-20T02:29:21+09:00",
- "generated_at_kst": "2026-12-20(일) 02:29",
+ "generated_at": "2026-12-20T05:28:06+09:00",
+ "generated_at_kst": "2026-12-20(일) 05:28",
  "source": "네이버 금융 실시간 (polling.finance.naver.com)",
  "market": {
   "indices": {
@@ -478,7 +478,7 @@
     "url": "https://markets.newyorkfed.org/api/rates/unsecured/effr/last/1.json",
     "status": "ok",
     "stale": false,
-    "checked_at": "2026-12-20T02:27:55+09:00"
+    "checked_at": "2026-12-20T05:26:20+09:00"
    },
    "KR": {
     "rate": 3.25,
@@ -487,7 +487,7 @@
     "url": "https://www.bok.or.kr/portal/singl/baseRate/list.do?dataSeCd=01&menuNo=200643",
     "status": "ok",
     "stale": false,
-    "checked_at": "2026-12-20T02:27:55+09:00"
+    "checked_at": "2026-12-20T05:26:20+09:00"
    }
   },
   "session": {
@@ -858,10 +858,10 @@
   "sector_news": [
    {
     "tag": "반도체",
-    "text": "美 통상 압박 속 현지화 속도 내는 韓 기업들···수출 넘어 생산·수주 거점 확대",
-    "date": "2026-12-19",
-    "source": "시사저널e",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5IYVZkZGVoWXoxMWFFUC1kak1jZ25CV0llVzdHSTJCVW9yQVc5bUs1ZGF0eGt0WG1PWnoxZ2tDZlZDbENoSE43OTB5ZjN3djdaamItdjJvX3R5Sk1KcmEwQ0xFeFQwVkZFZmJ5MTI1TW9sd9IBdkFVX3lxTE84bDdGQUxkMTE1bnBZTHBMNHpkSTZXYzI1eGp4ckNISzdYZjhSQnd3SFI4eld5bElOUzNFdWIzUGp2dHpDODNab3hyTUMxenFlRmQ4U0VNLTNDTU04MWp1MXhScnEzOHBxME5zbjB1bm16Vmc1Tnc?oc=5"
+    "text": "美, 중국 유출 AI 반도체 작동 차단 추진…GPU 사용까지 통제",
+    "date": "2026-12-20",
+    "source": "이데일리",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOGpfR21vbkt3R2UwbmdvZWNJX3BrRlAtTkJYdGQ5SG84aVVJUzRyNTJmZHRoVnNEYkNDN1RudURaUkR3eDItd0xPalhGWlhTRE1JNmZUd3Fpel9vZ3lLOXU4Y2IwRW1DYlFvTmJRRmc2akFBYmtSeTJZS19UX1oyVQ?oc=5"
    },
    {
     "tag": "국내증시",
@@ -872,10 +872,10 @@
    },
    {
     "tag": "AI",
-    "text": "\"새만금 AI 데이터센터, 더 크고 더 빠르게\"…가동목표 2030→2029년 앞당긴다",
+    "text": "현대차그룹, 새만금 AI 데이터센터에 10조 투자…내년 3월 착공",
     "date": "2026-12-19",
-    "source": "프레시안",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBaQlVZT25nS09oMGRUUEFrZm15WGFCRGN1akpkZEFQb0NhOXFMYk9hVDJCOFJmNFFVb2EzS3FPeTgwX0VsdU9IZnhiVnBnZncxdnRMWXVPSWxxWFpQanJUMDJqLUJOTFdaM3BJ?oc=5"
+    "source": "IT타임스",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GcTY4QjlwcV9sSUwyR0Rad0M0aG51R0RkUE1ZU3NRa2FJcWhtWXRlV1MwR05YN0otUDZNdnBnMTdXZ1pzWjlURHVvdXlmOXpabWxVT1A1dlB3S2xUaVY5U1djdXY5Q1g0?oc=5"
    }
   ]
  }
