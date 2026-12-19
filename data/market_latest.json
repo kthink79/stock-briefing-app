@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-19T21:58:36+09:00",
- "generated_at_kst": "2026-12-19(토) 21:58",
+ "generated_at": "2026-12-20T02:29:21+09:00",
+ "generated_at_kst": "2026-12-20(일) 02:29",
  "source": "네이버 금융 실시간 (polling.finance.naver.com)",
  "market": {
   "indices": {
@@ -478,7 +478,7 @@
     "url": "https://markets.newyorkfed.org/api/rates/unsecured/effr/last/1.json",
     "status": "ok",
     "stale": false,
-    "checked_at": "2026-12-19T21:57:10+09:00"
+    "checked_at": "2026-12-20T02:27:55+09:00"
    },
    "KR": {
     "rate": 3.25,
@@ -487,7 +487,7 @@
     "url": "https://www.bok.or.kr/portal/singl/baseRate/list.do?dataSeCd=01&menuNo=200643",
     "status": "ok",
     "stale": false,
-    "checked_at": "2026-12-19T21:57:10+09:00"
+    "checked_at": "2026-12-20T02:27:55+09:00"
    }
   },
   "session": {
@@ -867,15 +867,15 @@
     "tag": "국내증시",
     "text": "[마켓360] 외국인 코스피 11일째 매도…코스닥엔 매수",
     "date": "2026-12-19",
-    "source": "www.newsphere.kr",
+    "source": "https://www.newsphere.kr/",
     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aN3dvQ2Jaa3NTMUktSG5RWUFGVVJ0RDJ3OF8yRGtNYUF1ai1xcHljd3pWRmp1S0MwWG5vcmd3VHBGV0tmLTVzNFdRTWt2eXI1b3ZsSmJHbjdxUXhNNUY0bWFIOWc0YUV0?oc=5"
    },
    {
     "tag": "AI",
-    "text": "강릉 AI데이터센터 발목 잡는 정치공방…투자유치 골든타임 놓치나",
+    "text": "\"새만금 AI 데이터센터, 더 크고 더 빠르게\"…가동목표 2030→2029년 앞당긴다",
     "date": "2026-12-19",
-    "source": "강원신문",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9yZFkyMHRTbDRxTFBSakcyV2p2SjFxTEluWDhPVmpydk9NRUJtNjd6Mk9Sd19jN28ySDZsanZHNjZyeGZrazV0NE8xdGd2RDJvX1pYcG5hSGswclNRME5fVWptNDZPT093?oc=5"
+    "source": "프레시안",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBaQlVZT25nS09oMGRUUEFrZm15WGFCRGN1akpkZEFQb0NhOXFMYk9hVDJCOFJmNFFVb2EzS3FPeTgwX0VsdU9IZnhiVnBnZncxdnRMWXVPSWxxWFpQanJUMDJqLUJOTFdaM3BJ?oc=5"
    }
   ]
  }
