@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-20T08:20:11+09:00",
- "generated_at_kst": "2026-12-20(일) 08:20",
+ "generated_at": "2026-12-20T11:00:56+09:00",
+ "generated_at_kst": "2026-12-20(일) 11:00",
  "source": "네이버 금융 실시간 (polling.finance.naver.com)",
  "market": {
   "indices": {
@@ -478,7 +478,7 @@
     "url": "https://markets.newyorkfed.org/api/rates/unsecured/effr/last/1.json",
     "status": "ok",
     "stale": false,
-    "checked_at": "2026-12-20T08:17:01+09:00"
+    "checked_at": "2026-12-20T10:59:07+09:00"
    },
    "KR": {
     "rate": 3.25,
@@ -487,7 +487,7 @@
     "url": "https://www.bok.or.kr/portal/singl/baseRate/list.do?dataSeCd=01&menuNo=200643",
     "status": "ok",
     "stale": false,
-    "checked_at": "2026-12-20T08:17:01+09:00"
+    "checked_at": "2026-12-20T10:59:07+09:00"
    }
   },
   "session": {
@@ -858,24 +858,24 @@
   "sector_news": [
    {
     "tag": "반도체",
-    "text": "대만 반도체 우회 수출 조사 착수…미국, 12개 기업·개인 무역 제한",
+    "text": "미국, ‘엔비디아 칩’ 중국 우회수출 차단…대만 기업 10곳 수출통제 명단 올려",
     "date": "2026-12-20",
-    "source": "제민일보",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4Q0ZkSTJpa3c3WVozY20xUU9ISDN1Mk51Vnh1WEMzWVpVQ3dhRlk3dGI5UzI0TkY2NV81Q1NIbVZKQ0xMWHl5a0FsVGFqTVRncC1wR2VIeGsyakxscENTRXJOUy13RHc?oc=5"
+    "source": "아시아투데이",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfd0tBbExyaHB3WWNFcElKWTVmdGJDSVNIbW51alNsRm1kY0oxalFKME5fSExxUnR4bW5VLTFmY3JLbnFlSV9ZcXhkR2x5cHRSMDVycUtiNDhLZVM2N1NKZnpVR0taTUp1aWNwUndn?oc=5"
    },
    {
     "tag": "국내증시",
-    "text": "11일간 외국인 11조원 팔았다…연말 수급 공백 우려",
+    "text": "코스피 외국인 11거래일 매도…산타랠리 기대는 뉴욕증시만",
     "date": "2026-12-20",
-    "source": "조세일보",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pcl9mWC1UeW9kaUswYnM5c2dVRGNZTldVTVVNYmpoZ2k5aExrZ3BkMzVWbUlpcW1XWExRVE1fRnBfNkJPY1M0Wm5oRW5aM0pDZWFIRVdmV08tX2g2MGpR?oc=5"
+    "source": "자본시장뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBoOHpFaW56WG9fMWptRDZtbE5QbU1KMjZHVDlNQ25lakRzcGtpVTFucmp4TktkY1ZSaFpHZkIyVUFxVXcyY0MxM3ZNVnFFNS1scWN3SW9iT2hQalRkZ3JqYWZ5REtFZXMx?oc=5"
    },
    {
     "tag": "AI",
-    "text": "글로벌 반도체부터 AI 데이터센터까지…ETF 8종목 출격",
+    "text": "‘현대차 새만금 투자 약속에서 실행으로’⋯전북자치도, AI 데이터센터·태양광 드라이브 걸었다",
     "date": "2026-12-20",
-    "source": "데일리안",
-    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOYzBLX0U1ZWpONkNoOGJSb1E3TlB4RXJyTGVtUXlCcVlZQ25xWlVNZFgzRlpFODk5cEVmTFRidHVPc1FVb25ObWVJcTdfb2FwYU9wUlhYU3ZkRjhXbmNjYW1aQ2pQV3ctdE95ckpzeUl3YW5MYkhXVTktOHdDVFhKMGJTbThHQ3ItanY1X041Z0NJa1BNcUs1bWtmSGpQUFlXWDJoTnJtaTNJRF9wc2V6TnhsS0QyOXhCVHh6c1dySUo4cVpJa1VJdy1waVEwRjRDRTl4S01UQi1NQ1c5Qi1EMXBhcUxaNHlxNF9VQkZ0SHlueTZPZlRkNEN6clowWi0xWUJJ?oc=5"
+    "source": "전북도민일보",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZcDdROW9NaXl2cld6ejU3QlBldmpFX0Y3Z0luejRBWGN5UHZVOURHWDZNQVRXT2ZFYjh4UDNUZDYwYWtvbDJFMXB1c25YZHRxdnZhdTFzMk9raW4yQTBsbWw3bHpDeVJLWGxr?oc=5"
    }
   ]
  }
