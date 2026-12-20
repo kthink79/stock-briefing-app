@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-20T11:00:56+09:00",
- "generated_at_kst": "2026-12-20(일) 11:00",
+ "generated_at": "2026-12-20T16:47:40+09:00",
+ "generated_at_kst": "2026-12-20(일) 16:47",
  "source": "네이버 금융 실시간 (polling.finance.naver.com)",
  "market": {
   "indices": {
@@ -478,7 +478,7 @@
     "url": "https://markets.newyorkfed.org/api/rates/unsecured/effr/last/1.json",
     "status": "ok",
     "stale": false,
-    "checked_at": "2026-12-20T10:59:07+09:00"
+    "checked_at": "2026-12-20T16:46:10+09:00"
    },
    "KR": {
     "rate": 3.25,
@@ -487,7 +487,7 @@
     "url": "https://www.bok.or.kr/portal/singl/baseRate/list.do?dataSeCd=01&menuNo=200643",
     "status": "ok",
     "stale": false,
-    "checked_at": "2026-12-20T10:59:07+09:00"
+    "checked_at": "2026-12-20T16:46:10+09:00"
    }
   },
   "session": {
@@ -858,24 +858,24 @@
   "sector_news": [
    {
     "tag": "반도체",
-    "text": "미국, ‘엔비디아 칩’ 중국 우회수출 차단…대만 기업 10곳 수출통제 명단 올려",
+    "text": "마이크론 호실적에 살아난 반도체株…산타랠리, 韓 수출·美 물가에 달렸다 [증시 예보]",
     "date": "2026-12-20",
-    "source": "아시아투데이",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfd0tBbExyaHB3WWNFcElKWTVmdGJDSVNIbW51alNsRm1kY0oxalFKME5fSExxUnR4bW5VLTFmY3JLbnFlSV9ZcXhkR2x5cHRSMDVycUtiNDhLZVM2N1NKZnpVR0taTUp1aWNwUndn?oc=5"
+    "source": "헤럴드경제",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYbzVlbk43VGJpb014UzE0ZGdZVVk3MkhFanVELUwydG5HcWVRM0Fxel80UGJxMHlqaGZuVzZEVTBESUU5QXVtSXE0U2JPTTd2OGx3dkVB?oc=5"
    },
    {
     "tag": "국내증시",
-    "text": "코스피 외국인 11거래일 매도…산타랠리 기대는 뉴욕증시만",
+    "text": "美 기술주 반등에도 코스피 제자리걸음…산타랠리 불투명",
     "date": "2026-12-20",
-    "source": "자본시장뉴스",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBoOHpFaW56WG9fMWptRDZtbE5QbU1KMjZHVDlNQ25lakRzcGtpVTFucmp4TktkY1ZSaFpHZkIyVUFxVXcyY0MxM3ZNVnFFNS1scWN3SW9iT2hQalRkZ3JqYWZ5REtFZXMx?oc=5"
+    "source": "애드뉴스인천",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43VFdLWlZsNk9NNVBTZWlrSVJ0NEszUmJSWUR3YktUb0haQ0tnaXI5WlBJaE1BTlFXOVJxb3hGeVl4aFFJUjg5Tm1PSHA2SG42dVUtckJoc2lfZjdHOXFqdTNIdmYxYWZ5dUZZ?oc=5"
    },
    {
     "tag": "AI",
-    "text": "‘현대차 새만금 투자 약속에서 실행으로’⋯전북자치도, AI 데이터센터·태양광 드라이브 걸었다",
+    "text": "당진, 3조3150억 AI 데이터센터 첫 삽",
     "date": "2026-12-20",
-    "source": "전북도민일보",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZcDdROW9NaXl2cld6ejU3QlBldmpFX0Y3Z0luejRBWGN5UHZVOURHWDZNQVRXT2ZFYjh4UDNUZDYwYWtvbDJFMXB1c25YZHRxdnZhdTFzMk9raW4yQTBsbWw3bHpDeVJLWGxr?oc=5"
+    "source": "투데이충남",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1iVmhRZFJLWF9UcGFpa0luZzJSQ0U1N0VSNzR2b08zVU5yNGp5N0Roak9kXzAzclFneFFjem1uQWFySl9rU0h4cmc3dzZvUThUVE9FRzU0SlpSVmRuNF91cHdjLWxFYXFGZXRYRnNmMGttZw?oc=5"
    }
   ]
  }
