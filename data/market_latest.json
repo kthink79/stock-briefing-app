@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-21T03:00:29+09:00",
- "generated_at_kst": "2026-12-21(월) 03:00",
+ "generated_at": "2026-12-21T06:17:33+09:00",
+ "generated_at_kst": "2026-12-21(월) 06:17",
  "source": "네이버 금융 실시간 (polling.finance.naver.com)",
  "market": {
   "indices": {
@@ -478,7 +478,7 @@
     "url": "https://markets.newyorkfed.org/api/rates/unsecured/effr/last/1.json",
     "status": "ok",
     "stale": false,
-    "checked_at": "2026-12-21T02:58:45+09:00"
+    "checked_at": "2026-12-21T06:15:45+09:00"
    },
    "KR": {
     "rate": 3.25,
@@ -487,7 +487,7 @@
     "url": "https://www.bok.or.kr/portal/singl/baseRate/list.do?dataSeCd=01&menuNo=200643",
     "status": "ok",
     "stale": false,
-    "checked_at": "2026-12-21T02:58:45+09:00"
+    "checked_at": "2026-12-21T06:15:45+09:00"
    }
   },
   "session": {
@@ -858,17 +858,17 @@
   "sector_news": [
    {
     "tag": "반도체",
-    "text": "코트라, 내년 수출바우처 949억원 지원…원전·반도체·조선 해외 공급망 진출 확대",
+    "text": "美 상원, 대중 AI 반도체 수출통제 강화…韓도 영향권",
     "date": "2026-12-21",
-    "source": "웹이코노미",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJUnMyS1ZQZGZ4Qy02a1FkQ1drUVdtZXE1WGZvMWZMektKamFRZEI2UEdNaWFzdDNLZUZaN3Z2LVp1S09qckl4d3R5LV9ibmtfbjdqeWJQdlF0a0VkM2luQ1VLbXpzRzFzNmp5Y2pib20tUQ?oc=5"
+    "source": "전자신문",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5NM3NockctemROeDJXRExNQmwxY2pYZ19FdlFlcWZ1dmN3LXgtYU95VHFERnEtOFcyU0Jndm5mZk5pT3E5aE5uNG9HV1lYQQ?oc=5"
    },
    {
     "tag": "국내증시",
-    "text": "외국인 12조 팔아치웠다…개미가 버틴 코스피, 산타랠리 진입할까",
-    "date": "2026-12-20",
-    "source": "전자신문",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1JSFRVdXdDZjRhcVhpMGFHOFBacG5mY3picHZHMzhOUGZrbnVWeXFXbnpSMTYyd3dXWlBCZG5pVXFVOFVtWXNNdmp5TXZ3dw?oc=5"
+    "text": "자사주 매입으로 버틴 코스피…내년 반등은 외국인에 달렸다",
+    "date": "2026-12-21",
+    "source": "뉴스1",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mNzZpNVBXQmpSMVpUYmlkVVEyOXdvZFZBdjNoWHpCSFNDd1V3aVhqTUVjQUtVTUM2RUVLSWhKckZVc0dEVEJzcktzdjAtZXNyWkdGcDBVbFYyWUE?oc=5"
    },
    {
     "tag": "AI",
