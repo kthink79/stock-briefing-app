@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "source": "SAVE(세이브티커) saveticker.com",
- "fetched_at": "2026-12-20T21:38:25+09:00",
+ "fetched_at": "2026-12-21T08:37:45+09:00",
  "fetched_via": "browser-session",
  "interests": {
   "keywords": [
@@ -20,6 +20,65 @@
  "count": 40,
  "news": [
   {
+   "keyword": "엔비디아",
+   "title": "[2보] 엔비디아 우려 속 미국 상원, 수출 통제 법안 통과",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_yiJwefiC-c1I",
+   "date": "2026-12-21",
+   "time": "07:32",
+   "published_at": "2026-12-21T07:32:15+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [],
+   "view_count": 913,
+   "summary": "법안은 중국과 우려 대상국들에 대한 첨단 AI 칩 수출을 제한한다 첨단 AI 칩에 대한 감독을 강화하고 전용을 방지하기 위한 칩 보안 장치도...",
+   "keywords": [
+    "엔비디아"
+   ],
+   "companies": [
+    "NVDA"
+   ],
+   "is_top_story": false
+  },
+  {
+   "keyword": "",
+   "title": "[3보] 긴장 고조 후 이라크·쿠르드 당국, 국제 국경 합의 타결",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_YKkH8EqNyV0o",
+   "date": "2026-12-20",
+   "time": "23:24",
+   "published_at": "2026-12-20T23:24:19+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [],
+   "view_count": 279,
+   "summary": "자이디와 쿠르드 당국 간 긴장이 고조되고 있다 자이디는 이란과 동맹을 맺은 강력한 시아파 민병대에도 맞서 왔다 카타이브 헤즈볼라는 자이디...",
+   "keywords": [],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "엔비디아",
+   "title": "미 상원, 대중 AI 반도체 수출 규제 강화 법안 통과",
+   "source": "블룸버그",
+   "url": "https://www.saveticker.com/news/news_hdLpuplEYxq_",
+   "date": "2026-12-20",
+   "time": "22:44",
+   "published_at": "2026-12-20T22:44:22+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "정보"
+   ],
+   "view_count": 24723,
+   "summary": "미국 상원은 20일(현지시간) 새벽 젠슨 황 엔비디아 CEO를 둘러싼 논란을 계기로 첨단 AI 반도체와 관련 장비의 대중 수출 통제를 강화하는 ...",
+   "keywords": [
+    "엔비디아"
+   ],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
    "keyword": "트럼프",
    "title": "트럼프 대통령: 우리는 선거 사기와 외국의 선거 개입에 관한 보고서를 적시에 제출했다",
    "source": "로이터",
@@ -32,7 +91,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 344,
+   "view_count": 1171,
    "summary": "",
    "keywords": [
     "트럼프"
@@ -53,7 +112,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 300,
+   "view_count": 1150,
    "summary": "",
    "keywords": [
     "트럼프"
@@ -74,7 +133,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 299,
+   "view_count": 1003,
    "summary": "",
    "keywords": [
     "트럼프"
@@ -95,11 +154,11 @@
    "labels": [
     "정보"
    ],
-   "view_count": 10106,
+   "view_count": 21749,
    "summary": "파이낸셜타임스는 관계자를 인용해, 오픈AI의 적자와 투자 지출이 급증하면서 채무 상환 능력에 대한 우려가 커지자 금융사들이 반도체 담보 대출 조...",
    "keywords": [],
    "companies": [],
-   "is_top_story": false
+   "is_top_story": true
   },
   {
    "keyword": "",
@@ -112,7 +171,7 @@
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 51,
+   "view_count": 89,
    "summary": "접근 가능하고 저렴한 보건의료 제공에서 약사의 핵심 역할을 인정하는 획기적인 법안 로드아일랜드주 운소켓, 2026년 12월 20일 /PRNe...",
    "keywords": [],
    "companies": [],
@@ -131,7 +190,7 @@
    "labels": [
     "종합"
    ],
-   "view_count": 39,
+   "view_count": 93,
    "summary": "다음은 로이터 텍스트 서비스의 주요 기사와 향후 취재 계획으로, 1100 GMT/0600 ET 기준이다. 뉴스와 행사 전체 일정은 로이터 커넥트...",
    "keywords": [],
    "companies": [],
@@ -150,7 +209,7 @@
    "labels": [
     "정보"
    ],
-   "view_count": 3658,
+   "view_count": 6497,
    "summary": "이번 주(12월 19~25일)에는 미국의 11월 개인소비지출(PCE) 물가지수 발표와 일본은행(BOJ) 및 호주중앙은행(RBA)의 통화정책회의 ...",
    "keywords": [],
    "companies": [],
@@ -158,7 +217,7 @@
   },
   {
    "keyword": "",
-   "title": "[2보] 미 상원, 국방 정책 법안 저지…FISA 갱신안 승인",
+   "title": "[3보] 미국 국방 지출 법안, 상원에서 교착돼 민주당이 장악한 의회로 넘어가",
    "source": "로이터",
    "url": "https://www.saveticker.com/news/news_SCthnnMY7_0Z",
    "date": "2026-12-20",
@@ -167,8 +226,8 @@
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 318,
-   "summary": "3번째 문단에서 세부 내용과 배경 추가 리처드 코완 12월 20일(로이터) - 미국 상원은 일요일, 공화당 지도부가 민주당이 1월 3일 ...",
+   "view_count": 353,
+   "summary": "상원, 국방 법안 진전시키는 데 필요한 60표에 4표 부족 의회, 연례 국방 정책 법안을 통과시켜 온 65년 기록을 끝낼 것으로 보여 상...",
    "keywords": [],
    "companies": [],
    "is_top_story": false
@@ -186,7 +245,7 @@
    "labels": [
     "종합"
    ],
-   "view_count": 98,
+   "view_count": 118,
    "summary": "로이터 텍스트 서비스의 주요 기사와 예정된 취재 계획을 그리니치 표준시 오전 6시/미 동부시간 오후 2시 기준으로 전한다. 뉴스와 행사 전체 일...",
    "keywords": [],
    "companies": [],
@@ -205,7 +264,7 @@
    "labels": [
     "종합"
    ],
-   "view_count": 146,
+   "view_count": 163,
    "summary": "로이터 텍스트 서비스의 주요 기사와 예정된 취재 계획을 그리니치표준시 오후 10시/미 동부시간 오후 5시 기준으로 전한다. 전체 뉴스·행사 일정...",
    "keywords": [],
    "companies": [],
@@ -224,7 +283,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 784,
+   "view_count": 829,
    "summary": "",
    "keywords": [
     "트럼프"
@@ -245,7 +304,7 @@
    "labels": [
     "분석"
    ],
-   "view_count": 7305,
+   "view_count": 8220,
    "summary": "블룸버그 통신은 최근 AI 관련주 급락이 일시적인 숨 고르기인지, 본격적인 하락세의 시작인지를 두고 시장의 시각이 엇갈리는 가운데, 대규모 AI...",
    "keywords": [],
    "companies": [],
@@ -262,7 +321,7 @@
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 457,
+   "view_count": 494,
    "summary": "타이베이, 12월 19일 (로이터) - 대만 경제부는 토요일 트럼프 행정부가 무역 블랙리스트에 추가한 기업들을 조사하고 방문할 것이라고 밝혔다....",
    "keywords": [
     "트럼프"
@@ -285,7 +344,7 @@
    "labels": [
     "일정"
    ],
-   "view_count": 14635,
+   "view_count": 16599,
    "summary": "",
    "keywords": [],
    "companies": [],
@@ -304,7 +363,7 @@
    "labels": [
     "종합"
    ],
-   "view_count": 82,
+   "view_count": 89,
    "summary": "로이터 텍스트 서비스의 주요 기사와 예정 보도 계획을 GMT 오전 6시/SGT 오후 2시 기준으로 전한다. 뉴스와 행사 전체 일정은 Reuter...",
    "keywords": [],
    "companies": [],
@@ -321,71 +380,8 @@
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 1285,
+   "view_count": 1309,
    "summary": "서울, 12월 19일 (로이터) - 도널드 트럼프 대통령은 금요일 미국에서 열린 회담에서 워싱턴의 서울과의 무역 적자 증가와 한국 주둔 미군 비...",
-   "keywords": [
-    "트럼프"
-   ],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "트럼프",
-   "title": "트럼프 대통령, 북한과 대화할 의향 재확인: 한국 당국자",
-   "source": "financial-juice",
-   "url": "https://www.saveticker.com/news/news_osrJaV-23oNZ",
-   "date": "2026-12-19",
-   "time": "12:20",
-   "published_at": "2026-12-19T12:20:13+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [
-    "속보"
-   ],
-   "view_count": 802,
-   "summary": "",
-   "keywords": [
-    "트럼프"
-   ],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "트럼프",
-   "title": "트럼프 대통령과 이재명 대통령, 양국 간 증가하는 무역 적자에 대처하는 방법에 관한 협의를 계속하기로 합의 - 한국 당국자",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_qiQZBfEToLZW",
-   "date": "2026-12-19",
-   "time": "12:19",
-   "published_at": "2026-12-19T12:19:12+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [
-    "속보"
-   ],
-   "view_count": 1224,
-   "summary": "",
-   "keywords": [
-    "트럼프"
-   ],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "트럼프",
-   "title": "트럼프 대통령과 이재명 대통령, 무역 적자 증가 문제 해결을 위한 협의 계속하기로 합의: 한국 당국자",
-   "source": "financial-juice",
-   "url": "https://www.saveticker.com/news/news_1Prca0mWAyTy",
-   "date": "2026-12-19",
-   "time": "12:19",
-   "published_at": "2026-12-19T12:19:10+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [
-    "속보"
-   ],
-   "view_count": 637,
-   "summary": "",
    "keywords": [
     "트럼프"
    ],
@@ -405,7 +401,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 17761,
+   "view_count": 19301,
    "summary": "오라클이 오픈AI를 위해 미국 뉴멕시코주에 건설 중인 대규모 데이터센터 ‘프로젝트 주피터’의 전력 생산에 필요한 천연가스관 가동 목표일이 내년 ...",
    "keywords": [],
    "companies": [],
@@ -422,7 +418,7 @@
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 580,
+   "view_count": 603,
    "summary": "안하타 루프라이와 코트니 로젠 기자 12월 18일(로이터) - 엔비디아 이사회는 트럼프 행정부 고위 당국자들이 젠슨 황 CEO가 국가 안보 ...",
    "keywords": [
     "엔비디아",
@@ -444,7 +440,7 @@
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 254,
+   "view_count": 268,
    "summary": "12월 18일 (로이터) - 미국 대통령 도널드 트럼프 대통령은 금요일 자신이 엔비디아(NVDA.O) 최고경영자(CEO) 젠슨 황과 대리인을 통...",
    "keywords": [
     "엔비디아",
@@ -468,7 +464,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 141,
+   "view_count": 150,
    "summary": "",
    "keywords": [
     "엔비디아"
@@ -489,7 +485,7 @@
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 170,
+   "view_count": 178,
    "summary": "배경 및 4~10번째 문단의 세부 내용 추가 카렌 프라이펠드, 알렉산드라 알퍼, 수전 히비 기자 워싱턴, 12월 18일 (로이터) - 싱...",
    "keywords": [
     "트럼프"
@@ -512,7 +508,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 9966,
+   "view_count": 10203,
    "summary": "뉴욕타임스(NYT)가 입수한 서한에 따르면, 엔비디아 이사회는 젠슨 황 CEO를 대신할 마땅한 후임자가 없었고 그의 부재로 회사의 미래가 흔들릴...",
    "keywords": [
     "엔비디아"
@@ -535,7 +531,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 206,
+   "view_count": 211,
    "summary": "",
    "keywords": [
     "엔비디아"
@@ -558,7 +554,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 172,
+   "view_count": 174,
    "summary": "",
    "keywords": [
     "엔비디아"
@@ -579,7 +575,7 @@
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 135,
+   "view_count": 142,
    "summary": "12월 18일 (로이터) - 엔비디아가 AI 클라우드 제공업체들로 하여금 고객의 고객을 감시하게 하고 있다고 문서에 나타나 - CNBC ...",
    "keywords": [
     "엔비디아"
@@ -602,7 +598,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 208,
+   "view_count": 215,
    "summary": "",
    "keywords": [],
    "companies": [
@@ -623,7 +619,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 7977,
+   "view_count": 8043,
    "summary": "CNBC가 입수한 문건에 따르면, 엔비디아는 자사 칩의 중국 유출 논란과 미국의 대중 수출 규제 강화에 대응해 AI 클라우드 업체들에 직접 계약...",
    "keywords": [
     "엔비디아"
@@ -646,7 +642,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 235,
+   "view_count": 241,
    "summary": "",
    "keywords": [
     "엔비디아"
@@ -667,7 +663,7 @@
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 272,
+   "view_count": 279,
    "summary": "경영진 혼란과 AI 우려로 시가 가치 거의 2조 5000억 달러 증발 주가 급락으로 지수 집중도에 대한 의문 제기 애널리스트들, 부담 요...",
    "keywords": [
     "엔비디아"
@@ -688,7 +684,7 @@
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 201,
+   "view_count": 207,
    "summary": "배경 및 애널리스트 발언을 반영해 업데이트 12월 18일(로이터) - UBS 글로벌 자산운용은 AI 지출에 대한 우려, 커지는 사이버보안 위...",
    "keywords": [],
    "companies": [
@@ -707,7 +703,7 @@
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 253,
+   "view_count": 268,
    "summary": "아크리티 샤 기자 12월 18일 (로이터) - 메모리 칩 제조업체 마이크론 테크놀로지가 미국의 수출 통제 강화, 중국의 소비자 수요 둔화, ...",
    "keywords": [],
    "companies": [
@@ -730,7 +726,7 @@
    "labels": [
     "정보"
    ],
-   "view_count": 5791,
+   "view_count": 5821,
    "summary": "월스트리트저널은 하워드 러트닉 미 상무장관의 상원 청문회 발언을 두고, 미국이 중국과의 무역전쟁을 우려해 첨단 AI 반도체 수출 통제를 강화하는...",
    "keywords": [],
    "companies": [
@@ -751,7 +747,7 @@
    "labels": [
     "정보"
    ],
-   "view_count": 8626,
+   "view_count": 8655,
    "summary": "로이터 통신은 소식통을 인용해 화웨이가 중국 AI 칩 시장에서 엔비디아에 맞서 점유율을 확대하기 위해 2027년 AI 칩 출하량을 올해의 두 배...",
    "keywords": [
     "엔비디아",
@@ -775,7 +771,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 26559,
+   "view_count": 26766,
    "summary": "일본은행(BOJ)은 시장 예상대로 기준금리를 기존 1.25%에서 1.50%로 25bp 인상함 - 이는 1995년 이후 가장 높은 수준이며, ...",
    "keywords": [],
    "companies": [],
@@ -794,37 +790,13 @@
    "labels": [
     "정보"
    ],
-   "view_count": 14768,
+   "view_count": 14787,
    "summary": "CNBC 통신에 따르면, 하워드 러트닉 미 상무장관의 의회 증언 당일 미 증시가 급등한 가운데, 엔비디아 옵션 시장에서는 2주 전 젠슨 황 C...",
    "keywords": [
     "엔비디아"
    ],
    "companies": [
     "NVDA"
-   ],
-   "is_top_story": false
-  },
-  {
-   "keyword": "엔비디아",
-   "title": "삼성전자: 엔비디아와 협력해 HDR10+ 게이밍 및 HDR10+ 어댑티브를 지포스 나우에 도입, 2027년 상반기 출시",
-   "source": "financial-juice",
-   "url": "https://www.saveticker.com/news/news_bJm8Np8hZX-d",
-   "date": "2026-12-18",
-   "time": "08:07",
-   "published_at": "2026-12-18T08:07:10+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [
-    "속보"
-   ],
-   "view_count": 881,
-   "summary": "",
-   "keywords": [
-    "엔비디아"
-   ],
-   "companies": [
-    "NVDA",
-    "005930"
    ],
    "is_top_story": false
   },
@@ -841,8 +813,29 @@
    "labels": [
     "속보"
    ],
-   "view_count": 52527,
+   "view_count": 52767,
    "summary": "중국 고객사들의 메모리 계약 해지설과 수출 규제에 따른 영향은? - 수출 규제와 중국 내 스마트폰·PC 부진이 단기 수요에 영향을 주고 있으며,...",
+   "keywords": [],
+   "companies": [
+    "MU"
+   ],
+   "is_top_story": true
+  },
+  {
+   "keyword": "",
+   "title": "마이크론 - 실적발표",
+   "source": "SAVE PICK",
+   "url": "https://www.saveticker.com/news/news_ZCdhdPLN9vfX",
+   "date": "2026-12-18",
+   "time": "06:05",
+   "published_at": "2026-12-18T06:05:09+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "실적"
+   ],
+   "view_count": 49011,
+   "summary": "2027 회계연도 2분기 가이던스 - 조정 EPS: 42.50~44.50달러 (예상: 42.03달러) - 조정 매출: 665억~695억 달러 (...",
    "keywords": [],
    "companies": [
     "MU"
@@ -851,6 +844,25 @@
   }
  ],
  "top_stories": [
+  {
+   "keyword": "",
+   "title": "(카더라) 오픈AI 상환 능력 우려에 금융사 대출 조건 강화",
+   "source": "파이낸셜타임스",
+   "url": "https://www.saveticker.com/news/news_LkDTmbSAkdRA",
+   "date": "2026-12-20",
+   "time": "20:25",
+   "published_at": "2026-12-20T20:25:24+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "정보"
+   ],
+   "view_count": 21749,
+   "summary": "파이낸셜타임스는 관계자를 인용해, 오픈AI의 적자와 투자 지출이 급증하면서 채무 상환 능력에 대한 우려가 커지자 금융사들이 반도체 담보 대출 조...",
+   "keywords": [],
+   "companies": [],
+   "is_top_story": true
+  },
   {
    "keyword": "",
    "title": "📌2026년 12월 4주 차 주요 일정",
@@ -864,7 +876,7 @@
    "labels": [
     "일정"
    ],
-   "view_count": 14635,
+   "view_count": 16599,
    "summary": "",
    "keywords": [],
    "companies": [],
@@ -883,7 +895,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 17761,
+   "view_count": 19301,
    "summary": "오라클이 오픈AI를 위해 미국 뉴멕시코주에 건설 중인 대규모 데이터센터 ‘프로젝트 주피터’의 전력 생산에 필요한 천연가스관 가동 목표일이 내년 ...",
    "keywords": [],
    "companies": [],
@@ -902,7 +914,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 26559,
+   "view_count": 26766,
    "summary": "일본은행(BOJ)은 시장 예상대로 기준금리를 기존 1.25%에서 1.50%로 25bp 인상함 - 이는 1995년 이후 가장 높은 수준이며, ...",
    "keywords": [],
    "companies": [],
@@ -921,8 +933,29 @@
    "labels": [
     "속보"
    ],
-   "view_count": 52527,
+   "view_count": 52767,
    "summary": "중국 고객사들의 메모리 계약 해지설과 수출 규제에 따른 영향은? - 수출 규제와 중국 내 스마트폰·PC 부진이 단기 수요에 영향을 주고 있으며,...",
+   "keywords": [],
+   "companies": [
+    "MU"
+   ],
+   "is_top_story": true
+  },
+  {
+   "keyword": "",
+   "title": "마이크론 - 실적발표",
+   "source": "SAVE PICK",
+   "url": "https://www.saveticker.com/news/news_ZCdhdPLN9vfX",
+   "date": "2026-12-18",
+   "time": "06:05",
+   "published_at": "2026-12-18T06:05:09+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "실적"
+   ],
+   "view_count": 49011,
+   "summary": "2027 회계연도 2분기 가이던스 - 조정 EPS: 42.50~44.50달러 (예상: 42.03달러) - 조정 매출: 665억~695억 달러 (...",
    "keywords": [],
    "companies": [
     "MU"
