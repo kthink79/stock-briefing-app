@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-24T01:39:52+09:00",
- "generated_at_kst": "2026-12-24(목) 01:39",
+ "generated_at": "2026-12-24T06:34:52+09:00",
+ "generated_at_kst": "2026-12-24(목) 06:34",
  "source": "네이버 금융 실시간 (polling.finance.naver.com)",
  "market": {
   "indices": {
@@ -37,14 +37,14 @@
    },
    "DOW": {
     "name": "다우존스",
-    "price": 49857.18,
+    "price": 50106.46,
     "prev_close": 49781.23,
-    "change": 75.95,
-    "pct": 0.15,
+    "change": 325.23,
+    "pct": 0.65,
     "currency": "USD",
-    "market_status": "OPEN",
-    "as_of": "2026-12-23T11:38:01-05:00",
-    "high": 49997.87,
+    "market_status": "CLOSE",
+    "as_of": "2026-12-23T16:20:01-05:00",
+    "high": 50118.84,
     "low": 49794.08,
     "open": 49840.13,
     "volume": null,
@@ -52,14 +52,14 @@
    },
    "NASDAQ": {
     "name": "나스닥 종합",
-    "price": 24841.86,
+    "price": 25028.96,
     "prev_close": 24745.98,
-    "change": 95.88,
-    "pct": 0.39,
+    "change": 282.98,
+    "pct": 1.14,
     "currency": "USD",
-    "market_status": "OPEN",
-    "as_of": "2026-12-23T11:38:01-05:00",
-    "high": 24899.41,
+    "market_status": "CLOSE",
+    "as_of": "2026-12-23T16:33:15-05:00",
+    "high": 25039.29,
     "low": 24659.3,
     "open": 24721.83,
     "volume": null,
@@ -67,14 +67,14 @@
    },
    "SP500": {
     "name": "S&P 500",
-    "price": 7331.54,
+    "price": 7378.44,
     "prev_close": 7318.07,
-    "change": 13.47,
-    "pct": 0.18,
+    "change": 60.37,
+    "pct": 0.82,
     "currency": "USD",
-    "market_status": "OPEN",
-    "as_of": "2026-12-23T11:38:01-05:00",
-    "high": 7347.93,
+    "market_status": "CLOSE",
+    "as_of": "2026-12-23T16:31:24-05:00",
+    "high": 7380.31,
     "low": 7301.82,
     "open": 7316.93,
     "volume": null,
@@ -82,14 +82,14 @@
    },
    "SOX": {
     "name": "필라델피아 반도체",
-    "price": 9649.38,
+    "price": 9831.27,
     "prev_close": 9662.64,
-    "change": -13.26,
-    "pct": -0.14,
+    "change": 168.63,
+    "pct": 1.75,
     "currency": "USD",
-    "market_status": "OPEN",
-    "as_of": "2026-12-23T11:38:01-05:00",
-    "high": 9697.75,
+    "market_status": "CLOSE",
+    "as_of": "2026-12-23T16:33:15-05:00",
+    "high": 9857.64,
     "low": 9499.32,
     "open": 9559.72,
     "volume": null,
@@ -99,34 +99,34 @@
   "rates": {
    "US10Y": {
     "name": "미국 국채 10년",
-    "price": 5.034,
-    "change": 0.0227,
-    "pct": 0.45,
+    "price": 5.018,
+    "change": 0.0065,
+    "pct": 0.13,
     "currency": null,
     "market_status": "OPEN",
-    "as_of": "2026-12-23T11:29:57-05:00",
-    "bp": 2.27
+    "as_of": "2026-12-23T16:27:31-05:00",
+    "bp": 0.65
    },
    "US2Y": {
     "name": "미국 국채 2년",
-    "price": 4.867,
-    "change": 0.0243,
-    "pct": 0.5,
+    "price": 4.861,
+    "change": 0.0179,
+    "pct": 0.37,
     "currency": null,
     "market_status": "OPEN",
-    "as_of": "2026-12-23T11:29:59-05:00",
-    "bp": 2.43
+    "as_of": "2026-12-23T16:28:06-05:00",
+    "bp": 1.79
    }
   },
   "fx": {
    "USDKRW": {
     "name": "미국 USD",
-    "price": 1339.4,
-    "change": 0.9,
-    "pct": 0.07,
+    "price": 1339.0,
+    "change": 0.5,
+    "pct": 0.04,
     "currency": null,
     "market_status": "OPEN",
-    "as_of": "2026-12-24T01:34:58+09:00"
+    "as_of": "2026-12-24T05:32:08+09:00"
    }
   },
   "stocks": {
@@ -331,93 +331,141 @@
    },
    "NVDA": {
     "name": "엔비디아",
-    "price": 135.91,
+    "price": 140.81,
     "prev_close": 134.93,
-    "change": 0.98,
-    "pct": 0.72,
+    "change": 5.88,
+    "pct": 4.36,
     "currency": "USD",
-    "market_status": "OPEN",
-    "as_of": "2026-12-23T11:38:00-05:00",
-    "high": 136.58,
+    "market_status": "CLOSE",
+    "as_of": "2026-12-23T16:00:00-05:00",
+    "high": 141.33,
     "low": 133.61,
-    "open": 134.02,
-    "volume": 70126608.0,
-    "market_value": 3261720000000.0
+    "open": 133.91,
+    "volume": 193630936.0,
+    "market_value": 3379440000000.0,
+    "extended": {
+     "session": "AFTER_MARKET",
+     "price": 140.54,
+     "pct": -0.19,
+     "change": -0.27,
+     "as_of": "2026-12-23T16:33:13-05:00",
+     "volume": null
+    }
    },
    "TSLA": {
     "name": "테슬라",
-    "price": 392.86,
+    "price": 394.02,
     "prev_close": 392.16,
-    "change": 0.7,
-    "pct": 0.18,
+    "change": 1.86,
+    "pct": 0.47,
     "currency": "USD",
-    "market_status": "OPEN",
-    "as_of": "2026-12-23T11:38:00-05:00",
-    "high": 392.98,
-    "low": 385.18,
-    "open": 391.39,
-    "volume": 10291833.0,
-    "market_value": 1552880486666.0
+    "market_status": "CLOSE",
+    "as_of": "2026-12-23T16:00:00-05:00",
+    "high": 394.99,
+    "low": 385.16,
+    "open": 391.64,
+    "volume": 20622777.0,
+    "market_value": 1557465685883.0,
+    "extended": {
+     "session": "AFTER_MARKET",
+     "price": 394.6,
+     "pct": 0.15,
+     "change": 0.58,
+     "as_of": "2026-12-23T16:33:09-05:00",
+     "volume": null
+    }
    },
    "AAPL": {
     "name": "애플",
-    "price": 341.28,
+    "price": 342.43,
     "prev_close": 341.54,
-    "change": -0.26,
-    "pct": -0.08,
+    "change": 0.89,
+    "pct": 0.26,
     "currency": "USD",
-    "market_status": "OPEN",
-    "as_of": "2026-12-23T11:38:00-05:00",
-    "high": 342.96,
+    "market_status": "CLOSE",
+    "as_of": "2026-12-23T16:00:00-05:00",
+    "high": 343.11,
     "low": 340.38,
-    "open": 342.76,
-    "volume": 5363495.0,
-    "market_value": 4959544526178.0
+    "open": 342.47,
+    "volume": 21955813.0,
+    "market_value": 4976255082260.0,
+    "extended": {
+     "session": "AFTER_MARKET",
+     "price": 342.35,
+     "pct": -0.02,
+     "change": -0.08,
+     "as_of": "2026-12-23T16:31:54-05:00",
+     "volume": null
+    }
    },
    "AMD": {
     "name": "AMD(어드밴스드 마이크로 디바이시스)",
-    "price": 475.64,
+    "price": 487.62,
     "prev_close": 475.64,
-    "change": 0.0,
-    "pct": 0.0,
+    "change": 11.98,
+    "pct": 2.52,
     "currency": "USD",
-    "market_status": "OPEN",
-    "as_of": "2026-12-23T11:38:00-05:00",
-    "high": 480.0,
+    "market_status": "CLOSE",
+    "as_of": "2026-12-23T16:00:00-05:00",
+    "high": 490.21,
     "low": 467.4,
     "open": 470.0,
-    "volume": 6015077.0,
-    "market_value": 780091100066.0
+    "volume": 14901951.0,
+    "market_value": 799739345333.0,
+    "extended": {
+     "session": "AFTER_MARKET",
+     "price": 487.51,
+     "pct": -0.02,
+     "change": -0.11,
+     "as_of": "2026-12-23T16:33:14-05:00",
+     "volume": null
+    }
    },
    "AVGO": {
     "name": "브로드컴",
-    "price": 395.18,
+    "price": 399.65,
     "prev_close": 388.94,
-    "change": 6.24,
-    "pct": 1.6,
+    "change": 10.71,
+    "pct": 2.75,
     "currency": "USD",
-    "market_status": "OPEN",
-    "as_of": "2026-12-23T11:38:00-05:00",
-    "high": 398.02,
+    "market_status": "CLOSE",
+    "as_of": "2026-12-23T16:00:00-05:00",
+    "high": 400.68,
     "low": 384.0,
-    "open": 385.0,
-    "volume": 6867480.0,
-    "market_value": 1890532233817.0
+    "open": 385.31,
+    "volume": 17873206.0,
+    "market_value": 1911916129494.0,
+    "extended": {
+     "session": "AFTER_MARKET",
+     "price": 400.53,
+     "pct": 0.22,
+     "change": 0.88,
+     "as_of": "2026-12-23T16:33:08-05:00",
+     "volume": null
+    }
    },
    "MU": {
     "name": "마이크론 테크놀로지",
-    "price": 764.98,
+    "price": 771.03,
     "prev_close": 773.92,
-    "change": -8.94,
-    "pct": -1.15,
+    "change": -2.89,
+    "pct": -0.37,
     "currency": "USD",
-    "market_status": "OPEN",
-    "as_of": "2026-12-23T11:38:00-05:00",
+    "market_status": "CLOSE",
+    "as_of": "2026-12-23T16:00:00-05:00",
     "high": 778.65,
-    "low": 755.54,
-    "open": 760.99,
-    "volume": 11941527.0,
-    "market_value": 864928520038.0
+    "low": 755.5,
+    "open": 760.97,
+    "volume": 22960548.0,
+    "market_value": 871768983248.0,
+    "extended": {
+     "session": "AFTER_MARKET",
+     "price": 770.56,
+     "pct": -0.06,
+     "change": -0.47,
+     "as_of": "2026-12-23T16:33:13-05:00",
+     "volume": null
+    }
    }
   },
   "policy_rates": {
@@ -430,7 +478,7 @@
     "url": "https://markets.newyorkfed.org/api/rates/unsecured/effr/last/1.json",
     "status": "ok",
     "stale": false,
-    "checked_at": "2026-12-24T01:38:03+09:00"
+    "checked_at": "2026-12-24T06:33:20+09:00"
    },
    "KR": {
     "rate": 3.25,
@@ -439,12 +487,12 @@
     "url": "https://www.bok.or.kr/portal/singl/baseRate/list.do?dataSeCd=01&menuNo=200643",
     "status": "ok",
     "stale": false,
-    "checked_at": "2026-12-24T01:38:03+09:00"
+    "checked_at": "2026-12-24T06:33:20+09:00"
    }
   },
   "session": {
    "kr": "CLOSE",
-   "us": "OPEN"
+   "us": "CLOSE"
   },
   "errors": []
  },
@@ -650,109 +698,157 @@
   },
   "NVDA": {
    "name": "엔비디아",
-   "price": 135.91,
+   "price": 140.81,
    "prev_close": 134.93,
-   "change": 0.98,
-   "pct": 0.72,
+   "change": 5.88,
+   "pct": 4.36,
    "currency": "USD",
-   "market_status": "OPEN",
-   "as_of": "2026-12-23T11:38:00-05:00",
-   "high": 136.58,
+   "market_status": "CLOSE",
+   "as_of": "2026-12-23T16:00:00-05:00",
+   "high": 141.33,
    "low": 133.61,
-   "open": 134.02,
-   "volume": 70126608.0,
-   "market_value": 3261720000000.0
+   "open": 133.91,
+   "volume": 193630936.0,
+   "market_value": 3379440000000.0,
+   "extended": {
+    "session": "AFTER_MARKET",
+    "price": 140.54,
+    "pct": -0.19,
+    "change": -0.27,
+    "as_of": "2026-12-23T16:33:13-05:00",
+    "volume": null
+   }
   },
   "TSLA": {
    "name": "테슬라",
-   "price": 392.86,
+   "price": 394.02,
    "prev_close": 392.16,
-   "change": 0.7,
-   "pct": 0.18,
+   "change": 1.86,
+   "pct": 0.47,
    "currency": "USD",
-   "market_status": "OPEN",
-   "as_of": "2026-12-23T11:38:00-05:00",
-   "high": 392.98,
-   "low": 385.18,
-   "open": 391.39,
-   "volume": 10291833.0,
-   "market_value": 1552880486666.0
+   "market_status": "CLOSE",
+   "as_of": "2026-12-23T16:00:00-05:00",
+   "high": 394.99,
+   "low": 385.16,
+   "open": 391.64,
+   "volume": 20622777.0,
+   "market_value": 1557465685883.0,
+   "extended": {
+    "session": "AFTER_MARKET",
+    "price": 394.6,
+    "pct": 0.15,
+    "change": 0.58,
+    "as_of": "2026-12-23T16:33:09-05:00",
+    "volume": null
+   }
   },
   "AAPL": {
    "name": "애플",
-   "price": 341.28,
+   "price": 342.43,
    "prev_close": 341.54,
-   "change": -0.26,
-   "pct": -0.08,
+   "change": 0.89,
+   "pct": 0.26,
    "currency": "USD",
-   "market_status": "OPEN",
-   "as_of": "2026-12-23T11:38:00-05:00",
-   "high": 342.96,
+   "market_status": "CLOSE",
+   "as_of": "2026-12-23T16:00:00-05:00",
+   "high": 343.11,
    "low": 340.38,
-   "open": 342.76,
-   "volume": 5363495.0,
-   "market_value": 4959544526178.0
+   "open": 342.47,
+   "volume": 21955813.0,
+   "market_value": 4976255082260.0,
+   "extended": {
+    "session": "AFTER_MARKET",
+    "price": 342.35,
+    "pct": -0.02,
+    "change": -0.08,
+    "as_of": "2026-12-23T16:31:54-05:00",
+    "volume": null
+   }
   },
   "AMD": {
    "name": "AMD(어드밴스드 마이크로 디바이시스)",
-   "price": 475.64,
+   "price": 487.62,
    "prev_close": 475.64,
-   "change": 0.0,
-   "pct": 0.0,
+   "change": 11.98,
+   "pct": 2.52,
    "currency": "USD",
-   "market_status": "OPEN",
-   "as_of": "2026-12-23T11:38:00-05:00",
-   "high": 480.0,
+   "market_status": "CLOSE",
+   "as_of": "2026-12-23T16:00:00-05:00",
+   "high": 490.21,
    "low": 467.4,
    "open": 470.0,
-   "volume": 6015077.0,
-   "market_value": 780091100066.0
+   "volume": 14901951.0,
+   "market_value": 799739345333.0,
+   "extended": {
+    "session": "AFTER_MARKET",
+    "price": 487.51,
+    "pct": -0.02,
+    "change": -0.11,
+    "as_of": "2026-12-23T16:33:14-05:00",
+    "volume": null
+   }
   },
   "AVGO": {
    "name": "브로드컴",
-   "price": 395.18,
+   "price": 399.65,
    "prev_close": 388.94,
-   "change": 6.24,
-   "pct": 1.6,
+   "change": 10.71,
+   "pct": 2.75,
    "currency": "USD",
-   "market_status": "OPEN",
-   "as_of": "2026-12-23T11:38:00-05:00",
-   "high": 398.02,
+   "market_status": "CLOSE",
+   "as_of": "2026-12-23T16:00:00-05:00",
+   "high": 400.68,
    "low": 384.0,
-   "open": 385.0,
-   "volume": 6867480.0,
-   "market_value": 1890532233817.0
+   "open": 385.31,
+   "volume": 17873206.0,
+   "market_value": 1911916129494.0,
+   "extended": {
+    "session": "AFTER_MARKET",
+    "price": 400.53,
+    "pct": 0.22,
+    "change": 0.88,
+    "as_of": "2026-12-23T16:33:08-05:00",
+    "volume": null
+   }
   },
   "MU": {
    "name": "마이크론 테크놀로지",
-   "price": 764.98,
+   "price": 771.03,
    "prev_close": 773.92,
-   "change": -8.94,
-   "pct": -1.15,
+   "change": -2.89,
+   "pct": -0.37,
    "currency": "USD",
-   "market_status": "OPEN",
-   "as_of": "2026-12-23T11:38:00-05:00",
+   "market_status": "CLOSE",
+   "as_of": "2026-12-23T16:00:00-05:00",
    "high": 778.65,
-   "low": 755.54,
-   "open": 760.99,
-   "volume": 11941527.0,
-   "market_value": 864928520038.0
+   "low": 755.5,
+   "open": 760.97,
+   "volume": 22960548.0,
+   "market_value": 871768983248.0,
+   "extended": {
+    "session": "AFTER_MARKET",
+    "price": 770.56,
+    "pct": -0.06,
+    "change": -0.47,
+    "as_of": "2026-12-23T16:33:13-05:00",
+    "volume": null
+   }
   }
  },
  "briefing": {
-  "headline": "미국 증시 마감: 다우 49,857.18 (+0.15%), 나스닥 24,841.86 (+0.39%), S&P500 7,331.54 (+0.18%), SOX 9,649.38 (-0.14%) / 코스피 5,223.44 (+0.97%), 코스닥 740.53 (-0.50%)",
+  "headline": "미국 증시 마감: 다우 50,106.46 (+0.65%), 나스닥 25,028.96 (+1.14%), S&P500 7,378.44 (+0.82%), SOX 9,831.27 (+1.75%) / 코스피 5,223.44 (+0.97%), 코스닥 740.53 (-0.50%)",
   "checkpoints": [
    {
     "title": "반도체·기술주 흐름",
-    "detail": "필라델피아 반도체 지수 9,649.38 (-0.14%), 추적 기술주 중 낙폭 최대는 마이크론 테크놀로지 -1.15%."
+    "detail": "필라델피아 반도체 지수 9,831.27 (+1.75%), 추적 기술주 중 낙폭 최대는 마이크론 테크놀로지 -0.37%."
    },
    {
     "title": "상대 강세 종목",
-    "detail": "추적 기술주 중 브로드컴 +1.60% (395.18) 가 가장 견조했습니다."
+    "detail": "추적 기술주 중 엔비디아 +4.36% (140.81) 가 가장 견조했습니다."
    },
    {
     "title": "금리·환율",
-    "detail": "미 10년물 5.034% (+2.27bp), 미 2년물 4.867%, 원/달러 1,339.40원 (+0.07%)."
+    "detail": "미 10년물 5.018% (+0.65bp), 미 2년물 4.861%, 원/달러 1,339.00원 (+0.04%)."
    },
    {
     "title": "국내 증시",
@@ -762,10 +858,10 @@
   "sector_news": [
    {
     "tag": "반도체",
-    "text": "트럼프 \"반도체 수출통제 법안, 대규모 무역전쟁 초래할 가능성 커\"",
+    "text": "[속보] 美·中 무역 휴전 내년 7월까지 6개월 연장… 반도체·희토류 전쟁 일단 피했다",
     "date": "2026-12-24",
-    "source": "뉴스핌",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1hREc4Y05hZXRXZERab2dBeWNDbTJ2akR6RkpHNEFuRTI5b1FqZnNvck5pLXRVa1FBZzA3eHZtTmhTMnRvZW1OSW1rRnFVU2RkUUlkSXotN243SmJj?oc=5"
+    "source": "조선일보",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONGlGQ3h3eEo4TkpDemVpR0tWRi1HM3ZZVWhMeDNzdVg0Y0xsV1RIZ1c3aWloMWQxX0VuMUhUb0E4dlNrUDBsVXhWbjZxWUlZSUlKSWJwNHJnUl9vSndXTjdiUm81NWZVQmxJMDRFbGliSkRYa0lheHR5bk5HRmRmdmphZm5QNEVha1hTOTBmQTUzZVkwOFJ3bExlVmRRQQ?oc=5"
    },
    {
     "tag": "국내증시",
@@ -776,10 +872,10 @@
    },
    {
     "tag": "AI",
-    "text": "현대차그룹 10조 원 규모 새만금 AI 데이터센터 건축허가…내년 3월 착공 본격화",
-    "date": "2026-12-23",
-    "source": "www.newscenterkorea.com",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA2UDJRMWl2dXcwTXJISjU3bUx1cWVkZGpzTWNqeER0b3g3T1ViY25ISjdZQ0ZzYzBiOVlsR0xiNDdlWnc0REN5UzJIS3JoZ0NLUmFDQXRKdjFPbV9uQkYtUUZCaWFlOFFNTFBBZ2RwX1l1UQ?oc=5"
+    "text": "中, 토종칩으로 美 수출통제 반격...韓 데이터센터도 쓴다? 外 [글로벌 비즈 브리핑]",
+    "date": "2026-12-24",
+    "source": "SBS Biz",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE02ZnJKZnFCTkN5a0VndDZWUmN4dmxORDdSaEpBbzVmUG53ZDRFdjVONDJVOGIyemFmSWZITkNVQU1TbHZuRDNiZ0pJckVlM184bGxF0gFYQVVfeXFMT2Z0eXdFeTU5cmxLV1pyTHJYQ0FoOEl1Mnc3ZkdJbllUMFFLaE0xVmFENW9FSEdUMnAxTm9SUXNkRGdVcC1zWGVJZG1LNEtfeW1aeWR5a3JOaw?oc=5"
    }
   ]
  }
