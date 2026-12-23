@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-23T07:30:42+09:00",
+ "generated_at": "2026-12-23T11:48:55+09:00",
  "source": "Google News RSS (news.google.com) + SAVE(세이브티커)",
  "match": [
   "엔비디아",
@@ -363,7 +363,8 @@
    ],
    "fetched_at": "2026-12-23T07:27:19+09:00",
    "keyword": "엔비디아",
-   "id": "trace_nvda"
+   "id": "trace_nvda",
+   "stale": true
   },
   "HBM": {
    "query": "HBM",
@@ -641,7 +642,8 @@
    ],
    "fetched_at": "2026-12-23T07:27:22+09:00",
    "keyword": "HBM",
-   "id": "trace_hbm"
+   "id": "trace_hbm",
+   "stale": true
   },
   "미국 이란 전쟁": {
    "query": "이란",
@@ -919,7 +921,8 @@
    ],
    "fetched_at": "2026-12-23T07:27:25+09:00",
    "keyword": "미국 이란 전쟁",
-   "id": "trace_iran"
+   "id": "trace_iran",
+   "stale": true
   },
   "트럼프": {
    "query": "트럼프",
@@ -1255,7 +1258,8 @@
    ],
    "fetched_at": "2026-12-23T07:27:28+09:00",
    "keyword": "트럼프",
-   "id": "trace_trump"
+   "id": "trace_trump",
+   "stale": true
   }
  },
  "sectors": [
@@ -1336,7 +1340,8 @@
     }
    ],
    "fetched_at": "2026-12-23T07:27:31+09:00",
-   "tag": "반도체"
+   "tag": "반도체",
+   "stale": true
   },
   {
    "query": "코스피 외국인",
@@ -1415,7 +1420,8 @@
     }
    ],
    "fetched_at": "2026-12-23T07:27:34+09:00",
-   "tag": "국내증시"
+   "tag": "국내증시",
+   "stale": true
   },
   {
    "query": "AI 데이터센터 투자",
@@ -1494,7 +1500,8 @@
     }
    ],
    "fetched_at": "2026-12-23T07:27:37+09:00",
-   "tag": "AI"
+   "tag": "AI",
+   "stale": true
   }
  ],
  "companies": {
@@ -1848,7 +1855,8 @@
     }
    ],
    "fetched_at": "2026-12-21T15:05:28+09:00",
-   "code": "035420"
+   "code": "035420",
+   "stale": true
   },
   "042700": {
    "query": "한미반도체 실적",
@@ -2380,7 +2388,8 @@
     }
    ],
    "fetched_at": "2026-12-21T09:29:42+09:00",
-   "code": "AVGO"
+   "code": "AVGO",
+   "stale": true
   },
   "MU": {
    "query": "마이크론 테크놀로지 실적",
@@ -2786,7 +2795,8 @@
     }
    ],
    "fetched_at": "2026-12-21T09:29:45+09:00",
-   "keyword": "반도체"
+   "keyword": "반도체",
+   "stale": true
   },
   "AI": {
    "query": "AI",
@@ -4532,7 +4542,8 @@
     }
    ],
    "fetched_at": "2026-12-21T06:16:18+09:00",
-   "keyword": "바이오"
+   "keyword": "바이오",
+   "stale": true
   },
   "우주항공": {
    "query": "우주항공",
@@ -4726,7 +4737,8 @@
     }
    ],
    "fetched_at": "2026-12-21T06:16:21+09:00",
-   "keyword": "메모리"
+   "keyword": "메모리",
+   "stale": true
   },
   "엔비디아": {
    "query": "엔비디아",
@@ -5543,8 +5555,8 @@
    ]
   },
   "added": {
-   "keywords": 11,
-   "companies": 1
+   "keywords": 0,
+   "companies": 0
   },
   "errors": [
    "SAVE 직접 조회 불가: Cloudflare 봇 차단(Just a moment) — 익명 요청으로는 접근 불가"
@@ -5556,9 +5568,22 @@
   "removed": 0,
   "buckets": {}
  },
- "errors": [],
+ "errors": [
+  "뉴스 수집 실패(엔비디아): HTTP 503 https://news.google.com/rss/search?q=%EC%97%94%EB%B9%84%EB%94%94%EC%95%84&hl=ko&gl=KR&ceid=KR%3Ako",
+  "뉴스 수집 실패(HBM): HTTP 503 https://news.google.com/rss/search?q=HBM&hl=ko&gl=KR&ceid=KR%3Ako",
+  "뉴스 수집 실패(미국 이란 전쟁): HTTP 503 https://news.google.com/rss/search?q=%EC%9D%B4%EB%9E%80&hl=ko&gl=KR&ceid=KR%3Ako",
+  "뉴스 수집 실패(트럼프): TimeoutError: The read operation timed out (https://news.google.com/rss/search?q=%ED%8A%B8%EB%9F%BC%ED%94%84&hl=ko&gl=KR&ceid=KR%3Ako)",
+  "뉴스 수집 실패(반도체): HTTP 503 https://news.google.com/rss/search?q=%EB%B0%98%EB%8F%84%EC%B2%B4+%EC%88%98%EC%B6%9C&hl=ko&gl=KR&ceid=KR%3Ako",
+  "뉴스 수집 실패(국내증시): TimeoutError: The read operation timed out (https://news.google.com/rss/search?q=%EC%BD%94%EC%8A%A4%ED%94%BC+%EC%99%B8%EA%B5%AD%EC%9D%B8&hl=ko&gl=KR&ceid=KR%3Ako)",
+  "뉴스 수집 실패(AI): TimeoutError: The read operation timed out (https://news.google.com/rss/search?q=AI+%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0+%ED%88%AC%EC%9E%90&hl=ko&gl=KR&ceid=KR%3Ako)",
+  "뉴스 수집 실패(NAVER 실적): HTTP 503 https://news.google.com/rss/search?q=NAVER+%EC%8B%A4%EC%A0%81&hl=ko&gl=KR&ceid=KR%3Ako",
+  "뉴스 수집 실패(브로드컴 실적): HTTP 503 https://news.google.com/rss/search?q=%EB%B8%8C%EB%A1%9C%EB%93%9C%EC%BB%B4+%EC%8B%A4%EC%A0%81&hl=ko&gl=KR&ceid=KR%3Ako",
+  "뉴스 수집 시간 예산 소진(반도체) — 직전 값 유지",
+  "뉴스 수집 시간 예산 소진(바이오) — 직전 값 유지",
+  "뉴스 수집 시간 예산 소진(메모리) — 직전 값 유지"
+ ],
  "briefing": {
-  "headline": "미국 증시 마감: 다우 49,781.23 (-0.04%), 나스닥 24,745.98 (-1.08%), S&P500 7,318.07 (-0.42%), SOX 9,662.64 (-4.57%) / 코스피 5,173.41 (-2.21%), 코스닥 744.27 (-1.97%)",
+  "headline": "미국 증시 마감: 다우 49,781.23 (-0.04%), 나스닥 24,745.98 (-1.08%), S&P500 7,318.07 (-0.42%), SOX 9,662.64 (-4.57%) / 코스피 5,209.13 (+0.69%), 코스닥 734.52 (-1.31%)",
   "checkpoints": [
    {
     "title": "반도체·기술주 흐름",
@@ -5570,11 +5595,11 @@
    },
    {
     "title": "금리·환율",
-    "detail": "미 10년물 5.020% (+1.06bp), 미 2년물 4.852%, 원/달러 1,339.00원 (+0.26%)."
+    "detail": "미 10년물 5.026% (+1.46bp), 미 2년물 4.850%, 원/달러 1,337.40원 (-0.08%)."
    },
    {
     "title": "국내 증시",
-    "detail": "국내 추적 종목 낙폭 최대는 한미반도체 -7.17%."
+    "detail": "국내 추적 종목 낙폭 최대는 현대차 -1.42%."
    }
   ],
   "sector_news": [
