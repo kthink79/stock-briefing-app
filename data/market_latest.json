@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-25T09:56:36+09:00",
- "generated_at_kst": "2026-12-25(금) 09:56",
+ "generated_at": "2026-12-25T16:27:48+09:00",
+ "generated_at_kst": "2026-12-25(금) 16:27",
  "source": "네이버 금융 실시간 (polling.finance.naver.com)",
  "market": {
   "indices": {
@@ -121,12 +121,12 @@
   "fx": {
    "USDKRW": {
     "name": "미국 USD",
-    "price": 1333.9,
-    "change": -4.6,
-    "pct": -0.34,
+    "price": 1337.0,
+    "change": -1.5,
+    "pct": -0.11,
     "currency": null,
     "market_status": "OPEN",
-    "as_of": "2026-12-25T09:44:50+09:00"
+    "as_of": "2026-12-25T16:15:52+09:00"
    }
   },
   "stocks": {
@@ -341,14 +341,14 @@
     "high": 143.57,
     "low": 139.88,
     "open": 140.02,
-    "volume": 116643337.0,
+    "volume": 116821516.0,
     "market_value": 3403920000000.0,
     "extended": {
      "session": "AFTER_MARKET",
      "price": 140.86,
      "pct": -0.68,
      "change": -0.97,
-     "as_of": "2026-12-24T16:59:52-05:00",
+     "as_of": "2026-12-24T20:00:00-05:00",
      "volume": null
     }
    },
@@ -364,14 +364,14 @@
     "high": 399.5,
     "low": 393.0,
     "open": 399.25,
-    "volume": 13744185.0,
+    "volume": 13762933.0,
     "market_value": 1555489306910.0,
     "extended": {
      "session": "AFTER_MARKET",
      "price": 392.14,
      "pct": -0.35,
      "change": -1.38,
-     "as_of": "2026-12-24T16:59:59-05:00",
+     "as_of": "2026-12-24T20:00:00-05:00",
      "volume": null
     }
    },
@@ -387,14 +387,14 @@
     "high": 345.83,
     "low": 342.6,
     "open": 343.58,
-    "volume": 12926028.0,
+    "volume": 12929927.0,
     "market_value": 5023339351940.0,
     "extended": {
      "session": "AFTER_MARKET",
      "price": 345.53,
      "pct": -0.04,
      "change": -0.14,
-     "as_of": "2026-12-24T16:59:51-05:00",
+     "as_of": "2026-12-24T20:00:00-05:00",
      "volume": null
     }
    },
@@ -410,14 +410,14 @@
     "high": 492.17,
     "low": 478.03,
     "open": 484.7,
-    "volume": 9134527.0,
+    "volume": 9151990.0,
     "market_value": 789045976456.0,
     "extended": {
      "session": "AFTER_MARKET",
      "price": 479.7,
      "pct": -0.29,
      "change": -1.4,
-     "as_of": "2026-12-24T16:58:55-05:00",
+     "as_of": "2026-12-24T20:00:00-05:00",
      "volume": null
     }
    },
@@ -433,14 +433,14 @@
     "high": 401.18,
     "low": 396.32,
     "open": 400.01,
-    "volume": 9749538.0,
+    "volume": 9754935.0,
     "market_value": 1905840479589.0,
     "extended": {
      "session": "AFTER_MARKET",
      "price": 396.79,
      "pct": -0.4,
      "change": -1.59,
-     "as_of": "2026-12-24T16:58:24-05:00",
+     "as_of": "2026-12-24T20:00:00-05:00",
      "volume": null
     }
    },
@@ -456,14 +456,14 @@
     "high": 783.35,
     "low": 755.28,
     "open": 765.02,
-    "volume": 15581045.0,
+    "volume": 15601336.0,
     "market_value": 859512682224.0,
     "extended": {
      "session": "AFTER_MARKET",
      "price": 757.34,
      "pct": -0.37,
      "change": -2.85,
-     "as_of": "2026-12-24T16:59:50-05:00",
+     "as_of": "2026-12-24T20:00:00-05:00",
      "volume": null
     }
    }
@@ -478,7 +478,7 @@
     "url": "https://markets.newyorkfed.org/api/rates/unsecured/effr/last/1.json",
     "status": "ok",
     "stale": false,
-    "checked_at": "2026-12-25T09:53:09+09:00"
+    "checked_at": "2026-12-25T16:25:17+09:00"
    },
    "KR": {
     "rate": 3.25,
@@ -487,7 +487,7 @@
     "url": "https://www.bok.or.kr/portal/singl/baseRate/list.do?dataSeCd=01&menuNo=200643",
     "status": "ok",
     "stale": false,
-    "checked_at": "2026-12-25T09:53:09+09:00"
+    "checked_at": "2026-12-25T16:25:17+09:00"
    }
   },
   "session": {
@@ -708,14 +708,14 @@
    "high": 143.57,
    "low": 139.88,
    "open": 140.02,
-   "volume": 116643337.0,
+   "volume": 116821516.0,
    "market_value": 3403920000000.0,
    "extended": {
     "session": "AFTER_MARKET",
     "price": 140.86,
     "pct": -0.68,
     "change": -0.97,
-    "as_of": "2026-12-24T16:59:52-05:00",
+    "as_of": "2026-12-24T20:00:00-05:00",
     "volume": null
    }
   },
@@ -731,14 +731,14 @@
    "high": 399.5,
    "low": 393.0,
    "open": 399.25,
-   "volume": 13744185.0,
+   "volume": 13762933.0,
    "market_value": 1555489306910.0,
    "extended": {
     "session": "AFTER_MARKET",
     "price": 392.14,
     "pct": -0.35,
     "change": -1.38,
-    "as_of": "2026-12-24T16:59:59-05:00",
+    "as_of": "2026-12-24T20:00:00-05:00",
     "volume": null
    }
   },
@@ -754,14 +754,14 @@
    "high": 345.83,
    "low": 342.6,
    "open": 343.58,
-   "volume": 12926028.0,
+   "volume": 12929927.0,
    "market_value": 5023339351940.0,
    "extended": {
     "session": "AFTER_MARKET",
     "price": 345.53,
     "pct": -0.04,
     "change": -0.14,
-    "as_of": "2026-12-24T16:59:51-05:00",
+    "as_of": "2026-12-24T20:00:00-05:00",
     "volume": null
    }
   },
@@ -777,14 +777,14 @@
    "high": 492.17,
    "low": 478.03,
    "open": 484.7,
-   "volume": 9134527.0,
+   "volume": 9151990.0,
    "market_value": 789045976456.0,
    "extended": {
     "session": "AFTER_MARKET",
     "price": 479.7,
     "pct": -0.29,
     "change": -1.4,
-    "as_of": "2026-12-24T16:58:55-05:00",
+    "as_of": "2026-12-24T20:00:00-05:00",
     "volume": null
    }
   },
@@ -800,14 +800,14 @@
    "high": 401.18,
    "low": 396.32,
    "open": 400.01,
-   "volume": 9749538.0,
+   "volume": 9754935.0,
    "market_value": 1905840479589.0,
    "extended": {
     "session": "AFTER_MARKET",
     "price": 396.79,
     "pct": -0.4,
     "change": -1.59,
-    "as_of": "2026-12-24T16:58:24-05:00",
+    "as_of": "2026-12-24T20:00:00-05:00",
     "volume": null
    }
   },
@@ -823,14 +823,14 @@
    "high": 783.35,
    "low": 755.28,
    "open": 765.02,
-   "volume": 15581045.0,
+   "volume": 15601336.0,
    "market_value": 859512682224.0,
    "extended": {
     "session": "AFTER_MARKET",
     "price": 757.34,
     "pct": -0.37,
     "change": -2.85,
-    "as_of": "2026-12-24T16:59:50-05:00",
+    "as_of": "2026-12-24T20:00:00-05:00",
     "volume": null
    }
   }
@@ -848,7 +848,7 @@
    },
    {
     "title": "금리·환율",
-    "detail": "미 10년물 5.028% (-0.04bp), 미 2년물 4.856%, 원/달러 1,333.90원 (-0.34%)."
+    "detail": "미 10년물 5.028% (-0.04bp), 미 2년물 4.856%, 원/달러 1,337.00원 (-0.11%)."
    },
    {
     "title": "국내 증시",
@@ -858,10 +858,10 @@
   "sector_news": [
    {
     "tag": "반도체",
-    "text": "“대규모 무역전쟁” 우려하더니…트럼프, 반도체 수출금지법 서명?",
+    "text": "[도쿄증시-마감] 美 반도체 수출 규제 강화 우려 속 약보합",
     "date": "2026-12-25",
-    "source": "에너지경제신문",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5kT2JBd0U3RVN2RXdTeS11VlBTWUNjaHlJc3d6RDFsOWZBdW92anRoTGlXV2pVV2Zsb3NDOVNuTGUwUTNLblNEYmxERE4tNkpXWG1DRmlUb0dRakJlVXY4WGh3?oc=5"
+    "source": "KB Think",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1OVWcxZzF3dWFXbWhDRXo5emFsanAyM2tYWTlHSlVJWVpzV1Z6RFl0U0RVaFhoUFpQdHpVNUwzN0RIdi1IUDBpZHRGa0N6RWVpYklXVm9ndkJyOHFtUE9xQTZKeUJiUXY5a2RGVXUzaWlWdw?oc=5"
    },
    {
     "tag": "국내증시",
@@ -872,10 +872,10 @@
    },
    {
     "tag": "AI",
-    "text": "[2026 키워드-데이터센터] AI 연산 수요에 車는 투자, 조선·철강은 수주",
+    "text": "손정의 700조 AI 승부수 제동…美 AI 데이터센터 자회사 상장 보류",
     "date": "2026-12-25",
-    "source": "FETV",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FT2JOMGlNUXB2NXVHQXh4dnp2VS1wVHNsajN4cEd0eks1aDlKX2x4T0ktX1JVeUt4dHhsdGxhRTBueVh5MnVTRHRpcUVpclp5X0U3S1hCVUVoZ2hSM0RCZm40NGxqeUpW?oc=5"
+    "source": "이데일리",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTFhOV2EyWmJlVE9sdGViNUphcEZuVkY1SFZ4RFVfWXhCQ0NFeVc4OXFLeDZRb3Y1aVpCa1RBLXlmWnlwWks0M1JVVjBTeXE1V09zRmFyUGtOZU53azdyY191eW5rc1U2TFU1QWFQNm5pQ3U1ZVRFcjV4eTlZa0hJcA?oc=5"
    }
   ]
  }
