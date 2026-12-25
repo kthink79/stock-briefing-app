@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-26T00:01:46+09:00",
- "generated_at_kst": "2026-12-26(토) 00:01",
+ "generated_at": "2026-12-26T05:30:29+09:00",
+ "generated_at_kst": "2026-12-26(토) 05:30",
  "source": "네이버 금융 실시간 (polling.finance.naver.com)",
  "market": {
   "indices": {
@@ -478,7 +478,7 @@
     "url": "https://markets.newyorkfed.org/api/rates/unsecured/effr/last/1.json",
     "status": "ok",
     "stale": false,
-    "checked_at": "2026-12-26T00:00:04+09:00"
+    "checked_at": "2026-12-26T05:28:46+09:00"
    },
    "KR": {
     "rate": 3.25,
@@ -487,7 +487,7 @@
     "url": "https://www.bok.or.kr/portal/singl/baseRate/list.do?dataSeCd=01&menuNo=200643",
     "status": "ok",
     "stale": false,
-    "checked_at": "2026-12-26T00:00:04+09:00"
+    "checked_at": "2026-12-26T05:28:46+09:00"
    }
   },
   "session": {
@@ -858,17 +858,17 @@
   "sector_news": [
    {
     "tag": "반도체",
-    "text": "트럼프 \"반도체 수출통제법 곧 서명\"...중국, 보복 예고",
-    "date": "2026-12-25",
-    "source": "YTN",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LdmdvZUM1TXdwUFlWRE5EZDJvb3ZSUDRKa0dHa3JwT3ZiSVpXekF6aEhlMzVGWnpacklFYXdac1FKZkdUS25YUFZyM3hJU0pYbGFNR1NfcTlRdWRGYXc?oc=5"
+    "text": "트럼프 \"반도체 수출통제법 곧 서명\"…거부권 시사 하루만에 백기",
+    "date": "2026-12-26",
+    "source": "머니투데이",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PdERNQkVkNnpTUkg2MTNfWHd1enJ4LThVaGxGQkhyanM5S3g0RDVPTnFUandtcGFIQVkzY19oUk9QNEFnelI5ZmlxWFpNWDFza1NuM2lkZ2ZWbXgyd0Z3alNKM3h5aWxk0gFuQVVfeXFMTlpQckJhYXUxNkpab2pmUlEyRXcxaWRTR19XN09aeGZucmtNUFd3TklTV3BTclMweU5rRkY4bElrb0xNRzhmaXNtUkdhVzE4Q05LRFVLb2Vnang4Skc1MkticDJBTWlYSVQ0T3JPWFE?oc=5"
    },
    {
     "tag": "국내증시",
-    "text": "[포인트뉴스] 외국인 매도에 발목…산타랠리 기대 못 미친 코스피 外",
-    "date": "2026-12-24",
-    "source": "연합뉴스TV",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94Y0ZYUzAwellRS0xqczM5dXd2eGZxR3hoTlZhRjk2VW5SZmpZUGZybzBaQno5VnFsMVljaDgzVDRHa2htZ096ZjZzTEFITWllbTVOamtCeHZzZ3BwZzFUVTlSaU1COXM?oc=5"
+    "text": "외국인 14조 순매도에 사라진 ‘산타 랠리’… 내년 불확실성 이어질듯",
+    "date": "2026-12-26",
+    "source": "동아일보",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1RY1cza2tjck9UeGFTbEJjX2kxRFBFMG05ZE5HLWQ4NnhMUU80dEhTQXU0WDFQbzEzbTVQbW1fUjFpV2dKUzJqbEpNcEl3aHNQRF84a3JNeUFGRzVyT1p2eXdBOEtzSVpvbHJ5c05yTTVnU3RyMHfSAWZBVV95cUxNWUxjaVMwS3dYMmczdHRFQkQ4enJFODlyUmNhSm9lV0ZQdUxxLS1vVlllb1JwaXR6bWRNazRVYnBLbWtEckZCbHNjUk02UmZjeFJzZGo5ZG5wYjFyR0s0dS01aUFWLVE?oc=5"
    },
    {
     "tag": "AI",
