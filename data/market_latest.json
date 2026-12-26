@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-27T03:22:27+09:00",
- "generated_at_kst": "2026-12-27(일) 03:22",
+ "generated_at": "2026-12-27T07:09:46+09:00",
+ "generated_at_kst": "2026-12-27(일) 07:09",
  "source": "네이버 금융 실시간 (polling.finance.naver.com)",
  "market": {
   "indices": {
@@ -478,7 +478,7 @@
     "url": "https://markets.newyorkfed.org/api/rates/unsecured/effr/last/1.json",
     "status": "ok",
     "stale": false,
-    "checked_at": "2026-12-27T03:21:02+09:00"
+    "checked_at": "2026-12-27T07:07:05+09:00"
    },
    "KR": {
     "rate": 3.25,
@@ -487,7 +487,7 @@
     "url": "https://www.bok.or.kr/portal/singl/baseRate/list.do?dataSeCd=01&menuNo=200643",
     "status": "ok",
     "stale": false,
-    "checked_at": "2026-12-27T03:21:02+09:00"
+    "checked_at": "2026-12-27T07:07:05+09:00"
    }
   },
   "session": {
@@ -858,10 +858,10 @@
   "sector_news": [
    {
     "tag": "반도체",
-    "text": "중국 \"미국, 반도체 수출통제법 시행하면 단호히 반격\"",
-    "date": "2026-12-26",
-    "source": "YTN",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BWXdaVllXZmoyTVJ2TlY4ZTV2VS1icXNSU212d21EajdVQVdITU9WV2RTZmM0M2phRUIxX3d4bUpUWTJTem5vbUI2eWpaX2F1SkR2TUZCenNvUW96TFE?oc=5"
+    "text": "3배 늘어난 반도체 수출, 85% 5개국 쏠림…\"아세안·인도로 저변 넓혀야\"",
+    "date": "2026-12-27",
+    "source": "머니투데이",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1kS2pnbzBLUXpXTjdhckRLdzdDVVRSSXl3ekdGUTRKS2RLN0kzZ1VEYkRRZ24xSVpnU29rM3AzdjdDT2FHS1FVS0dwSEsxMk1mZ2xIam1GRnJYZThoanJvNTg4bHZZdXJHeWow0gFwQVVfeXFMUEFhRnlyVG51RWVtclhmcmFMdnE4cHk5dV9haHRTTElyNzVaSDR4NmVpc3hBWmRxMTEwU2RQeFIydk1CU1FlSXUycG1KbnpaOFY5OTBRWXpZcF9LLXF6QXpKQ3NDbVgtdmtXMTI1d1hCRA?oc=5"
    },
    {
     "tag": "국내증시",
@@ -872,10 +872,10 @@
    },
    {
     "tag": "AI",
-    "text": "AI 호황 2027년에도 이어질까…데이터센터 투자는 수익성 검증대",
+    "text": "엔비디아, 올해만 700억 달러 투자...AI의 '중앙은행'",
     "date": "2026-12-27",
-    "source": "뉴시스",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5NjlEakJGU3JSRlZvY1RmLXE3cjA0bUgwSWJzUkNkMFZWN0l2dm1fa0hxeDczNzg1MTB6UXJGQl91V29JN0VFYThsR0VsRkFhaHJrNVlkeFc3QW52X09zd9IBeEFVX3lxTE1mUDU0ZXNHYkpHTV9hQms2UGFVNzZkc04zSXhrY1h3WWh5bkdYd3U4MVVITE5ZX1VEb3JNc1VLelVMc1dDMlgwOFFsYjl1MXRSbHRNTzZsTnVpb1NEbC1SSjBHT0NBWGpnUWRYUzdIMXI0S3RfRUNjWg?oc=5"
+    "source": "헬로티",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBFYTh2T1N6aDZQRmlKSkllLV9qWFBIa2xKbGU2Mk5uUW1RbnoyangyOXRtWFZVX1dNSUFlVldXVGZHNzdqc2dxbUEzUzBXcFV4bmYzUUdzYWRCYzNZbHVF?oc=5"
    }
   ]
  }
