@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-26T05:30:29+09:00",
- "generated_at_kst": "2026-12-26(토) 05:30",
+ "generated_at": "2026-12-26T09:29:37+09:00",
+ "generated_at_kst": "2026-12-26(토) 09:29",
  "source": "네이버 금융 실시간 (polling.finance.naver.com)",
  "market": {
   "indices": {
@@ -121,12 +121,12 @@
   "fx": {
    "USDKRW": {
     "name": "미국 USD",
-    "price": 1339.5,
-    "change": 1.0,
-    "pct": 0.07,
+    "price": 1341.0,
+    "change": 2.5,
+    "pct": 0.19,
     "currency": null,
     "market_status": "OPEN",
-    "as_of": "2026-12-25T23:06:21+09:00"
+    "as_of": "2026-12-26T09:08:51+09:00"
    }
   },
   "stocks": {
@@ -478,7 +478,7 @@
     "url": "https://markets.newyorkfed.org/api/rates/unsecured/effr/last/1.json",
     "status": "ok",
     "stale": false,
-    "checked_at": "2026-12-26T05:28:46+09:00"
+    "checked_at": "2026-12-26T09:26:28+09:00"
    },
    "KR": {
     "rate": 3.25,
@@ -487,7 +487,7 @@
     "url": "https://www.bok.or.kr/portal/singl/baseRate/list.do?dataSeCd=01&menuNo=200643",
     "status": "ok",
     "stale": false,
-    "checked_at": "2026-12-26T05:28:46+09:00"
+    "checked_at": "2026-12-26T09:26:28+09:00"
    }
   },
   "session": {
@@ -848,7 +848,7 @@
    },
    {
     "title": "금리·환율",
-    "detail": "미 10년물 5.028% (-0.04bp), 미 2년물 4.856%, 원/달러 1,339.50원 (+0.07%)."
+    "detail": "미 10년물 5.028% (-0.04bp), 미 2년물 4.856%, 원/달러 1,341.00원 (+0.19%)."
    },
    {
     "title": "국내 증시",
@@ -865,10 +865,10 @@
    },
    {
     "tag": "국내증시",
-    "text": "외국인 14조 순매도에 사라진 ‘산타 랠리’… 내년 불확실성 이어질듯",
+    "text": "코스피 보유 비중 8개월래 최저…“반도체 이익 전망 안정돼야”",
     "date": "2026-12-26",
-    "source": "동아일보",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1RY1cza2tjck9UeGFTbEJjX2kxRFBFMG05ZE5HLWQ4NnhMUU80dEhTQXU0WDFQbzEzbTVQbW1fUjFpV2dKUzJqbEpNcEl3aHNQRF84a3JNeUFGRzVyT1p2eXdBOEtzSVpvbHJ5c05yTTVnU3RyMHfSAWZBVV95cUxNWUxjaVMwS3dYMmczdHRFQkQ4enJFODlyUmNhSm9lV0ZQdUxxLS1vVlllb1JwaXR6bWRNazRVYnBLbWtEckZCbHNjUk02UmZjeFJzZGo5ZG5wYjFyR0s0dS01aUFWLVE?oc=5"
+    "source": "월요신문",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KdVE1YldXb2FFVzkyZ3JPbl9sTGMxUlFYZV9MX0hzOVdOQU1HeG9YUVZXdnVrbUlybzZmenJ5ZnZ0TVdvSmdYS3RxckZOSUJwVDgtVWw5bW0yTXJRNmFkc3hfLTh0U1Zyb3c?oc=5"
    },
    {
     "tag": "AI",
