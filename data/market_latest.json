@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-26T15:30:20+09:00",
- "generated_at_kst": "2026-12-26(토) 15:30",
+ "generated_at": "2026-12-26T22:38:14+09:00",
+ "generated_at_kst": "2026-12-26(토) 22:38",
  "source": "네이버 금융 실시간 (polling.finance.naver.com)",
  "market": {
   "indices": {
@@ -478,7 +478,7 @@
     "url": "https://markets.newyorkfed.org/api/rates/unsecured/effr/last/1.json",
     "status": "ok",
     "stale": false,
-    "checked_at": "2026-12-26T15:27:00+09:00"
+    "checked_at": "2026-12-26T22:36:27+09:00"
    },
    "KR": {
     "rate": 3.25,
@@ -487,7 +487,7 @@
     "url": "https://www.bok.or.kr/portal/singl/baseRate/list.do?dataSeCd=01&menuNo=200643",
     "status": "ok",
     "stale": false,
-    "checked_at": "2026-12-26T15:27:00+09:00"
+    "checked_at": "2026-12-26T22:36:27+09:00"
    }
   },
   "session": {
@@ -858,24 +858,24 @@
   "sector_news": [
    {
     "tag": "반도체",
-    "text": "美·中 반도체 수출 규제 강화 파장…공급망 재편 속 주목할 핵심주 3선",
+    "text": "반도체 수출 비중 51.8% 첫 돌파…다른 품목과 격차 확대",
     "date": "2026-12-26",
-    "source": "글로벌이코노믹",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcXVES1hFZGlUNi1pUzQ2WFZZNGpqcXhYTkNTREFxeTExRnJIb2NEZE8zdXcwYzBac2k1MTltR1JHMjc0ZDZYWkhuQTc1emtWNFBfbzUyUnROV3pQOTdzbkJhcTJtYUhWcWhRWGhLMUVxWXFhTzVSWDIyZHZKRWlhcEhn?oc=5"
+    "source": "센머니",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9hdTMzdDRpMkVQenpWclNHdjl3bGgtZ3dYNk43Y2pTTmpsRVV2UDI4aERKQ2NHa0dJRzFwSVJ1QmZpdm1rdURSQ2diT1FrSGlSem43NnJ4X3JaVExCd0ptSllHS2haZGhrdDBySQ?oc=5"
    },
    {
     "tag": "국내증시",
-    "text": "[마켓] 외국인 올해 232조 순매도…JP모건 코스피 전망 하향",
+    "text": "외국인 '셀 코리아'에 코스피 지분율 37%대…반도체 매도 집중",
     "date": "2026-12-26",
-    "source": "자본시장뉴스",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zSFZPWHBBVVlSSjA0VHZ4cmRIanpLcXNFME1WWl9zSHFHYVJrdVdJODlTMVlBRi1SR1drNXJIblZnV202ck8zckRLdm5wYTVlWkZkUGdTRDNHRDA4bkxYbkNtMmVCTzMz?oc=5"
+    "source": "데일리톱텐",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ObEJuWVF1Q2xTbEMzWmQ3enYtaG1qOUVGLW9HNjdXMmtKdWoyNDl3Z3IyQjlNdURya2piMGpSdjZvbjBtcE9Nb0JrVWo4ZzdlYmNxU19oUVVvbjdyTjBOci00WkNFMWM?oc=5"
    },
    {
     "tag": "AI",
-    "text": "AI 데이터센터 투자 경쟁의 그늘…S&P 신용평가에 기업 부채 부담 부각",
+    "text": "'오픈AI 올인' 소프트뱅크, 데이터센터 자회사 상장 보류...차입 부담 커져",
     "date": "2026-12-26",
-    "source": "제민일보",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1BaTlZdE9RX1EtZVQwc3dWSkJQLUtXSlpwUml3THFlbVhCTXRtME5jOHNmbVhtRlN6OHk3d2l0WnJOSTJOOUsyRFV3ZGc2SlJKeHJTYkt5ZlU5dGpFU3hHcGZVNGU4QWc?oc=5"
+    "source": "AI타임스",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9GeWJHUUZINXVSVGItUDlCOU1LWlVSWTJmT3UtbUxhNTVjSFdJZmlzaWI5azdIMzYzMWNrMGUxcDNMUzBtd2JsSnl0RHJMX0tybE5LZnBpN0ZzamEwQlhuZUc0NTctM2hnRUE?oc=5"
    }
   ]
  }
