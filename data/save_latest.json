@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "source": "SAVE(세이브티커) saveticker.com",
- "fetched_at": "2026-12-27T08:42:59+09:00",
+ "fetched_at": "2026-12-27T21:42:06+09:00",
  "fetched_via": "browser-session",
  "interests": {
   "keywords": [
@@ -17,8 +17,126 @@
    "NVDA"
   ]
  },
- "count": 40,
+ "count": 39,
  "news": [
+  {
+   "keyword": "",
+   "title": "[로이터 뉴스 스케줄] 그리니치 표준시 1100시/미 동부시간 0600시",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_F5HjgeJaFJTM",
+   "date": "2026-12-27",
+   "time": "20:04",
+   "published_at": "2026-12-27T20:04:10+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [
+    "종합"
+   ],
+   "view_count": 115,
+   "summary": "로이터 텍스트 서비스의 주요 기사와 예정된 보도 계획을 그리니치표준시 1100시/미 동부시간 0600시 기준으로 전한다. 뉴스와 행사 전체 일정...",
+   "keywords": [],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "",
+   "title": "[2보] 수요 부진 지속에 중국 산업 이익 증가율, 11월 3개월 만의 최저치로 둔화",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_pa1997dAhKen",
+   "date": "2026-12-27",
+   "time": "11:42",
+   "published_at": "2026-12-27T11:42:24+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [],
+   "view_count": 227,
+   "summary": "11월 산업 이익 전년 동월 대비 4.9% 증가…10월에는 20.1% 증가 1~11월 산업 이익 전년 동기 대비 14.8% 증가…1~10월에...",
+   "keywords": [],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "",
+   "title": "머스크, 스페이스X가 미국 아동 계좌를 신청한 이들에게 주식 2주를 이전할 것이라고 밝혀",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_Qjq1SlnVmfKE",
+   "date": "2026-12-27",
+   "time": "11:26",
+   "published_at": "2026-12-27T11:26:16+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [],
+   "view_count": 516,
+   "summary": "12월 26일 (로이터) - 일론 머스크는 토요일 스페이스X SPCX.O가 지난주 첫 이체 이후 계좌가 신청된 미국 내 모든 아동에게 가능한 한...",
+   "keywords": [],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "HBM",
+   "title": "[3보] SK하이닉스, 삼성과의 경쟁 격화 속 HBM4E 칩 생산 시작",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_Sk0bGJXwvuXS",
+   "date": "2026-12-27",
+   "time": "09:00",
+   "published_at": "2026-12-27T09:00:26+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [],
+   "view_count": 2169,
+   "summary": "애널리스트 논평 추가, 4~5문단 서울, 12월 27일 (로이터) - 한국의 SK하이닉스는 일요일 차세대 8단 HBM4E 칩 생산을 시작했다...",
+   "keywords": [
+    "HBM"
+   ],
+   "companies": [
+    "000660"
+   ],
+   "is_top_story": false
+  },
+  {
+   "keyword": "HBM",
+   "title": "SK하이닉스, 차세대 HBM4E 개발 완료 및 양산 돌입",
+   "source": "SAVE PICK",
+   "url": "https://www.saveticker.com/news/news_IRULYeo_v8Ai",
+   "date": "2026-12-27",
+   "time": "08:56",
+   "published_at": "2026-12-27T08:56:17+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "정보"
+   ],
+   "view_count": 21217,
+   "summary": "SK하이닉스는 27일 차세대 AI용 초고성능 D램인 'HBM4E' 개발을 완료하고 당초 계획보다 일찍 양산에 돌입했다고 발표함 - 이번에 양...",
+   "keywords": [
+    "HBM"
+   ],
+   "companies": [
+    "000660"
+   ],
+   "is_top_story": false
+  },
+  {
+   "keyword": "HBM",
+   "title": "SK하이닉스, 변화하는 고객 수요에 선제적으로 대응하기 위해 8단 적층 HBM4E 착수",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_6H-NJbcS98J_",
+   "date": "2026-12-27",
+   "time": "08:44",
+   "published_at": "2026-12-27T08:44:17+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [],
+   "view_count": 808,
+   "summary": "서울, 12월 27일 (로이터) - 한국의 SK하이닉스는 일요일 고객 수요 변화에 대응하기 위해 차세대 8단 HBM4E 인공지능 메모리 칩 개발...",
+   "keywords": [
+    "HBM"
+   ],
+   "companies": [
+    "000660"
+   ],
+   "is_top_story": false
+  },
   {
    "keyword": "HBM",
    "title": "SK하이닉스, ‘HBM4E’ 개발 완료 및 양산 시작",
@@ -30,7 +148,7 @@
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 143,
+   "view_count": 787,
    "summary": "변화하는 고객 수요에 선제적으로 대응하기 위한 32Gb D램 기반 8단 HBM4E 조기 양산 핀당 16Gbps를 초과하는 업계 최고 수준의 ...",
    "keywords": [
     "HBM"
@@ -42,7 +160,7 @@
   },
   {
    "keyword": "미국 이란 전쟁",
-   "title": "[9보] 민병대 위협 이후 이라크, 보안군 최고 경계 태세",
+   "title": "[10보] 민병대 위협 이후 이라크, 보안군 최고 경계 태세",
    "source": "로이터",
    "url": "https://www.saveticker.com/news/news_6dl7QVn2xsed",
    "date": "2026-12-26",
@@ -51,8 +169,8 @@
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 485,
-   "summary": "카타이브 헤즈볼라, 미국 대사관 인근 주민들에게 멀리 이동하라고 경고 이란의 지원을 받는 단체, 이라크 총리 자이디와 대치 상태 내무장관...",
+   "view_count": 533,
+   "summary": "4항에 카타이브 헤즈볼라 성명 추가 카타이브 헤즈볼라, 미국 대사관 인근 주민들에게 멀리 이동하라고 경고 이란의 지원을 받는 무장단체, ...",
    "keywords": [
     "미국 이란 전쟁"
    ],
@@ -70,7 +188,7 @@
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 414,
+   "view_count": 445,
    "summary": "카타이브 헤즈볼라, 미국 대사관 인근 주민들에게 멀리 이동하라고 경고 이란의 지원을 받는 무장단체, 이라크 총리 자이디와 대치 중 내무장...",
    "keywords": [
     "미국 이란 전쟁"
@@ -91,7 +209,7 @@
    "labels": [
     "종합"
    ],
-   "view_count": 211,
+   "view_count": 244,
    "summary": "로이터 텍스트 서비스의 주요 기사와 예정된 취재 계획을 그리니치표준시 11시/미 동부시간 06시 기준으로 전한다. 뉴스와 행사 전체 일정은 Re...",
    "keywords": [],
    "companies": [],
@@ -110,7 +228,7 @@
    "labels": [
     "정보"
    ],
-   "view_count": 7122,
+   "view_count": 9043,
    "summary": "트럼프 대통령이 중재한 이틀간의 성탄절 휴전이 끝난 지 몇 시간 만에 러시아가 우크라이나 수도 키이우에 탄도미사일 공격을 재개함 - 이번 공...",
    "keywords": [
     "트럼프"
@@ -131,7 +249,7 @@
    "labels": [
     "종합"
    ],
-   "view_count": 230,
+   "view_count": 247,
    "summary": "로이터 텍스트 서비스의 주요 뉴스와 예정된 취재 계획을 GMT 오전 6시/SGT 오후 2시 현재 전한다. 뉴스와 행사 전체 일정은 Reuters...",
    "keywords": [],
    "companies": [],
@@ -148,7 +266,7 @@
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 2133,
+   "view_count": 2294,
    "summary": "서울, 12월 26일 (로이터) - 이재명 대통령은 토요일 서울이 잠수함용 핵연료 확보를 위해 워싱턴과 협상을 계속하는 가운데 한국이 곧 핵추진...",
    "keywords": [],
    "companies": [],
@@ -165,7 +283,7 @@
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 1803,
+   "view_count": 1851,
    "summary": "베이징, 12월 25일 (로이터) - 중국 상무부는 금요일 미국의 수출 통제 법안이 법률로 제정되면 중국은 “단호한 대응 조치를 확실히 취할 것...",
    "keywords": [],
    "companies": [],
@@ -184,7 +302,7 @@
    "labels": [
     "정보"
    ],
-   "view_count": 4016,
+   "view_count": 4478,
    "summary": "블룸버그 통신은 소식통을 인용해, 소프트뱅크가 미국 오하이오주에서 5,000억 달러 규모의 AI 데이터센터 개발을 주도하는 자회사 SB에너지의 ...",
    "keywords": [],
    "companies": [],
@@ -201,7 +319,7 @@
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 680,
+   "view_count": 702,
    "summary": "종가 업데이트 상하이, 12월 25일 (로이터) - 금요일 중국 우량주가 하락해 한 주간 2.2% 떨어졌다. 이는 두 달 만에 가장 큰 주간...",
    "keywords": [],
    "companies": [],
@@ -220,7 +338,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 1065,
+   "view_count": 1095,
    "summary": "",
    "keywords": [
     "트럼프"
@@ -241,7 +359,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 544,
+   "view_count": 553,
    "summary": "",
    "keywords": [
     "트럼프"
@@ -260,7 +378,7 @@
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 796,
+   "view_count": 826,
    "summary": "카니시카 싱 기자 워싱턴, 12월 24일 (로이터) - 도널드 트럼프 미국 대통령은 크리스마스이브에 의회가 만장일치로 통과시킨, 중국의 첨단...",
    "keywords": [
     "트럼프"
@@ -281,7 +399,7 @@
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 333,
+   "view_count": 339,
    "summary": "상하이, 12월 25일 (로이터) - 첨단 AI 칩과 반도체 제조 장비에 대한 중국의 접근을 제한하는 미국의 규제가 강화될 가능성이 위험 선호를...",
    "keywords": [],
    "companies": [],
@@ -298,7 +416,7 @@
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 990,
+   "view_count": 1020,
    "summary": "밀수를 막기 위해 칩 추적을 요구하는 법안 첨단 칩 수출에 대한 의회의 권한 강화 중국이 희토류 수출 제한을 검토했다고 로이터가 보도 ...",
    "keywords": [
     "트럼프"
@@ -308,103 +426,6 @@
     "AMD",
     "AVGO"
    ],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "미국의 칩 규제가 무역 긴장의 재고조를 위협하면서 중국 위안화 약세",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_aRYLusKn_Tgp",
-   "date": "2026-12-25",
-   "time": "12:20",
-   "published_at": "2026-12-25T12:20:18+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [],
-   "view_count": 267,
-   "summary": "상하이, 12월 25일 (로이터) - 중국이 첨단 AI 칩에 접근하는 것을 미국이 더 강하게 제한할 것이라는 전망이 투자심리를 해치면서 금요일 ...",
-   "keywords": [],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "트럼프",
-   "title": "트럼프 “오늘 밤 반도체 수출 규제 법안 읽어볼 것”",
-   "source": "SAVE PICK",
-   "url": "https://www.saveticker.com/news/news_NSlf--fRkKBf",
-   "date": "2026-12-25",
-   "time": "09:54",
-   "published_at": "2026-12-25T09:54:59+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE PICK",
-   "labels": [
-    "정보"
-   ],
-   "view_count": 21510,
-   "summary": "트럼프 대통령은 플로리다에서 기자들과 만나 반도체 수출 규제 법안에 서명하겠다는 입장을 재확인하면서도, 세부 사항 중 상당 부분은 “대통령에게 ...",
-   "keywords": [
-    "트럼프"
-   ],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "트럼프",
-   "title": "트럼프 대통령: 미국 탄광을 활성화할 100% 관세를 무연탄 수입품에 부과하는 서류에 방금 서명",
-   "source": "financial-juice",
-   "url": "https://www.saveticker.com/news/news_jqwaCpqfQuS2",
-   "date": "2026-12-25",
-   "time": "09:09",
-   "published_at": "2026-12-25T09:09:09+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [
-    "속보"
-   ],
-   "view_count": 669,
-   "summary": "",
-   "keywords": [
-    "트럼프"
-   ],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "트럼프",
-   "title": "트럼프 대통령, 칩 수출 법안을 읽고 법률로 서명할 계획이라고 밝혀",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_1iVxUFZAkzga",
-   "date": "2026-12-25",
-   "time": "07:37",
-   "published_at": "2026-12-25T07:37:13+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [],
-   "view_count": 1154,
-   "summary": "플로리다주 팜비치, 12월 24일 (로이터) - 트럼프 대통령은 중국의 미국산 첨단 AI 칩 접근에 대한 제한을 강화하는 법안을 목요일 밤 읽을...",
-   "keywords": [
-    "트럼프"
-   ],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "[로이터 뉴스 스케줄] 그리니치 표준시 오후 10시/싱가포르 표준시 오전 6시",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_Oi15mbic3ZtD",
-   "date": "2026-12-25",
-   "time": "07:01",
-   "published_at": "2026-12-25T07:01:14+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [
-    "종합"
-   ],
-   "view_count": 61,
-   "summary": "로이터 텍스트 서비스의 주요 기사와 예정된 보도 계획을 그리니치표준시 오후 10시/싱가포르표준시 오전 6시 기준으로 전한다. 뉴스와 행사의 전체...",
-   "keywords": [],
-   "companies": [],
    "is_top_story": false
   },
   {
@@ -418,7 +439,7 @@
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 2155,
+   "view_count": 2192,
    "summary": "트럼프 대통령이 법안에 서명하겠다고 밝혀 내용 업데이트 코트니 로즌 기자 12월 24일(로이터) - 도널드 트럼프 미국 대통령은 중국의 ...",
    "keywords": [
     "트럼프"
@@ -441,8 +462,8 @@
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 454,
-   "summary": "날짜 변경, 1·2문단 업데이트\\n\\n\\n12월 24일 (로이터) - 도널드 트럼프 대통령이 중국의 첨단 미국산 AI 칩 접근에 대한 제한을 강화하는...",
+   "view_count": 471,
+   "summary": "날짜 변경, 1·2문단 업데이트 12월 24일 (로이터) - 도널드 트럼프 대통령이 중국의 첨단 미국산 AI 칩 접근에 대한 제한을 강화하는...",
    "keywords": [
     "트럼프"
    ],
@@ -465,7 +486,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 41880,
+   "view_count": 45491,
    "summary": "트럼프 대통령은 24일(현지시간) NBC뉴스와의 전화 인터뷰에서 미 의회가 만장일치로 통과시킨 '수출통제 현대화법안'이 여러 문제를 일으킬 수 ...",
    "keywords": [
     "트럼프"
@@ -486,7 +507,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 853,
+   "view_count": 870,
    "summary": "",
    "keywords": [
     "엔비디아"
@@ -510,7 +531,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 330,
+   "view_count": 334,
    "summary": "",
    "keywords": [
     "엔비디아"
@@ -533,7 +554,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 262,
+   "view_count": 266,
    "summary": "",
    "keywords": [
     "엔비디아"
@@ -554,7 +575,7 @@
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 543,
+   "view_count": 545,
    "summary": "로이터 통신은 소식통을 인용해, 인도 세무당국이 고급형 OLED TV 부품의 관세 회피 의혹과 관련해 이달 초 삼성전자 서남아시아 총괄을 비롯...",
    "keywords": [],
    "companies": [
@@ -573,7 +594,7 @@
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 87,
+   "view_count": 88,
    "summary": "인도 세무 당국, 일부 TV 부품을 잘못 분류한 혐의로 삼성 조사 삼성은 법규를 준수하고 있으며 당국에 협조하고 있다고 밝혔다 다른 세무...",
    "keywords": [],
    "companies": [
@@ -594,7 +615,7 @@
    "labels": [
     "정보"
    ],
-   "view_count": 9564,
+   "view_count": 9653,
    "summary": "뉴욕타임스는 법원 문서와 재무 기록, 무역 자료 등을 분석한 결과, 엔비디아의 첨단 AI 반도체가 중국으로 밀반입되는 과정에서 오랜 협력사인 슈...",
    "keywords": [
     "엔비디아"
@@ -615,7 +636,7 @@
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 106,
+   "view_count": 107,
    "summary": "종가 반영 업데이트 도쿄, 12월 24일 (로이터) - 일본 닛케이 주가 평균은 목요일 상승해 이틀 연속 하락세를 끊었다. 밤사이 기술주가 ...",
    "keywords": [],
    "companies": [
@@ -636,7 +657,7 @@
    "labels": [
     "정보"
    ],
-   "view_count": 1809,
+   "view_count": 1833,
    "summary": "싱가포르 당국이 엔비디아 반도체의 중국 밀수 의혹의 중심에 있는 메가스피드 인터내셔널을 형사 기소하기로 함 - 법원에 제출된 서류에 따르면 ...",
    "keywords": [
     "엔비디아"
@@ -659,7 +680,7 @@
    "labels": [
     "정보"
    ],
-   "view_count": 14851,
+   "view_count": 15222,
    "summary": "미·중 양국이 무역 휴전을 내년 7월 10일까지 연장한 가운데, 중국은 인민일보 논평을 통해 미국이 첨단 반도체와 제조 장비에 대한 수출 규제를...",
    "keywords": [],
    "companies": [],
@@ -678,8 +699,8 @@
    "labels": [
     "정보"
    ],
-   "view_count": 14349,
-   "summary": "서울경제는 업계 관계자들을 인용해, \\n삼성전자와 SK하이닉스가 글로벌 빅테크와 맺는 메모리 반도체 장기 공급계약 기간을 기존 5년에서 최장 7년...",
+   "view_count": 14473,
+   "summary": "서울경제는 업계 관계자들을 인용해, 삼성전자와 SK하이닉스가 글로벌 빅테크와 맺는 메모리 반도체 장기 공급계약 기간을 기존 5년에서 최장 7년...",
    "keywords": [],
    "companies": [
     "000660",
@@ -729,67 +750,6 @@
   },
   {
    "keyword": "",
-   "title": "기술주가 미국 동종주를 따라 오르고 유가 하락이 투자심리를 북돋우면서 일본 닛케이 상승",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_op7GABti1g7k",
-   "date": "2026-12-24",
-   "time": "11:36",
-   "published_at": "2026-12-24T11:36:40+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [],
-   "view_count": 121,
-   "summary": "도쿄, 12월 24일 (로이터) - 일본 닛케이 주가지수는 목요일 상승해 이틀 연속 하락세를 끊었다. 기술주가 밤사이 미국 동종 주...",
-   "keywords": [],
-   "companies": [
-    "NVDA"
-   ],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "[3보] 한국 법원, SK 최태원 이혼 합의 유지…수년간 이어진 다툼 종결",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_H-T40773hMVw",
-   "date": "2026-12-24",
-   "time": "10:49",
-   "published_at": "2026-12-24T10:49:11+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [],
-   "view_count": 324,
-   "summary": "3번째 문단의 사건 배경 추가 조이스 리 기자 서울, 12월 24일 (로이터) - 한국 대법원은 목요일 SK그룹 최태원 회장에게 전 부인...",
-   "keywords": [],
-   "companies": [
-    "000660"
-   ],
-   "is_top_story": false
-  },
-  {
-   "keyword": "엔비디아",
-   "title": "PwC 미국 대표, 사내 행사 무대서 젠슨 황과 음주로 내부 우려",
-   "source": "파이낸셜타임스",
-   "url": "https://www.saveticker.com/news/news_E7T1CjbWz8mD",
-   "date": "2026-12-24",
-   "time": "08:22",
-   "published_at": "2026-12-24T08:22:59+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE PICK",
-   "labels": [
-    "정보"
-   ],
-   "view_count": 4312,
-   "summary": "파이낸셜타임스(FT)는 소식통을 인용해, 엔비디아의 외부감사를 맡은 PwC의 폴 그릭스 미국 대표가 지난 10월 사내 행사 무대에서 젠슨 황 엔...",
-   "keywords": [
-    "엔비디아"
-   ],
-   "companies": [
-    "NVDA"
-   ],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
    "title": "SK하이닉스, AI·반도체 펀드에 13조 4,000억 원 출자 결정",
    "source": "SAVE PICK",
    "url": "https://www.saveticker.com/news/news_GY9eMQ1Ttgfd",
@@ -801,7 +761,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 29289,
+   "view_count": 29618,
    "summary": "SK하이닉스는 23일 이사회에서 AI 산업의 장기 성장에 따른 수혜와 투자 수익 확대를 위해 AI·반도체 펀드에 100억 달러(약 13조 4,0...",
    "keywords": [],
    "companies": [
@@ -822,11 +782,30 @@
    "labels": [
     "속보"
    ],
-   "view_count": 21308,
+   "view_count": 21462,
    "summary": "트럼프 대통령은 ‘2026년 농업법’ 서명식에서 미국의 반도체 생산·수출 방침과 민주당과의 협력 의지를 밝히고, 중국과의 무역 합의 연장을 발표...",
    "keywords": [
     "트럼프"
    ],
+   "companies": [],
+   "is_top_story": true
+  },
+  {
+   "keyword": "",
+   "title": "미·중 무역 휴전 6개월 연장…2027년 7월 10일까지",
+   "source": "SAVE PICK",
+   "url": "https://www.saveticker.com/news/news_ZR-82rqDLebu",
+   "date": "2026-12-24",
+   "time": "05:53",
+   "published_at": "2026-12-24T05:53:09+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "속보"
+   ],
+   "view_count": 13040,
+   "summary": "베센트 미 재무장관과 그리어 미 무역대표부(USTR) 대표는 공동성명을 통해 미국과 중국이 '부산 합의'를 2027년 7월 10일까지 6개월 연...",
+   "keywords": [],
    "companies": [],
    "is_top_story": true
   }
@@ -845,7 +824,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 41880,
+   "view_count": 45491,
    "summary": "트럼프 대통령은 24일(현지시간) NBC뉴스와의 전화 인터뷰에서 미 의회가 만장일치로 통과시킨 '수출통제 현대화법안'이 여러 문제를 일으킬 수 ...",
    "keywords": [
     "트럼프"
@@ -866,7 +845,7 @@
    "labels": [
     "정보"
    ],
-   "view_count": 14851,
+   "view_count": 15222,
    "summary": "미·중 양국이 무역 휴전을 내년 7월 10일까지 연장한 가운데, 중국은 인민일보 논평을 통해 미국이 첨단 반도체와 제조 장비에 대한 수출 규제를...",
    "keywords": [],
    "companies": [],
@@ -885,7 +864,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 29289,
+   "view_count": 29618,
    "summary": "SK하이닉스는 23일 이사회에서 AI 산업의 장기 성장에 따른 수혜와 투자 수익 확대를 위해 AI·반도체 펀드에 100억 달러(약 13조 4,0...",
    "keywords": [],
    "companies": [
@@ -906,11 +885,30 @@
    "labels": [
     "속보"
    ],
-   "view_count": 21308,
+   "view_count": 21462,
    "summary": "트럼프 대통령은 ‘2026년 농업법’ 서명식에서 미국의 반도체 생산·수출 방침과 민주당과의 협력 의지를 밝히고, 중국과의 무역 합의 연장을 발표...",
    "keywords": [
     "트럼프"
    ],
+   "companies": [],
+   "is_top_story": true
+  },
+  {
+   "keyword": "",
+   "title": "미·중 무역 휴전 6개월 연장…2027년 7월 10일까지",
+   "source": "SAVE PICK",
+   "url": "https://www.saveticker.com/news/news_ZR-82rqDLebu",
+   "date": "2026-12-24",
+   "time": "05:53",
+   "published_at": "2026-12-24T05:53:09+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "속보"
+   ],
+   "view_count": 13040,
+   "summary": "베센트 미 재무장관과 그리어 미 무역대표부(USTR) 대표는 공동성명을 통해 미국과 중국이 '부산 합의'를 2027년 7월 10일까지 6개월 연...",
+   "keywords": [],
    "companies": [],
    "is_top_story": true
   }
