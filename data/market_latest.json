@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-27T16:38:11+09:00",
- "generated_at_kst": "2026-12-27(일) 16:38",
+ "generated_at": "2026-12-27T23:48:27+09:00",
+ "generated_at_kst": "2026-12-27(일) 23:48",
  "source": "네이버 금융 실시간 (polling.finance.naver.com)",
  "market": {
   "indices": {
@@ -478,7 +478,7 @@
     "url": "https://markets.newyorkfed.org/api/rates/unsecured/effr/last/1.json",
     "status": "ok",
     "stale": false,
-    "checked_at": "2026-12-27T16:36:27+09:00"
+    "checked_at": "2026-12-27T23:46:32+09:00"
    },
    "KR": {
     "rate": 3.25,
@@ -487,7 +487,7 @@
     "url": "https://www.bok.or.kr/portal/singl/baseRate/list.do?dataSeCd=01&menuNo=200643",
     "status": "ok",
     "stale": false,
-    "checked_at": "2026-12-27T16:36:27+09:00"
+    "checked_at": "2026-12-27T23:46:32+09:00"
    }
   },
   "session": {
@@ -858,24 +858,24 @@
   "sector_news": [
    {
     "tag": "반도체",
-    "text": "[미중 관세전쟁] 美 의회, 中 AI칩 수출통제 강화…무역휴전 무너지나",
+    "text": "美 반도체 봉쇄 서명 D-4…中 희토류 보복 엄포에 韓 차·방산 긴장",
     "date": "2026-12-27",
-    "source": "넘버스",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9HQlRYcEM2NTNiSGc1MGNYRHVOaXVTb1VuQ1VOSkVWSVVPeC1BaElCdmZrbkc3N3RWQWluM00ycUtYM3Nkd2cyeVF3dG54eDJTcU0xX01FZnpYdDJ2NDV2RTVFLTk3Z0ZHRVdn?oc=5"
+    "source": "이데일리",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPelptYnZWM29VS3VnUDR1NlE5eHpxYzhJWkgyRi1lZ0FvS0JlaDVKU1VmRnktc184TmlBQkwzOFlQbHVaRG5HWGVZeGIwUnZFcGFpbmc3RGxJeTEtejQ5eE1ucDA0RWhpNjV4Rl96WjQ4SEtjdVNSV2VpeG9jUXFyVA?oc=5"
    },
    {
     "tag": "국내증시",
-    "text": "외국인 '팔자' 행진에…코스피 보유 비중 8개월 만에 최저",
+    "text": "코스피, 한 주간 1.86% 올라 5240선…올해 마지막 주 배당락·외국인 수급 주목",
     "date": "2026-12-27",
-    "source": "뉴시스",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5JRHVtNFRhRG1sNWVpVkhqQXh1cHdjMjM0QWZ5ZG8tekNHMXl0X0hvUW5hZnpfMEltc2M3ODFjdzBaWTdsRlBlUG8tVkl3ZVpVaUg0Mng3NVJlSVVhaWJ4btIBeEFVX3lxTE5nTDdoTk9nZUp4YXhCVHY3SVUtWFBpdUpWU2VxUWU5a1ljR2ZNeTBfRUFiclVtSjdXS2Z5OTJOVDJIRDFQX1Yya0oxclZWRWVVLUw5UmZLMUNSWmk4UFZmRGhVSnYxM0w1cXo3ekhIWHRKWUlQUk0xSA?oc=5"
+    "source": "펜앤마이크",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10ZG5VTHdraFZyRm9yZjVROUZ4Sk9MOGV2Ti1YanEtNktMNTFkU1BsTHduNE41RGxPeTQyLTFpZGJhTlNCeU9uT3MwWVk3YTA0UmRTS0NaQUVGOVlhSUZsRkVicUxkd1o4cVRN0gFvQVVfeXFMUGJ5UktPSzhPd0RWdEZpcDBqRU53TUctUmRDallWdllJd0trd18wWE5SQ1RBS1lnNTFyWEhBNVhCTzBkTVNJdDZISndCSlBzU3R6MWk0bDU2NVlCcVNGX01wbk53VW5rZUlmay1meTkw?oc=5"
    },
    {
     "tag": "AI",
-    "text": "M7 가고 하이퍼스케일러 뜬다…월가가 찍은 2027년 기술주",
+    "text": "삼성이 19조 베팅한 AI 냉각시장…반도체 넘어 ′열 관리′ 전쟁",
     "date": "2026-12-27",
-    "source": "아주경제",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1abmc5UDBwUDN3ZEdYM0d6X0xIUTdtWXlPclc2emdZLWQ5M21yOFY3UVZQSExfU1BUeTJPMU44cW5VZnk3MXRkbUlGSmktNm1oVTE5OEd4NmhDUQ?oc=5"
+    "source": "KPI뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1GYk9UNlpzd2NZQWt5bkNKM0N2b3Z6TE5PbHExSlVDZS1wMmVtdlozcHNEM0diVV9Rb1hwS0VkVVBXRGtyamxoaEZzaG1OOFA0X01EcTdLb9IBU0FVX3lxTE0yTVk1bUFTM2tjQllPS0FCNTdUQ04zb1YwTXJQTGV1dGhJQWVGd2I5WHZ0eGR6MUtvSGRYLXE0Z2pwbEg4RElFVzdaNFNfa2I1MTdJ?oc=5"
    }
   ]
  }
