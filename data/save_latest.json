@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "source": "SAVE(세이브티커) saveticker.com",
- "fetched_at": "2026-12-29T21:37:47+09:00",
+ "fetched_at": "2026-12-30T08:43:39+09:00",
  "fetched_via": "browser-session",
  "interests": {
   "keywords": [
@@ -21,358 +21,458 @@
  "news": [
   {
    "keyword": "",
-   "title": "[외환] 투자자들이 쿠바 공습을 대수롭지 않게 받아들이면서 랠리 후 숨 고르는 달러",
+   "title": "[곡물] 중국 수요에 무역 긴장 우려 완화되며 대두 급등",
    "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_eN_88a56yUXz",
-   "date": "2026-12-29",
-   "time": "21:33",
-   "published_at": "2026-12-29T21:33:21+09:00",
+   "url": "https://www.saveticker.com/news/news_5PHIFoAscPTH",
+   "date": "2026-12-30",
+   "time": "08:34",
+   "published_at": "2026-12-30T08:34:18+09:00",
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [
     "시황/분석"
    ],
-   "view_count": 0,
-   "summary": "미국 초반 가격을 반영해 업데이트 달러 지수, 8.2% 상승하며 2022년 이후 최대 연간 상승폭 기록 전망 CME 페드워치 도구에 따르...",
+   "view_count": 23,
+   "summary": "미국 종가 반영 업데이트 시카고, 12월 29일 (로이터) - 애널리스트들은 화요일 시카고 대두 선물이 반등해 전날 하락세 이후 안정을 찾았...",
    "keywords": [],
    "companies": [],
    "is_top_story": false
   },
   {
    "keyword": "",
-   "title": "럼 제조업체 페르노리카르, 미국의 공습 이후 쿠바 상황 주시",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_tqxMgpi3CqHE",
-   "date": "2026-12-29",
-   "time": "21:22",
-   "published_at": "2026-12-29T21:22:24+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [],
-   "view_count": 39,
-   "summary": "도미니크 비달롱 기자 파리, 12월 29일 (로이터) - 1990년대부터 쿠바 정부와 합작해 쿠바산 럼을 생산해 온 페르노리카르(PERP.P...",
-   "keywords": [],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "쿠바 공습에 대한 시장 반응이 누그러지면서 파운드화 소폭 상승",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_G1nnQgIu-6hl",
-   "date": "2026-12-29",
-   "time": "20:47",
-   "published_at": "2026-12-29T20:47:14+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [],
-   "view_count": 29,
-   "summary": "12월 29일 (로이터) - 화요일 파운드화는 달러 대비 소폭 상승했지만 최근 몇 주간의 거래 범위 안에 머물렀다. 투자자들이 지정학적 위험과 ...",
-   "keywords": [],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "[미국증시] AI 거래와 쿠바 불안이 지속되면서 미국 주가지수 선물 하락; 수익률 급등",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_Lz82lsDyCJdu",
-   "date": "2026-12-29",
-   "time": "20:24",
-   "published_at": "2026-12-29T20:24:38+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [
-    "종합"
-   ],
-   "view_count": 202,
-   "summary": "미국, 영국 및 유럽 주식시장에 관한 로이터 라이브 블로그를 보려면 LIVE/를 클릭하거나 뉴스 창에 LIVE/를 입력하라. 선물 하락: 다...",
-   "keywords": [],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "미국 이란 전쟁",
-   "title": "[2보] 영국, 증거 부족을 이유로 쿠바에 대한 미국의 공격 지지할 수 없다고 밝혀",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_0Uk0o9Ve2IiU",
-   "date": "2026-12-29",
-   "time": "20:15",
-   "published_at": "2026-12-29T20:15:19+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [],
-   "view_count": 86,
-   "summary": "프랑스 입장과의 비교, 영국의 이란 입장에 관한 배경, 미국과의 관계에 대한 밀리밴드의 발언으로 업데이트, 두 번째 문단 이후 새 문단 12...",
-   "keywords": [
-    "미국 이란 전쟁"
-   ],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "인사이트-마두로의 보안군은 베네수엘라를 공포에 떨게 했다. 미국은 그들을 ‘입 다물게’ 하면서도 현직에 두고 있다.",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_Ytle0a7bYe_a",
-   "date": "2026-12-29",
-   "time": "20:07",
-   "published_at": "2026-12-29T20:07:13+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [],
-   "view_count": 72,
-   "summary": "사라 키노시안, 마리아나 파라가 카라카스, 12월 29일 (로이터) - 니콜라스 마두로는 베네수엘라의 권위주의 대통령으로 거의 13년간 재임...",
-   "keywords": [],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "트럼프",
-   "title": "특별 보도-베네수엘라 전리품을 차지하려는 트럼프 대통령 측근들의 쟁탈전 내부",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_I2LA8heR6L6U",
-   "date": "2026-12-29",
-   "time": "20:06",
-   "published_at": "2026-12-29T20:06:32+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [],
-   "view_count": 228,
-   "summary": "더 많은 로이터 스페셜 리포트를 보려면 SPECIAL/을 클릭하라 사라 키노시안, 알렉산드라 울머, 존 쉬프먼, 마리아나 파라가 기자 카...",
-   "keywords": [
-    "트럼프"
-   ],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "[로이터 뉴스 스케줄] 그리니치 표준시 오전 11시/미 동부시간 오전 6시",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_cv6W99VwixBb",
-   "date": "2026-12-29",
-   "time": "20:01",
-   "published_at": "2026-12-29T20:01:16+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [
-    "종합"
-   ],
-   "view_count": 27,
-   "summary": "로이터 텍스트 서비스의 주요 기사와 예정된 보도 계획을 그리니치 표준시 오전 11시/미 동부시간 오전 6시 기준으로 전한다. 전체 뉴스 및 행사...",
-   "keywords": [],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "종말 경고와 데이터 센터 반대에도 AI, 2026년 앞서 질주",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_zl4NbqRUWXWl",
-   "date": "2026-12-29",
-   "time": "20:00",
-   "published_at": "2026-12-29T20:00:38+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [],
-   "view_count": 174,
-   "summary": "아디티야 소니 기자 12월 29일(로이터) - 올해 AI는 더 똑똑해지고, 더 수익성이 높아졌으며, 통제하기도 더 어려워졌다. 급속한 발전과...",
-   "keywords": [],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "트럼프",
-   "title": "펜타닐과 메스암페타민으로 가장 큰 타격을 입은 주에서 미국 마약 기소 건수 급감",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_t-Oe7k22F2gI",
-   "date": "2026-12-29",
-   "time": "20:00",
-   "published_at": "2026-12-29T20:00:37+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [],
-   "view_count": 29,
-   "summary": "트럼프 대통령 재임 중 웨스트버지니아 연방 마약 기소 약 3분의 1 감소, 로이터 조사 결과 당국자들, 사임과 이민 단속으로의 전환이 복잡한...",
-   "keywords": [
-    "트럼프"
-   ],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "[분석] 투자자들이 2027년 기술을 넘어선 승자를 찾으면서 AI 거래, 더 어려운 시험대에 직면",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_IBH2Hwmc59R-",
-   "date": "2026-12-29",
-   "time": "20:00",
-   "published_at": "2026-12-29T20:00:36+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [
-    "시황/분석"
-   ],
-   "view_count": 72,
-   "summary": "생산성과 이익을 높이기 위해 AI를 활용하는 기업으로 초점을 옮기는 투자자들 기업들, 2027년 실적 보고서에서 AI 효과를 수치화하기 시작...",
-   "keywords": [],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "[칼럼] 연준, 독립 전쟁에서 승리했지만 비난은 계속 쏟아져: 마이크 돌런",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_U0hlErhTjF-C",
-   "date": "2026-12-29",
-   "time": "20:00",
-   "published_at": "2026-12-29T20:00:25+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [],
-   "view_count": 82,
-   "summary": "RPT-ROI-연준, 독립성 수호전에서 승리했지만 비판은 계속: 마이크 돌런 수정 없이 칼럼 재게재 마이크 돌런 런던, 12월 29일 (...",
-   "keywords": [],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "트럼프",
-   "title": "[귀금속] 시장 관심이 연준 의사록에 쏠리면서 금값 소폭 상승",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_7in5N-BUVVI2",
-   "date": "2026-12-29",
-   "time": "19:43",
-   "published_at": "2026-12-29T19:43:22+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [
-    "시황/분석"
-   ],
-   "view_count": 97,
-   "summary": "수요일 공개되는 FOMC 의사록 달러 보합세지만 2주 만의 고점 근접 쿠바 공습을 둘러싼 의문이 커지는 트럼프 대통령 가격 업데이트 ...",
-   "keywords": [
-    "트럼프"
-   ],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "글로벌 제약사, 중국 신약 기술도입에 올해 1,620억 달러 베팅…사상 최대",
-   "source": "파이낸셜타임스",
-   "url": "https://www.saveticker.com/news/news_8PkG6HBlpdk9",
-   "date": "2026-12-29",
-   "time": "19:34",
-   "published_at": "2026-12-29T19:34:27+09:00",
+   "title": "(카더라) 미 국무장관, 쿠바 공습 이후 카스트로 일가 인사와 통화",
+   "source": "블룸버그",
+   "url": "https://www.saveticker.com/news/news_RgavftllMXNq",
+   "date": "2026-12-30",
+   "time": "08:18",
+   "published_at": "2026-12-30T08:18:14+09:00",
    "origin": "SAVE",
    "badge": "SAVE PICK",
    "labels": [
     "정보"
    ],
-   "view_count": 1774,
-   "summary": "시장조사업체 이밸류에이트파마에 따르면, 올해 1월부터 12월 중순까지 글로벌 제약사들이 중국 바이오기업과 맺은 신약 라이선스 계약 규모는 조건부...",
+   "view_count": 727,
+   "summary": "블룸버그 통신은 소식통을 인용해, 마르코 루비오 미 국무장관이 쿠바 해군 조선소 공습 이후 라울 카스트로 전 쿠바 국가평의회 의장의 손자와 통화...",
    "keywords": [],
    "companies": [],
    "is_top_story": false
   },
   {
    "keyword": "",
-   "title": "[글로벌] 시장이 쿠바에 대한 미국의 공격을 대수롭지 않게 여기면서 주가 상승",
+   "title": "[칼럼] LME 금속, 한 해 동안의 짜릿함과 실망에 맥 빠져: 앤디 홈",
    "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_dy4A-26du7i_",
-   "date": "2026-12-29",
-   "time": "19:13",
-   "published_at": "2026-12-29T19:13:22+09:00",
+   "url": "https://www.saveticker.com/news/news_XQyX0wLh58iW",
+   "date": "2026-12-30",
+   "time": "08:00",
+   "published_at": "2026-12-30T08:00:22+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [],
+   "view_count": 61,
+   "summary": "여기에 표현된 견해는 로이터 칼럼니스트인 필자의 견해다 앤디 홈 런던, 12월 29일 (로이터) - 올해는 개인 투자자들이 금속 시장으로...",
+   "keywords": [],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "",
+   "title": "[로이터 뉴스 스케줄] 오전 6시 SGT/오후 10시 GMT",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news___nav8kV2JoG",
+   "date": "2026-12-30",
+   "time": "07:01",
+   "published_at": "2026-12-30T07:01:16+09:00",
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [
     "종합"
    ],
-   "view_count": 190,
-   "summary": "전반에 걸쳐 업데이트 닛케이, 아시아 증시 상승 주도…S&P 선물 보합 쿠바, 미국의 공격에 아직 보복하지 않아 달러 상승분 유지…엔...",
+   "view_count": 38,
+   "summary": "로이터 뉴스 일정 오전 6시 SGT/오후 10시 GMT 로이터 텍스트 서비스의 주요 기사와 예정된 보도 계획을 오전 6시 SGT/오후 10시 G...",
    "keywords": [],
    "companies": [],
    "is_top_story": false
   },
   {
    "keyword": "",
-   "title": "CEE 시장-투자자들이 쿠바발 소식 주시하는 가운데 통화 안정세",
+   "title": "[미국증시] AI 우려와 상승하는 수익률이 경계심을 불러일으키며 주식 하락 마감",
    "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_IWb2wC99kpHY",
-   "date": "2026-12-29",
-   "time": "19:07",
-   "published_at": "2026-12-29T19:07:25+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [],
-   "view_count": 32,
-   "summary": "부다페스트, 12월 29일 (로이터) - 월요일 미국이 쿠바 아바나의 군사 시설을 폭격한 뒤 시장이 지정학적 상황 전개에 주목하면서 화요일 중부...",
-   "keywords": [],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "[이머징] 지정학적 긴장을 개의치 않는 투자자들에 EM 주식 상승",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_ov2YOft13NLb",
-   "date": "2026-12-29",
-   "time": "19:07",
-   "published_at": "2026-12-29T19:07:12+09:00",
+   "url": "https://www.saveticker.com/news/news_Z4IYZJyIb6XY",
+   "date": "2026-12-30",
+   "time": "06:23",
+   "published_at": "2026-12-30T06:23:18+09:00",
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [
     "종합"
+   ],
+   "view_count": 313,
+   "summary": "거래량과 상승·하락 종목 수를 추가 미국 10년물 국채 수익률, 12월 4일 이후 최고치 기록 AI 거래 우려에 반도체주 타격 구글,...",
+   "keywords": [],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "",
+   "title": "[미국채] 미국 10년물 수익률, 거의 한 달 만에 최고치…7년물 국채 입찰 수요 부진",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_eulw0wy5oao0",
+   "date": "2026-12-30",
+   "time": "06:07",
+   "published_at": "2026-12-30T06:07:24+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [
+    "시황/분석"
+   ],
+   "view_count": 140,
+   "summary": "가격 업데이트, 애널리스트 논평 추가 CME 페드워치, 1월 25bp 금리 인상 가능성 85%로 제시 440억 달러 규모 7년물 국채 입...",
+   "keywords": [],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "",
+   "title": "[미국증시] S&P 500과 나스닥 하락 마감…AI 우려와 수익률 상승에 신중론 확산",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_QB32PGeb1HgJ",
+   "date": "2026-12-30",
+   "time": "06:01",
+   "published_at": "2026-12-30T06:01:21+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [
+    "종합"
+   ],
+   "view_count": 205,
+   "summary": "거래 마감 잠정치 반영해 수정 10년물 미 국채 수익률, 12월 4일 이후 최고치 AI 거래 우려에 반도체 타격 구글, 제미나이 AI...",
+   "keywords": [],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "",
+   "title": "[이머징] 미국 금리 상승과 쿠바 긴장이 투자심리에 부담을 주면서 중남미 자산 혼조",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_RoCS7UTPI8rY",
+   "date": "2026-12-30",
+   "time": "05:49",
+   "published_at": "2026-12-30T05:49:23+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [
+    "종합"
+   ],
+   "view_count": 47,
+   "summary": "브라질 실업률, 11월까지 석 달간 5%로 하락…IBGE 발표 MSCI 라틴아메리카 주식 보합, 통화 0.1% 하락 콜롬비아 자산, 선거...",
+   "keywords": [],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "",
+   "title": "[미국증시] AI 우려와 상승하는 수익률이 신중론을 부추기며 월가 하락",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_muS_HY-s1URi",
+   "date": "2026-12-30",
+   "time": "04:44",
+   "published_at": "2026-12-30T04:44:21+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [
+    "종합"
+   ],
+   "view_count": 210,
+   "summary": "오후 거래 상황으로 업데이트하고 애널리스트 논평 추가 10년물 미 국채 수익률, 12월 4일 이후 최고치 기록 AI 거래 우려에 반도체주...",
+   "keywords": [],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "",
+   "title": "[외환] 연준 의사록 공개가 임박한 가운데 달러, 22개월 만에 최고치",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_BlPFdlP7dKvY",
+   "date": "2026-12-30",
+   "time": "04:31",
+   "published_at": "2026-12-30T04:31:20+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [
+    "시황/분석"
+   ],
+   "view_count": 164,
+   "summary": "시장은 2027년 금리 경로의 단서를 얻기 위해 연준 의사록을 기다린다 달러 지수, 2015년 이후 가장 큰 연간 상승폭 기록할 전망 엔...",
+   "keywords": [],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "",
+   "title": "[곡물] 무역 긴장 우려를 누그러뜨리는 중국 수요에 대두 상승세",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_RWIHsHGBGFLW",
+   "date": "2026-12-30",
+   "time": "04:16",
+   "published_at": "2026-12-30T04:16:28+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [
+    "시황/분석"
    ],
    "view_count": 45,
-   "summary": "튀르키예 주요 주가지수 급등, 주요 신흥시장 가운데 가장 큰 상승폭 중앙유럽 증시는 은행주와 에너지주 상승에 힘입어 2026년 한 해 동안 ...",
+   "summary": "가격 업데이트, 인용문 추가, 이전 PARIS/BEIJING에서 발신지 표기 수정 시카고, 12월 29일 (로이터) - 분석가들은 시카고 대...",
    "keywords": [],
    "companies": [],
    "is_top_story": false
   },
   {
-   "keyword": "트럼프",
-   "title": "금일 백악관 일정",
-   "source": "SAVE PICK",
-   "url": "https://www.saveticker.com/news/news_1_kJTW4YJb5h",
-   "date": "2026-12-29",
-   "time": "18:13",
-   "published_at": "2026-12-29T18:13:02+09:00",
+   "keyword": "",
+   "title": "[4보] 셰리트 수장, 미국이 쿠바 광산 제재를 곧 해제하길 희망…주가 급등",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_uQVJlRmSSNuS",
+   "date": "2026-12-30",
+   "time": "04:06",
+   "published_at": "2026-12-30T04:06:28+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [],
+   "view_count": 54,
+   "summary": "미국의 쿠바 공격 다음 날 캐나다 광산업체 주가 75% 넘게 급등 광산은 2025년 니켈 2만5240미터톤, 코발트 2728톤을 생산했다 ...",
+   "keywords": [],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "",
+   "title": "[글로벌] 쿠바 공습 하루 뒤 미국·유럽 증시 거의 변동 없어",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_ir7tvq3S7Kef",
+   "date": "2026-12-30",
+   "time": "03:54",
+   "published_at": "2026-12-30T03:54:29+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [
+    "종합"
+   ],
+   "view_count": 70,
+   "summary": "오후 거래에서 미국 시장 상황 업데이트 미국 주식 소폭 하락, 미 국채 수익률 상승 달러 상승폭 유지, 엔화는 개입 경계 지속 투자자...",
+   "keywords": [],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "",
+   "title": "[미국증시] AI 불안과 상승하는 수익률이 위험 선호를 억제하면서 월가 하락",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_NtREDuqpaMGe",
+   "date": "2026-12-30",
+   "time": "02:09",
+   "published_at": "2026-12-30T02:09:20+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [
+    "종합"
+   ],
+   "view_count": 186,
+   "summary": "10년물 국채 수익률 5% 넘어…12월 초 이후 최고 AI 거래 우려에 반도체주 타격 구글, 제미나이 AI 모델 도난당했다고 밝힌 뒤 알...",
+   "keywords": [],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "엔비디아",
+   "title": "(카더라) 젠슨 황 논란 속 엔비디아 고객사들, 구글·AMD AI 칩 대안 논의 적극적",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_VoW2aY8Oov9W",
+   "date": "2026-12-30",
+   "time": "02:04",
+   "published_at": "2026-12-30T02:04:53+09:00",
    "origin": "SAVE",
    "badge": "SAVE PICK",
    "labels": [
-    "정보"
+    "속보"
    ],
-   "view_count": 4518,
-   "summary": "26년 12월 30일 (수) - 한국 시간 06:30 - 미국 - 트럼프 대통령 'Shield of the Americas' 회담 참석 ...",
+   "view_count": 15765,
+   "summary": "로이터 통신은 업계 관계자들을 인용해, 엔비디아 고객사들이 구글과 AMD의 AI 반도체를 대안으로 검토하는 데 점차 적극적인 모습을 보이고 있다...",
    "keywords": [
-    "트럼프"
+    "엔비디아"
+   ],
+   "companies": [
+    "NVDA",
+    "AMD"
+   ],
+   "is_top_story": false
+  },
+  {
+   "keyword": "엔비디아",
+   "title": "FOCUS-황의 문제들이 지속되면서 AI 시장에서 엔비디아의 장악력 약화",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_qtF_ccqx7VXg",
+   "date": "2026-12-30",
+   "time": "02:02",
+   "published_at": "2026-12-30T02:02:25+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [],
+   "view_count": 263,
+   "summary": "엔비디아 칩 고객들, 구글과 AMD를 대안으로 논의할 의향이 점점 커져, 소식통 전해 소규모 클라우드 기업들은 경쟁 프로세서를 택하면 엔비디...",
+   "keywords": [
+    "엔비디아"
+   ],
+   "companies": [
+    "NVDA",
+    "AMD"
+   ],
+   "is_top_story": false
+  },
+  {
+   "keyword": "",
+   "title": "Alphabet의 Google, 2027년 Nvidia 칩 생산량과 맞먹을 것으로 예상 - 소식통. $GOOGL $NVDA",
+   "source": "financial-juice",
+   "url": "https://www.saveticker.com/news/news_-CxQ5_hE0frd",
+   "date": "2026-12-30",
+   "time": "02:02",
+   "published_at": "2026-12-30T02:02:13+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [
+    "속보"
+   ],
+   "view_count": 379,
+   "summary": "",
+   "keywords": [],
+   "companies": [
+    "NVDA"
+   ],
+   "is_top_story": false
+  },
+  {
+   "keyword": "엔비디아",
+   "title": "엔비디아 칩 고객들, 구글과 어드밴스드 마이크로 디바이스를 대안으로 논의하려는 의향 점점 커져 - 소식통. $NVDA $AMD $GOOGL",
+   "source": "financial-juice",
+   "url": "https://www.saveticker.com/news/news_jqxWLZ9XgR68",
+   "date": "2026-12-30",
+   "time": "02:02",
+   "published_at": "2026-12-30T02:02:13+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [
+    "속보"
+   ],
+   "view_count": 217,
+   "summary": "",
+   "keywords": [
+    "엔비디아"
+   ],
+   "companies": [
+    "NVDA",
+    "AMD"
+   ],
+   "is_top_story": false
+  },
+  {
+   "keyword": "엔비디아",
+   "title": "소식통들에 따르면 알파벳의 구글, 2027년 엔비디아 칩 생산량과 맞먹을 것으로 예상",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_iAqzRqbPefut",
+   "date": "2026-12-30",
+   "time": "02:01",
+   "published_at": "2026-12-30T02:01:23+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [
+    "속보"
+   ],
+   "view_count": 211,
+   "summary": "",
+   "keywords": [
+    "엔비디아"
    ],
    "companies": [],
    "is_top_story": false
   },
   {
-   "keyword": "미국 이란 전쟁",
-   "title": "유가, 미·이란 협상 교착·중동 선박 피격에 상승",
-   "source": "블룸버그",
-   "url": "https://www.saveticker.com/news/news_O4Z90V63yxxD",
+   "keyword": "엔비디아",
+   "title": "엔비디아 칩 고객들, 구글과 어드밴스드 마이크로 디바이스를 대안으로 논의할 의향 점점 커져, 소식통 전해",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_MhrHj3zZbkzI",
+   "date": "2026-12-30",
+   "time": "02:01",
+   "published_at": "2026-12-30T02:01:12+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [
+    "속보"
+   ],
+   "view_count": 175,
+   "summary": "",
+   "keywords": [
+    "엔비디아"
+   ],
+   "companies": [
+    "NVDA",
+    "AMD"
+   ],
+   "is_top_story": false
+  },
+  {
+   "keyword": "",
+   "title": "[6보] 민주당이 규제를 추진하는 가운데 미 의회에 출석할 AI 업계 수장들 중 머스크와 올트먼",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_vSvZu2qfnqx9",
+   "date": "2026-12-30",
+   "time": "01:12",
+   "published_at": "2026-12-30T01:12:32+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [],
+   "view_count": 156,
+   "summary": "샌더스의 상원 청문회 계획에 관한 세부 내용, 6~9문단에 추가 안하타 룹라이 보도 12월 29일(로이터) - 일론 머스크, 샘 올트먼,...",
+   "keywords": [],
+   "companies": [
+    "NVDA"
+   ],
+   "is_top_story": false
+  },
+  {
+   "keyword": "",
+   "title": "[2보] 메가딜이 2027년까지 글로벌 M&A 급증을 이끌 것이라고 은행가들 말해",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_vRG0p3Ww05YS",
    "date": "2026-12-29",
-   "time": "18:09",
-   "published_at": "2026-12-29T18:09:11+09:00",
+   "time": "23:44",
+   "published_at": "2026-12-29T23:44:25+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [],
+   "view_count": 208,
+   "summary": "글로벌 M&A 규모, 12월 29일까지 15% 증가한 5조 2000억 달러 2026년 국경 간 거래 26% 증가한 1조 7600억 달러 ...",
+   "keywords": [],
+   "companies": [
+    "NVDA"
+   ],
+   "is_top_story": false
+  },
+  {
+   "keyword": "",
+   "title": "구글, 사이버 공격으로 제미나이 4 모델 2종 코드 유출",
+   "source": "SAVE PICK",
+   "url": "https://www.saveticker.com/news/news_PSGe2iC1ipit",
+   "date": "2026-12-29",
+   "time": "23:15",
+   "published_at": "2026-12-29T23:15:07+09:00",
    "origin": "SAVE",
    "badge": "SAVE PICK",
    "labels": [
-    "정보"
+    "속보"
    ],
-   "view_count": 2907,
-   "summary": "유가는 미·이란 협상이 교착 상태에 빠진 가운데 중동 해역에서 잇따른 선박 공격으로 원유 공급 차질 우려가 커지면서 상승함 - 이란 외무부는...",
-   "keywords": [
-    "미국 이란 전쟁"
-   ],
+   "view_count": 18989,
+   "summary": "구글은 29일(현지시간) 공식 블로그를 통해 지난 24~25일 외부 공격자가 독립된 클라우드 테스트 환경에 침입해 AI 모델인 '제미나이 4 하...",
+   "keywords": [],
    "companies": [],
-   "is_top_story": false
+   "is_top_story": true
   },
   {
    "keyword": "",
@@ -385,7 +485,7 @@
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 250,
+   "view_count": 261,
    "summary": "종가 반영 업데이트 도쿄, 12월 29일 (로이터) - 일본 닛케이 주가지수는 화요일 상승했다. 간밤 미국 동종업체들의 주가 상승에 뒤이어 ...",
    "keywords": [],
    "companies": [
@@ -404,7 +504,7 @@
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 214,
+   "view_count": 215,
    "summary": "도쿄, 12월 29일 (로이터) - 일본 닛케이 평균주가는 화요일 상승했다. 밤사이 미국 동종주가 상승한 뒤 AI 관련주가 랠리를 주도했고, 투...",
    "keywords": [],
    "companies": [
@@ -423,7 +523,7 @@
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 3528,
+   "view_count": 3587,
    "summary": "젠슨 황 엔비디아 CEO는 지난 22일 신탁을 통해 자신의 재단과 기부자조언기금(DAF)에 엔비디아 보통주 총 93만 3,000주를 기부함 ...",
    "keywords": [
     "엔비디아"
@@ -432,6 +532,25 @@
     "NVDA"
    ],
    "is_top_story": false
+  },
+  {
+   "keyword": "",
+   "title": "아이온큐, S&P 미드캡 400 편입 예정",
+   "source": "SAVE PICK",
+   "url": "https://www.saveticker.com/news/news_B5WldU0Ue1H3",
+   "date": "2026-12-29",
+   "time": "07:16",
+   "published_at": "2026-12-29T07:16:39+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "속보"
+   ],
+   "view_count": 12958,
+   "summary": "아이온큐, S&P 미드캡 400 편입 예정",
+   "keywords": [],
+   "companies": [],
+   "is_top_story": true
   },
   {
    "keyword": "엔비디아",
@@ -446,7 +565,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 1376,
+   "view_count": 1400,
    "summary": "",
    "keywords": [
     "엔비디아"
@@ -467,7 +586,7 @@
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 691,
+   "view_count": 706,
    "summary": "트럼프 대통령이 법안에 서명하거나 거부권을 행사하지 않겠다고 밝힌 내용으로 업데이트 코트니 로즌 기자 12월 24일 (로이터) - 도널드...",
    "keywords": [
     "트럼프"
@@ -492,7 +611,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 38537,
+   "view_count": 40954,
    "summary": "트럼프 대통령은 미국의 국가안보를 위협하는 쿠바의 공격용 드론과 미사일을 제거하기 위해 아바나항의 군사시설과 해군 조선소를 정밀 타격했으며, 군...",
    "keywords": [
     "트럼프"
@@ -511,7 +630,7 @@
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 320,
+   "view_count": 347,
    "summary": "8월 미국 법원이 다른 기업의 적법절차 권리를 침해했다고 판결한 데 따른 해제 중국 메모리 칩 제조업체 CXMT는 해당 명단에 오른 뒤 미 ...",
    "keywords": [],
    "companies": [
@@ -535,7 +654,7 @@
    "labels": [
     "정보"
    ],
-   "view_count": 24295,
+   "view_count": 24673,
    "summary": "미국 국방부는 지난 8월 18일 허사이 테크놀로지와의 소송에서 워싱턴DC 연방항소법원이 내린 판결에 따라, 중국 메모리 반도체 업체 창신메모리(...",
    "keywords": [],
    "companies": [
@@ -555,7 +674,7 @@
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 1938,
+   "view_count": 1946,
    "summary": "비즈니스인사이더는 소식통을 인용해, AI 반도체 설계가 갈수록 복잡해지고 제품군도 다양해지는 가운데 엔비디아가 반도체 테스트를 담당하는 핵심 ...",
    "keywords": [
     "엔비디아"
@@ -578,7 +697,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 26409,
+   "view_count": 26557,
    "summary": "트럼프 대통령은 월스트리트저널(WSJ)과의 인터뷰에서 쿠바 아바나의 드론·미사일 시설을 공습하기 수 시간 전 쿠바 지도부에 비축 무기를 모두 파...",
    "keywords": [
     "트럼프"
@@ -599,7 +718,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 16549,
+   "view_count": 16600,
    "summary": "트럼프 대통령은 월스트리트저널(WSJ)과의 인터뷰에서 현재로서는 쿠바를 추가로 공격할 생각이 없지만, 쿠바가 보복에 나서면 미국의 입장이 달라질...",
    "keywords": [
     "트럼프"
@@ -618,8 +737,8 @@
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 1065,
-   "summary": "트럼프 대통령, 법안이 중국과의 무역 관계를 불필요하게 해친다고 밝혀 대통령, 사흘 전 서명하겠다는 입장 번복 법안은 베이징의 민감한...",
+   "view_count": 1068,
+   "summary": "트럼프 대통령, 법안이 중국과의 무역 관계에 불필요한 해를 끼친다고 밝혀 대통령, 사흘 전 서명하겠다는 입장 번복 법안은 베이징의 민감한...",
    "keywords": [
     "트럼프"
    ],
@@ -639,7 +758,7 @@
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 111,
+   "view_count": 112,
    "summary": "브뤼셀, 12월 28일 (로이터) - 학교와 국영 문화·스포츠 기반시설 및 서비스를 운영하는 벨기에의 프랑스어권 지역 정부가 “대규모 사이버 보...",
    "keywords": [],
    "companies": [
@@ -660,7 +779,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 45764,
+   "view_count": 45826,
    "summary": "트럼프 대통령은 자신의 지시로 미군과 미 남부사령부가 쿠바의 공격용 드론 및 미사일 개발을 저지하기 위해 정밀 타격을 단행했다고 밝힘 - 미...",
    "keywords": [
     "트럼프"
@@ -679,7 +798,7 @@
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 1488,
+   "view_count": 1498,
    "summary": "연합인포맥스는 소식통을 인용해 이재용 삼성전자 회장이 내년 1월 2일 서울 서초사옥에서 삼성그룹 전 계열사 사장단과 신년 만찬을 갖고 2027년...",
    "keywords": [],
    "companies": [
@@ -700,7 +819,7 @@
    "labels": [
     "정보"
    ],
-   "view_count": 1916,
+   "view_count": 1924,
    "summary": "싱가포르 당국은 28일(현지시간) 엔비디아 AI 반도체의 중국 우회 수출 의혹을 받는 메가스피드 인터내셔널을 중대범죄법상 범죄수익 취급 혐의로 ...",
    "keywords": [
     "엔비디아"
@@ -709,112 +828,47 @@
     "NVDA"
    ],
    "is_top_story": false
-  },
-  {
-   "keyword": "엔비디아",
-   "title": "[3보] 싱가포르 검찰, 엔비디아 칩과 연관된 사건에서 메가스피드 기소",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_oVT4_DM9WVhD",
-   "date": "2026-12-28",
-   "time": "12:50",
-   "published_at": "2026-12-28T12:50:22+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [],
-   "view_count": 296,
-   "summary": "메가스피드, 싱가포르 중대범죄법에 따라 기소 기술 대기업 엔비디아와의 연관성으로 조사받는 회사 미국 당국, 2024년부터 메가스피드 조사...",
-   "keywords": [
-    "엔비디아"
-   ],
-   "companies": [
-    "NVDA"
-   ],
-   "is_top_story": false
-  },
-  {
-   "keyword": "엔비디아",
-   "title": "싱가포르, 불법 엔비디아 칩 이전 혐의로 개인 5명과 기업 7곳 기소",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_Nm7ZfyEnQIEK",
-   "date": "2026-12-28",
-   "time": "12:01",
-   "published_at": "2026-12-28T12:01:15+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [],
-   "view_count": 312,
-   "summary": "싱가포르, 12월 28일(로이터) - 싱가포르 경찰은 월요일 메가스피드를 포함한 개인 5명과 기업 7곳이 엔비디아 NVDA.O 칩의 불법 이전과...",
-   "keywords": [
-    "엔비디아"
-   ],
-   "companies": [
-    "NVDA"
-   ],
-   "is_top_story": false
-  },
-  {
-   "keyword": "트럼프",
-   "title": "[종합] 트럼프, 대중 반도체 수출 규제안 서명 없이 법제화 시사",
-   "source": "SAVE PICK",
-   "url": "https://www.saveticker.com/news/news_tx75Tl0Xkqjg",
-   "date": "2026-12-28",
-   "time": "07:59",
-   "published_at": "2026-12-28T07:59:40+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE PICK",
-   "labels": [
-    "정보"
-   ],
-   "view_count": 34906,
-   "summary": "트럼프 대통령은 27일(현지시간) 대중국 AI 반도체 수출 규제를 강화하는 '2026년 수출통제 현대화법'에 서명하지 않겠다며 당초 입장을 번복...",
-   "keywords": [
-    "트럼프"
-   ],
-   "companies": [],
-   "is_top_story": true
-  },
-  {
-   "keyword": "트럼프",
-   "title": "[7보] 트럼프 대통령, 중국 AI 칩 법안에 서명하지 않을 것이지만 법률로 발효되도록 둘 것",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_Ah9z5PBfIt0z",
-   "date": "2026-12-28",
-   "time": "06:54",
-   "published_at": "2026-12-28T06:54:10+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [],
-   "view_count": 3660,
-   "summary": "트럼프 대통령, 법안이 중국과의 무역 관계를 불필요하게 해친다고 밝혀 사흘 전 서명하겠다는 입장 번복한 대통령 법안, 베이징의 민감한 ...",
-   "keywords": [
-    "트럼프"
-   ],
-   "companies": [
-    "NVDA"
-   ],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "(카더라) 백악관, 반도체 규제 법안에 공화당 긴급 회동 요청",
-   "source": "Axios",
-   "url": "https://www.saveticker.com/news/news_AQAQ5eET4gto",
-   "date": "2026-12-28",
-   "time": "04:05",
-   "published_at": "2026-12-28T04:05:20+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE PICK",
-   "labels": [
-    "정보"
-   ],
-   "view_count": 21473,
-   "summary": "Axios는 소식통을 인용해 백악관이 공화당 상·하원 의원들에게 대중국 반도체 수출 규제 법안으로 중국의 대만 공격이 불가피해졌다고 경고했다고...",
-   "keywords": [],
-   "companies": [],
-   "is_top_story": true
   }
  ],
  "top_stories": [
+  {
+   "keyword": "",
+   "title": "구글, 사이버 공격으로 제미나이 4 모델 2종 코드 유출",
+   "source": "SAVE PICK",
+   "url": "https://www.saveticker.com/news/news_PSGe2iC1ipit",
+   "date": "2026-12-29",
+   "time": "23:15",
+   "published_at": "2026-12-29T23:15:07+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "속보"
+   ],
+   "view_count": 18989,
+   "summary": "구글은 29일(현지시간) 공식 블로그를 통해 지난 24~25일 외부 공격자가 독립된 클라우드 테스트 환경에 침입해 AI 모델인 '제미나이 4 하...",
+   "keywords": [],
+   "companies": [],
+   "is_top_story": true
+  },
+  {
+   "keyword": "",
+   "title": "아이온큐, S&P 미드캡 400 편입 예정",
+   "source": "SAVE PICK",
+   "url": "https://www.saveticker.com/news/news_B5WldU0Ue1H3",
+   "date": "2026-12-29",
+   "time": "07:16",
+   "published_at": "2026-12-29T07:16:39+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "속보"
+   ],
+   "view_count": 12958,
+   "summary": "아이온큐, S&P 미드캡 400 편입 예정",
+   "keywords": [],
+   "companies": [],
+   "is_top_story": true
+  },
   {
    "keyword": "트럼프",
    "title": "트럼프 대통령 - 쿠바 공습 관련 기자회견 (주요 내용)",
@@ -828,7 +882,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 38537,
+   "view_count": 40954,
    "summary": "트럼프 대통령은 미국의 국가안보를 위협하는 쿠바의 공격용 드론과 미사일을 제거하기 위해 아바나항의 군사시설과 해군 조선소를 정밀 타격했으며, 군...",
    "keywords": [
     "트럼프"
@@ -849,7 +903,7 @@
    "labels": [
     "정보"
    ],
-   "view_count": 24295,
+   "view_count": 24673,
    "summary": "미국 국방부는 지난 8월 18일 허사이 테크놀로지와의 소송에서 워싱턴DC 연방항소법원이 내린 판결에 따라, 중국 메모리 반도체 업체 창신메모리(...",
    "keywords": [],
    "companies": [
@@ -871,7 +925,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 26409,
+   "view_count": 26557,
    "summary": "트럼프 대통령은 월스트리트저널(WSJ)과의 인터뷰에서 쿠바 아바나의 드론·미사일 시설을 공습하기 수 시간 전 쿠바 지도부에 비축 무기를 모두 파...",
    "keywords": [
     "트럼프"
@@ -892,7 +946,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 16549,
+   "view_count": 16600,
    "summary": "트럼프 대통령은 월스트리트저널(WSJ)과의 인터뷰에서 현재로서는 쿠바를 추가로 공격할 생각이 없지만, 쿠바가 보복에 나서면 미국의 입장이 달라질...",
    "keywords": [
     "트럼프"
@@ -913,76 +967,16 @@
    "labels": [
     "속보"
    ],
-   "view_count": 45764,
+   "view_count": 45826,
    "summary": "트럼프 대통령은 자신의 지시로 미군과 미 남부사령부가 쿠바의 공격용 드론 및 미사일 개발을 저지하기 위해 정밀 타격을 단행했다고 밝힘 - 미...",
    "keywords": [
     "트럼프"
    ],
    "companies": [],
    "is_top_story": true
-  },
-  {
-   "keyword": "트럼프",
-   "title": "[종합] 트럼프, 대중 반도체 수출 규제안 서명 없이 법제화 시사",
-   "source": "SAVE PICK",
-   "url": "https://www.saveticker.com/news/news_tx75Tl0Xkqjg",
-   "date": "2026-12-28",
-   "time": "07:59",
-   "published_at": "2026-12-28T07:59:40+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE PICK",
-   "labels": [
-    "정보"
-   ],
-   "view_count": 34906,
-   "summary": "트럼프 대통령은 27일(현지시간) 대중국 AI 반도체 수출 규제를 강화하는 '2026년 수출통제 현대화법'에 서명하지 않겠다며 당초 입장을 번복...",
-   "keywords": [
-    "트럼프"
-   ],
-   "companies": [],
-   "is_top_story": true
-  },
-  {
-   "keyword": "",
-   "title": "(카더라) 백악관, 반도체 규제 법안에 공화당 긴급 회동 요청",
-   "source": "Axios",
-   "url": "https://www.saveticker.com/news/news_AQAQ5eET4gto",
-   "date": "2026-12-28",
-   "time": "04:05",
-   "published_at": "2026-12-28T04:05:20+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE PICK",
-   "labels": [
-    "정보"
-   ],
-   "view_count": 21473,
-   "summary": "Axios는 소식통을 인용해 백악관이 공화당 상·하원 의원들에게 대중국 반도체 수출 규제 법안으로 중국의 대만 공격이 불가피해졌다고 경고했다고...",
-   "keywords": [],
-   "companies": [],
-   "is_top_story": true
   }
  ],
  "calendar": [
-  {
-   "id": "12541",
-   "title": "10월 주택가격지수 MoM ★",
-   "market": "us",
-   "date": "2026-12-29",
-   "time": "23:00",
-   "datetime": "2026-12-29T23:00:00+09:00",
-   "note": "이전: 0% 예측: -0.1%",
-   "importance": 1
-  },
-  {
-   "id": "12542",
-   "title": "10월 주택가격지수 YoY ★",
-   "market": "us",
-   "date": "2026-12-29",
-   "time": "23:00",
-   "datetime": "2026-12-29T23:00:00+09:00",
-   "note": "이전: 2.5% 예측: 1.7%",
-   "importance": 1
-  },
   {
    "id": "12543",
    "title": "7년물 국채 입찰 ★★",
@@ -990,7 +984,7 @@
    "date": "2026-12-30",
    "time": "03:00",
    "datetime": "2026-12-30T03:00:00+09:00",
-   "note": "이전: 4.708%",
+   "note": "이전: 4.708% 실제: 4.985%",
    "importance": 2
   },
   {
@@ -1302,6 +1296,36 @@
    "datetime": "2027-01-12T20:00:00+09:00",
    "note": "이전: 95.2",
    "importance": 1
+  },
+  {
+   "id": "12740",
+   "title": "ADP 주간 고용변화 보고서 ★★",
+   "market": "us",
+   "date": "2027-01-12",
+   "time": "22:15",
+   "datetime": "2027-01-12T22:15:00+09:00",
+   "note": "이전: 4.75K",
+   "importance": 2
+  },
+  {
+   "id": "12741",
+   "title": "12월 기존주택판매 ★★★",
+   "market": "us",
+   "date": "2027-01-13",
+   "time": "00:00",
+   "datetime": "2027-01-13T00:00:00+09:00",
+   "note": "이전: 3.49M",
+   "importance": 3
+  },
+  {
+   "id": "12772",
+   "title": "10년물 국채 입찰 ★★",
+   "market": "us",
+   "date": "2027-01-13",
+   "time": "03:00",
+   "datetime": "2027-01-13T03:00:00+09:00",
+   "note": "이전: 4.977%",
+   "importance": 2
   }
  ],
  "endpoints": {
