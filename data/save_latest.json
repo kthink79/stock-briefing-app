@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "source": "SAVE(세이브티커) saveticker.com",
- "fetched_at": "2026-12-31T21:37:40+09:00",
+ "fetched_at": "2027-01-01T08:46:48+09:00",
  "fetched_via": "browser-session",
  "interests": {
   "keywords": [
@@ -20,39 +20,35 @@
  "count": 40,
  "news": [
   {
-   "keyword": "트럼프",
-   "title": "속보-트럼프 대통령, 항공 안전 법안 서명…백악관 발표",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_ggC0d3x3lbJ2",
-   "date": "2026-12-31",
-   "time": "21:03",
-   "published_at": "2026-12-31T21:03:12+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [
-    "속보"
-   ],
-   "view_count": 693,
-   "summary": "",
-   "keywords": [
-    "트럼프"
-   ],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "트럼프",
-   "title": "트럼프 대통령, 치명적인 공중 충돌 후 미국 항공 안전 법안에 서명",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_ecBsY4mrA23Z",
-   "date": "2026-12-31",
-   "time": "21:00",
-   "published_at": "2026-12-31T21:00:20+09:00",
+   "keyword": "",
+   "title": "메타, 텍사스주와 개인정보 유출 분쟁 합의…8년간 1억 5천만 달러 분할 지급",
+   "source": "블룸버그",
+   "url": "https://www.saveticker.com/news/news_1ltfbMJYzCon",
+   "date": "2027-01-01",
+   "time": "08:38",
+   "published_at": "2027-01-01T08:38:35+09:00",
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 448,
-   "summary": "데이비드 셰퍼드슨 기자 워싱턴, 12월 31일 (로이터) - 백악관은 도널드 트럼프 미국 대통령이 인근 항공기를 표시하는 기술을 여객기에 장...",
+   "view_count": 41,
+   "summary": "메타가 페이스북 이용자 수천만 명의 개인정보가 유출된 ‘케임브리지 애널리티카’ 사건과 관련해 텍사스주에 1억 5천만 달러를 지급하기로 합의함 ...",
+   "keywords": [],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "트럼프",
+   "title": "[3보] 미국, 캐나다산 자동차 관세 인상…무역전쟁 격화",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_d25mz8_yqh7a",
+   "date": "2027-01-01",
+   "time": "08:38",
+   "published_at": "2027-01-01T08:38:13+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [],
+   "view_count": 32,
+   "summary": "카니 등의 반응과 발표 세부 내용 추가 새 관세율 35%로 책정, 트럼프 대통령이 앞서 위협한 50%보다 낮아 캐나다의 카니, 조치가 ‘...",
    "keywords": [
     "트럼프"
    ],
@@ -61,18 +57,156 @@
   },
   {
    "keyword": "트럼프",
-   "title": "트럼프 대통령, 항공 안전 법안 서명…백악관 밝혀",
+   "title": "트럼프, 캐나다산 자동차·부품에 35% 관세 예고…시행일은 미정",
+   "source": "블룸버그",
+   "url": "https://www.saveticker.com/news/news_z3MMcfBIe1S3",
+   "date": "2027-01-01",
+   "time": "08:37",
+   "published_at": "2027-01-01T08:37:08+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "정보"
+   ],
+   "view_count": 1174,
+   "summary": "트럼프 대통령이 캐나다산 자동차 관세율을 기존 25%에서 35%로 인상하고, 그동안 무관세였던 캐나다산 자동차 부품에도 35%의 관세를 새로 부...",
+   "keywords": [
+    "트럼프"
+   ],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "",
+   "title": "SAVE 마감 리포트｜ 26년 12월 31일 (목) - 텍스트",
+   "source": "SAVE PICK",
+   "url": "https://www.saveticker.com/news/news_e3XYMoR35rvN",
+   "date": "2027-01-01",
+   "time": "08:25",
+   "published_at": "2027-01-01T08:25:30+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "종합"
+   ],
+   "view_count": 1468,
+   "summary": "금일 미국 증시는 하락 마감했습니다. 유가와 구리 가격이 동반 급등한 데다 미 국채금리까지 오르면서 미국 증시는 한 해 마지막 거래일 기준...",
+   "keywords": [],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "",
+   "title": "[곡물] 대두, 원유와 함께 상승하며 연간 상승폭 확대; 옥수수·밀은 하락",
    "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_6fvslV8YQG8b",
-   "date": "2026-12-31",
-   "time": "21:00",
-   "published_at": "2026-12-31T21:00:11+09:00",
+   "url": "https://www.saveticker.com/news/news_QUs_Oq6v6O5b",
+   "date": "2027-01-01",
+   "time": "07:47",
+   "published_at": "2027-01-01T07:47:33+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [
+    "시황/분석"
+   ],
+   "view_count": 49,
+   "summary": "곡물-대두, 원유와 함께 상승하며 연간 상승폭 확대; 옥수수·밀은 하락 대두, 2026년 21% 상승; 밀 8% 상승, 옥수수 0.4% 상승 ...",
+   "keywords": [],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "",
+   "title": "[로이터 뉴스 스케줄] 오전 6시 SGT/오후 10시 GMT",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_lMuuCBYxiMYb",
+   "date": "2027-01-01",
+   "time": "07:01",
+   "published_at": "2027-01-01T07:01:16+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [
+    "종합"
+   ],
+   "view_count": 73,
+   "summary": "로이터 텍스트 서비스의 주요 뉴스와 예정된 보도 계획을 싱가포르 시간 오전 6시/그리니치표준시 오후 10시 기준으로 전한다. 뉴스와 행사 전체 ...",
+   "keywords": [],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "",
+   "title": "[주간전망] 고용 데이터, 미국 주식에 2027년 초 충격을 줄 가능성",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_0WlgHko20nFA",
+   "date": "2027-01-01",
+   "time": "06:53",
+   "published_at": "2027-01-01T06:53:38+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [
+    "시황/분석"
+   ],
+   "view_count": 366,
+   "summary": "두 번째 문단에 연간 상승률을 추가하고, 21~22문단에 경제학자의 발언을 추가함 12월 비농업 고용보고서, 1월 8일 발표 예정 11월...",
+   "keywords": [],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "트럼프",
+   "title": "[2보] 새 트럼프 대통령 소비자 감시기구 수장, 기관 직원 감축 계획 철회…이메일에 따르면",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_uOGKFAxBXKCJ",
+   "date": "2027-01-01",
+   "time": "06:41",
+   "published_at": "2027-01-01T06:41:13+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [],
+   "view_count": 99,
+   "summary": "기관에 연락을 시도했다는 내용 추가, 2항과 4~11항에 배경 설명 이미 수백 명의 기관 직원이 떠났다 이번 결정으로 계류 중인 소송이 ...",
+   "keywords": [
+    "트럼프"
+   ],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "미국 이란 전쟁",
+   "title": "[미국증시] 미국 주식, 2026년 마감하며 주춤… 4거래일 연속 하락",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_zrEYsmz5q1b3",
+   "date": "2027-01-01",
+   "time": "06:31",
+   "published_at": "2027-01-01T06:31:13+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [
+    "종합"
+   ],
+   "view_count": 158,
+   "summary": "거래량과 시장 폭 추가 미국-이란 긴장 재점화에 유가·국채 수익률 급등 트럼프 대통령의 15% 관세 발표 후 구리 광산주 랠리 미국 ...",
+   "keywords": [
+    "미국 이란 전쟁",
+    "트럼프"
+   ],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "트럼프",
+   "title": "트럼프 대통령, 캐나다에 대한 더 높은 관세의 발효일 명시하지 않아",
+   "source": "financial-juice",
+   "url": "https://www.saveticker.com/news/news_C43dyCRugJYK",
+   "date": "2027-01-01",
+   "time": "06:24",
+   "published_at": "2027-01-01T06:24:08+09:00",
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [
     "속보"
    ],
-   "view_count": 250,
+   "view_count": 113,
    "summary": "",
    "keywords": [
     "트럼프"
@@ -82,22 +216,204 @@
   },
   {
    "keyword": "",
-   "title": "[미국증시] AI 불안과 금리 인상이 투자 수요를 꺾으면서 월가, 2022년 이후 가장 약한 한 해 맞을 전망",
+   "title": "[이머징] 달러 강세 속 연간 손실이 예상되는 라틴아메리카 통화",
    "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_myuF-JiDIIWZ",
-   "date": "2026-12-31",
-   "time": "20:45",
-   "published_at": "2026-12-31T20:45:38+09:00",
+   "url": "https://www.saveticker.com/news/news_ZujjTK8hXluO",
+   "date": "2027-01-01",
+   "time": "06:15",
+   "published_at": "2027-01-01T06:15:32+09:00",
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [
     "종합"
    ],
-   "view_count": 212,
-   "summary": "미국, 영국 및 유럽 증시에 관한 로이터 실시간 블로그를 보려면 LIVE/를 클릭하거나 뉴스 창에 LIVE/를 입력하라. 선물 하락: 다우 ...",
+   "view_count": 31,
+   "summary": "콜롬비아 페소, 역내 유일한 상승 통화로 부상 멕시코 페소, 올해 미국 달러 대비 11% 넘게 하락할 전망 룰라의 뜻밖의 승리로 매도세가...",
    "keywords": [],
    "companies": [],
    "is_top_story": false
+  },
+  {
+   "keyword": "트럼프",
+   "title": "트럼프 대통령: 리 젤딘, 즉시 발효로 유엔 주재 미국 대사 대행 맡을 것",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_a2JPI8wGhfRI",
+   "date": "2027-01-01",
+   "time": "06:07",
+   "published_at": "2027-01-01T06:07:21+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [
+    "속보"
+   ],
+   "view_count": 94,
+   "summary": "",
+   "keywords": [
+    "트럼프"
+   ],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "",
+   "title": "[미국채] 벤치마크 미국 10년물 수익률, 25년 만에 처음으로 2026년 5% 초과로 마감",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_XGNGu4sWBvnB",
+   "date": "2027-01-01",
+   "time": "05:27",
+   "published_at": "2027-01-01T05:27:31+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [
+    "시황/분석"
+   ],
+   "view_count": 87,
+   "summary": "2026년 마지막 거래일에 벤치마크 10년물 미 국채 수익률 15bp 상승 2년물 미 국채 수익률 15bp 급등해 4.99% 분석가들 “...",
+   "keywords": [],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "트럼프",
+   "title": "카타르 에미르와 트럼프 대통령, 역내 분쟁의 긴장 완화와 확산 방지를 위한 외교적 노력 전화 통화로 논의 - 아미리 디완",
+   "source": "financial-juice",
+   "url": "https://www.saveticker.com/news/news_Tlof5rHEwJN2",
+   "date": "2027-01-01",
+   "time": "05:25",
+   "published_at": "2027-01-01T05:25:09+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [
+    "속보"
+   ],
+   "view_count": 237,
+   "summary": "",
+   "keywords": [
+    "트럼프"
+   ],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "미국 이란 전쟁",
+   "title": "[종합2보] 2026년 원자재 중 상승폭 1위인 석유, 귀금속은 큰 타격",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_TH7hJg7re3BG",
+   "date": "2027-01-01",
+   "time": "05:20",
+   "published_at": "2027-01-01T05:20:29+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [
+    "종합"
+   ],
+   "view_count": 68,
+   "summary": "이란 전쟁으로 공급 차질 빚으며 2026년 원자재 상승률 선두에 선 석유 금리 상승에 은과 팔라듐 약 40% 하락 역대급 엘니뇨로 농산물...",
+   "keywords": [
+    "미국 이란 전쟁"
+   ],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "트럼프",
+   "title": "새 트럼프 소비자 감시기구, 기관 인력 대폭 감축 계획 철회…이메일에 따르면",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_BETPctB90dBQ",
+   "date": "2027-01-01",
+   "time": "05:18",
+   "published_at": "2027-01-01T05:18:22+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [],
+   "view_count": 68,
+   "summary": "워싱턴, 12월 31일 (로이터) - 로이터가 검토한 이메일에 따르면, 목요일 새로 취임한 미국 소비자금융보호국 국장은 기관 직원의 압도적 다수...",
+   "keywords": [
+    "트럼프"
+   ],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "트럼프",
+   "title": "[단신] 미국 FAA, 교통부가 에어 스페이스 인텔리전스와 계약 체결했다고 밝혀",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_fSj-cefvOfJG",
+   "date": "2027-01-01",
+   "time": "05:10",
+   "published_at": "2027-01-01T05:10:13+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [],
+   "view_count": 41,
+   "summary": "12월 31일 (로이터) - 미국 FAA: 트럼프 대통령의 교통부, 에어 스페이스 인텔리전스와 계약 체결 미국 FAA: 계약에 따라 미국...",
+   "keywords": [
+    "트럼프"
+   ],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "트럼프",
+   "title": "새 트럼프 대통령 소비자 감시기구, 기관 인력을 3분의 2 줄이려는 행정부 계획 철회…이메일에 따르면",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_LBbGx_jesBUE",
+   "date": "2027-01-01",
+   "time": "05:07",
+   "published_at": "2027-01-01T05:07:10+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [
+    "속보"
+   ],
+   "view_count": 89,
+   "summary": "",
+   "keywords": [
+    "트럼프"
+   ],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "",
+   "title": "미국 FAA: FAA가 워런트를 행사한다면 모든 수익금은 재무부로 가거나, 의회의 승인을 받으면 국가 공역 시스템에 재투자될 수 있다",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_CE8YnitxLLYd",
+   "date": "2027-01-01",
+   "time": "05:06",
+   "published_at": "2027-01-01T05:06:27+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [
+    "속보"
+   ],
+   "view_count": 56,
+   "summary": "",
+   "keywords": [],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "미국 이란 전쟁",
+   "title": "트럼프 “이란 대규모 공격 재개 여부 아직 결정 안 해”",
+   "source": "Axios",
+   "url": "https://www.saveticker.com/news/news_xxzCx9tGvngf",
+   "date": "2027-01-01",
+   "time": "02:58",
+   "published_at": "2027-01-01T02:58:01+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "속보"
+   ],
+   "view_count": 7267,
+   "summary": "트럼프 대통령은 Axios와의 전화 인터뷰에서 이란에 대한 군사 공격 여부를 아직 결정하지 않았다고 밝힘 - 미 당국자들에 따르면 트럼프 대...",
+   "keywords": [
+    "미국 이란 전쟁",
+    "트럼프"
+   ],
+   "companies": [],
+   "is_top_story": true
   },
   {
    "keyword": "",
@@ -110,310 +426,12 @@
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 148,
+   "view_count": 217,
    "summary": "라스베이거스, 2026년 12월 31일 /PRNewswire/ -- 인공지능(“AI”) 데이터센터 기업인 Hyperscale Data, Inc....",
    "keywords": [],
    "companies": [
     "NVDA"
    ],
-   "is_top_story": false
-  },
-  {
-   "keyword": "트럼프",
-   "title": "[분석] 태양광 발전부터 스파이 혐의까지: 트럼프 대통령의 공습, 중국-쿠바 관계 위협",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_3u7-QHrqbnVB",
-   "date": "2026-12-31",
-   "time": "20:41",
-   "published_at": "2026-12-31T20:41:17+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [
-    "시황/분석"
-   ],
-   "view_count": 180,
-   "summary": "이념과 미국에 대한 반대를 바탕으로 한 베이징과 아바나의 유대 중국의 지원은 위기에 빠진 쿠바를 강화했다 베이징과 아바나, 미국의 간첩 ...",
-   "keywords": [
-    "트럼프"
-   ],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "미국 이란 전쟁",
-   "title": "[종합2보] 2026년 원자재 중 상승률 최고인 석유, 귀금속은 큰 타격",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_vx1wgnk_Ix5H",
-   "date": "2026-12-31",
-   "time": "20:32",
-   "published_at": "2026-12-31T20:32:30+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [
-    "종합"
-   ],
-   "view_count": 43,
-   "summary": "유가 업데이트 이란 전쟁으로 공급 차질 빚어지며 2026년 원자재 상승 주도한 유가 금리 상승에 은과 팔라듐 약 40% 하락 기록적인...",
-   "keywords": [
-    "미국 이란 전쟁"
-   ],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "미국 이란 전쟁",
-   "title": "[글로벌] 트럼프 대통령의 새 관세 부과와 이란을 둘러싼 추측 확산에 유가와 구리 급등",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_qPbBDU9vDwt0",
-   "date": "2026-12-31",
-   "time": "20:24",
-   "published_at": "2026-12-31T20:24:14+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [
-    "종합"
-   ],
-   "view_count": 195,
-   "summary": "유가 5% 급등, 2021년 이후 최대 연간 상승폭 기록할 전망 달러 랠리, 2015년 이후 가장 강력할 전망 트럼프 대통령의 새로운 관...",
-   "keywords": [
-    "미국 이란 전쟁",
-    "트럼프"
-   ],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "[로이터 뉴스 스케줄] 그리니치 표준시 오전 11시/미 동부시간 오전 6시",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_FIMbpV75ml5r",
-   "date": "2026-12-31",
-   "time": "20:01",
-   "published_at": "2026-12-31T20:01:26+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [
-    "종합"
-   ],
-   "view_count": 36,
-   "summary": "다음은 그리니치표준시 오전 11시/미 동부시간 오전 6시 기준 로이터 텍스트 서비스의 주요 기사와 예정된 보도 계획이다. 뉴스와 행사 전체 일정...",
-   "keywords": [],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "[주간전망] 고용 데이터, 미국 주식에 2027년 초 충격을 줄 수도",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_mZXKtlWzD-vG",
-   "date": "2026-12-31",
-   "time": "20:00",
-   "published_at": "2026-12-31T20:00:28+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [
-    "시황/분석"
-   ],
-   "view_count": 218,
-   "summary": "12월 비농업 고용보고서, 1월 8일 발표 예정 11월 보고서, 예상 밖 고용 감소 보여 지표 발표와 함께 금리 인상 베팅에 관심 집중 ...",
-   "keywords": [],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "미국 이란 전쟁",
-   "title": "[4보] 트럼프 대통령이 공습 재개를 검토 중인 것으로 전해진 가운데 이란, 전쟁 재개 준비됐다고 경고",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_g75wZT-uq78s",
-   "date": "2026-12-31",
-   "time": "19:42",
-   "published_at": "2026-12-31T19:42:28+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [],
-   "view_count": 851,
-   "summary": "업데이트: 4문단에 유가 상승 내용 추가, 10문단에 예멘 관련 맥락 추가, 18~20문단에 이란 경제와 지도자 내용 추가 트럼프 대통령, ...",
-   "keywords": [
-    "미국 이란 전쟁",
-    "트럼프"
-   ],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "[이머징] 유가 급등에 신흥시장 통화 약세…대부분 연간 손실 전망",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_1oWpVriThLwz",
-   "date": "2026-12-31",
-   "time": "19:31",
-   "published_at": "2026-12-31T19:31:26+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [
-    "종합"
-   ],
-   "view_count": 88,
-   "summary": "대부분의 시장이 새해 연휴로 휴장할 예정이어서 1월 1일 금요일에는 EMEA 신흥시장 보고서가 나오지 않는다. 보고서는 1월 4일 월요일 재개된...",
-   "keywords": [],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "트럼프",
-   "title": "트럼프 대통령이 정제 구리 수입품에 관세를 발표하면서 구리 광산업체 주가 상승",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_0pj5YCnvUBxY",
-   "date": "2026-12-31",
-   "time": "19:31",
-   "published_at": "2026-12-31T19:31:17+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [],
-   "view_count": 148,
-   "summary": "12월 31일 (로이터) - 도널드 트럼프 미국 대통령이 정제 구리 수입품에 새로운 관세를 부과한다고 발표한 뒤 목요일 장전 거래에서 구리 광산...",
-   "keywords": [
-    "트럼프"
-   ],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "미국 이란 전쟁",
-   "title": "[미국채] 미국이 이란에 대한 새로운 공습을 검토 중이라는 보도 후 수익률 급등",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_xzcvhQAy-DEr",
-   "date": "2026-12-31",
-   "time": "19:26",
-   "published_at": "2026-12-31T19:26:16+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [
-    "시황/분석"
-   ],
-   "view_count": 330,
-   "summary": "해리 로버트슨 런던, 12월 31일 (로이터) - 목요일 유가가 급등하면서 국채 수익률이 큰 폭으로 상승했다. 도널드 트럼프 미국 대통령이 ...",
-   "keywords": [
-    "미국 이란 전쟁",
-    "트럼프"
-   ],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "연말 거래에서 런던 FTSE 보합세… 6년 연속 연간 상승 향해",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_qcmnpT4e-4SE",
-   "date": "2026-12-31",
-   "time": "19:08",
-   "published_at": "2026-12-31T19:08:29+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [],
-   "view_count": 56,
-   "summary": "미국, 영국 및 유럽 주식시장 관련 로이터 라이브 블로그를 보려면 LIVE/를 클릭하거나 뉴스 창에 LIVE/를 입력하라. 12월 31일 - ...",
-   "keywords": [],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "트럼프",
-   "title": "인용-미국의 정제 구리 수입 관세 부과에 대한 반응",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_-gw0kEETEkIX",
-   "date": "2026-12-31",
-   "time": "18:42",
-   "published_at": "2026-12-31T18:42:32+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [],
-   "view_count": 166,
-   "summary": "추가 반응 12월 31일 (로이터) - 트럼프 대통령은 금요일부터 정제 구리에 15%의 수입 관세를 부과하며, 1년 뒤에는 30%로 오른다....",
-   "keywords": [
-    "트럼프"
-   ],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "미국 이란 전쟁",
-   "title": "(카더라) 이스라엘, 이란 공습 재개 가능성 속 안보 내각 소집",
-   "source": "블룸버그",
-   "url": "https://www.saveticker.com/news/news_HB-Vih-k8II8",
-   "date": "2026-12-31",
-   "time": "18:35",
-   "published_at": "2026-12-31T18:35:07+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE PICK",
-   "labels": [
-    "정보"
-   ],
-   "view_count": 8903,
-   "summary": "블룸버그 통신은 소식통을 인용해, 미국의 이란 공습 재개 가능성이 제기된 가운데 이스라엘이 목요일 안보 내각 회의를 열 예정임 - 이스라엘군...",
-   "keywords": [
-    "미국 이란 전쟁"
-   ],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "미국 이란 전쟁",
-   "title": "중동 증시-트럼프 대통령이 새로운 이란 공격을 검토 중이라는 보도에 주요 걸프 증시 하락",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_XKUASzvzfT2s",
-   "date": "2026-12-31",
-   "time": "17:43",
-   "published_at": "2026-12-31T17:43:20+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [],
-   "view_count": 397,
-   "summary": "12월 31일(로이터) - 뉴욕타임스가 트럼프 대통령이 이란에 대한 새로운 공습을 검토하고 있다고 보도한 뒤 목요일 이른 거래에서 걸프 지역 주...",
-   "keywords": [
-    "미국 이란 전쟁",
-    "트럼프"
-   ],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "트럼프",
-   "title": "[정리] 트럼프 대통령의 새로운 구리 관세는 무엇을 대상으로 하며 미국에는 누가 공급하는가?",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_0l_j57A-76YV",
-   "date": "2026-12-31",
-   "time": "17:07",
-   "published_at": "2026-12-31T17:07:11+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [],
-   "view_count": 302,
-   "summary": "12월 31일 (로이터) - 도널드 트럼프 대통령은 수요일 2027년 1월 1일부터 정련 구리 수입에 15% 관세를 부과하고, 1년 뒤에는 세율...",
-   "keywords": [
-    "트럼프"
-   ],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "미 쿠바 공습 이후 2028년 대선 줄타기…전면 나선 루비오, 거리 두는 밴스",
-   "source": "월스트리트저널",
-   "url": "https://www.saveticker.com/news/news_bt_0ofK39g13",
-   "date": "2026-12-31",
-   "time": "17:01",
-   "published_at": "2026-12-31T17:01:54+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE PICK",
-   "labels": [
-    "정보",
-    "분석"
-   ],
-   "view_count": 1999,
-   "summary": "월스트리트저널에 따르면, 2028년 대선 출마를 저울질하는 JD 밴스 부통령과 마코 루비오 국무장관이 미국의 쿠바 공습 이후 서로 다른 행보를 ...",
-   "keywords": [],
-   "companies": [],
    "is_top_story": false
   },
   {
@@ -429,7 +447,7 @@
    "labels": [
     "정보"
    ],
-   "view_count": 13620,
+   "view_count": 18372,
    "summary": "트럼프 행정부는 2027년 1월 1일부터 구리 합금을 포함한 수입 정제 구리에 15%의 관세를 부과하고, 2028년 1월 1일부터는 관세율을 3...",
    "keywords": [
     "트럼프"
@@ -450,7 +468,7 @@
    "labels": [
     "정보"
    ],
-   "view_count": 22663,
+   "view_count": 25089,
    "summary": "뉴욕타임스는 당국자를 인용해, 트럼프 대통령이 이란에 대한 대규모 군사 공격 재개를 진지하게 검토하고 있다고 보도함 - 트럼프 행정부 고위 ...",
    "keywords": [
     "미국 이란 전쟁",
@@ -472,7 +490,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 11672,
+   "view_count": 12778,
    "summary": "다리오 아모데이 앤트로픽 CEO는 X를 통해 이번 주 공격에서 피해는 면했지만, 공격 방어에는 운도 크게 따르는 만큼 조만간 보안 수준을 훨씬 ...",
    "keywords": [],
    "companies": [],
@@ -492,7 +510,7 @@
     "속보",
     "연준"
    ],
-   "view_count": 36677,
+   "view_count": 37515,
    "summary": "12월 FOMC 의사록에 따르면, 연준이 만장일치로 기준금리를 25bp(4.00~4.25%) 인상한 가운데 거의 모든 참석자가 현재 전망이 이어...",
    "keywords": [],
    "companies": [],
@@ -511,7 +529,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 17757,
+   "view_count": 18339,
    "summary": "일론 머스크는 스페이스X가 앤트로픽의 AI를 몰래 활용해 그록을 학습시켰다는 뉴욕타임스(NYT) 보도를 짜깁기와 거짓이라며 정면 반박함 - ...",
    "keywords": [],
    "companies": [],
@@ -528,7 +546,7 @@
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 297,
+   "view_count": 309,
    "summary": "12월 30일(로이터) - 뉴욕타임스는 수요일, 일론 머스크의 스페이스X SPCX.O 엔지니어들이 앤트로픽 ANT.O의 인공지능 모델을 은밀히 ...",
    "keywords": [],
    "companies": [
@@ -549,7 +567,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 19835,
+   "view_count": 20090,
    "summary": "뉴욕타임스는 전·현직 직원들을 인용해, 스페이스X가 1년 넘게 앤트로픽의 AI 모델을 몰래 활용해 자사 챗봇 '그록(Grok)'을 학습시켜 왔다...",
    "keywords": [],
    "companies": [],
@@ -566,7 +584,7 @@
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 618,
+   "view_count": 629,
    "summary": "SK하이닉스와 애널리스트의 의견 추가 서울, 12월 30일 (로이터) - 한국 반도체 제조업체 SK하이닉스 000660.KS는 AI 주도 수...",
    "keywords": [],
    "companies": [
@@ -587,7 +605,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 14460,
+   "view_count": 14531,
    "summary": "SK하이닉스는 메모리 반도체 생산을 위해 네덜란드 ASML로부터 약 9조 3,135억 원 규모의 심자외선(DUV) 노광장비를 도입하기로 했다고 ...",
    "keywords": [],
    "companies": [
@@ -604,11 +622,11 @@
    "time": "16:45",
    "published_at": "2026-12-30T16:45:22+09:00",
    "origin": "SAVE",
-   "badge": "SAVE",
+   "badge": "SAVE PICK",
    "labels": [
     "정보"
    ],
-   "view_count": 2495,
+   "view_count": 2515,
    "summary": "파이낸셜타임스(FT)는 중국으로 밀반입된 엔비디아 반도체를 유통하는 업체들이 자금력과 컴퓨팅 자원, 업계 인맥을 발판 삼아 AI 소프트웨어와 데...",
    "keywords": [
     "엔비디아"
@@ -631,7 +649,7 @@
    "labels": [
     "정보"
    ],
-   "view_count": 15516,
+   "view_count": 15599,
    "summary": "디인포메이션은 소식통을 인용해, 오라클이 오픈AI의 자체 설계 데이터센터용 AI 칩 '할라페뇨'를 구매하기 위해 브로드컴과 최대 157억 달러 ...",
    "keywords": [],
    "companies": [
@@ -653,7 +671,7 @@
    "labels": [
     "정보"
    ],
-   "view_count": 10975,
+   "view_count": 11025,
    "summary": "트럼프 대통령은 '미주 방패(Shield of the Americas)' 회의에서 루비오 국무장관이 미국의 요구 조건을 전달하기 위해 쿠바 측과...",
    "keywords": [
     "트럼프"
@@ -675,7 +693,7 @@
     "정보",
     "암호화폐"
    ],
-   "view_count": 8949,
+   "view_count": 8993,
    "summary": "미국 뉴욕 연방법원은 29일(현지시간) 칼시, 코인베이스, 크라켄의 자회사 비트노미얼 등 3개사의 개별주식 무기한 선물 거래를 잠정 중단시킴 ...",
    "keywords": [],
    "companies": [],
@@ -694,7 +712,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 18065,
+   "view_count": 18092,
    "summary": "로이터 통신은 업계 관계자들을 인용해, 엔비디아 고객사들이 구글과 AMD의 AI 반도체를 대안으로 검토하는 데 점차 적극적인 모습을 보이고 있다...",
    "keywords": [
     "엔비디아"
@@ -716,7 +734,7 @@
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 333,
+   "view_count": 336,
    "summary": "엔비디아 칩 고객들, 구글과 AMD를 대안으로 논의할 의향이 점점 커져, 소식통 전해 소규모 클라우드 기업들은 경쟁 프로세서를 택하면 엔비디...",
    "keywords": [
     "엔비디아"
@@ -740,7 +758,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 453,
+   "view_count": 456,
    "summary": "",
    "keywords": [],
    "companies": [
@@ -761,7 +779,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 255,
+   "view_count": 256,
    "summary": "",
    "keywords": [
     "엔비디아"
@@ -785,7 +803,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 198,
+   "view_count": 199,
    "summary": "",
    "keywords": [
     "엔비디아"
@@ -807,27 +825,8 @@
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 196,
+   "view_count": 198,
    "summary": "9번째 문단에 논평 응답 추가 안하타 루프라이 기자 12월 29일 (로이터) - 일론 머스크, 샘 올트먼, 다리오 아모데이는 미국 주요 ...",
-   "keywords": [],
-   "companies": [
-    "NVDA"
-   ],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "[2보] 메가딜이 2027년까지 글로벌 M&A 급증을 이끌 것이라고 은행가들 말해",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_vRG0p3Ww05YS",
-   "date": "2026-12-29",
-   "time": "23:44",
-   "published_at": "2026-12-29T23:44:25+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [],
-   "view_count": 230,
-   "summary": "글로벌 M&A 규모, 12월 29일까지 15% 증가한 5조 2000억 달러 2026년 국경 간 거래 26% 증가한 1조 7600억 달러 ...",
    "keywords": [],
    "companies": [
     "NVDA"
@@ -836,6 +835,28 @@
   }
  ],
  "top_stories": [
+  {
+   "keyword": "미국 이란 전쟁",
+   "title": "트럼프 “이란 대규모 공격 재개 여부 아직 결정 안 해”",
+   "source": "Axios",
+   "url": "https://www.saveticker.com/news/news_xxzCx9tGvngf",
+   "date": "2027-01-01",
+   "time": "02:58",
+   "published_at": "2027-01-01T02:58:01+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "속보"
+   ],
+   "view_count": 7267,
+   "summary": "트럼프 대통령은 Axios와의 전화 인터뷰에서 이란에 대한 군사 공격 여부를 아직 결정하지 않았다고 밝힘 - 미 당국자들에 따르면 트럼프 대...",
+   "keywords": [
+    "미국 이란 전쟁",
+    "트럼프"
+   ],
+   "companies": [],
+   "is_top_story": true
+  },
   {
    "keyword": "트럼프",
    "title": "트럼프, 내년 1월부터 정제 구리에 15% 관세…2028년에는 30%로 인상",
@@ -849,7 +870,7 @@
    "labels": [
     "정보"
    ],
-   "view_count": 13620,
+   "view_count": 18372,
    "summary": "트럼프 행정부는 2027년 1월 1일부터 구리 합금을 포함한 수입 정제 구리에 15%의 관세를 부과하고, 2028년 1월 1일부터는 관세율을 3...",
    "keywords": [
     "트럼프"
@@ -870,7 +891,7 @@
    "labels": [
     "정보"
    ],
-   "view_count": 22663,
+   "view_count": 25089,
    "summary": "뉴욕타임스는 당국자를 인용해, 트럼프 대통령이 이란에 대한 대규모 군사 공격 재개를 진지하게 검토하고 있다고 보도함 - 트럼프 행정부 고위 ...",
    "keywords": [
     "미국 이란 전쟁",
@@ -892,7 +913,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 11672,
+   "view_count": 12778,
    "summary": "다리오 아모데이 앤트로픽 CEO는 X를 통해 이번 주 공격에서 피해는 면했지만, 공격 방어에는 운도 크게 따르는 만큼 조만간 보안 수준을 훨씬 ...",
    "keywords": [],
    "companies": [],
@@ -912,7 +933,7 @@
     "속보",
     "연준"
    ],
-   "view_count": 36677,
+   "view_count": 37515,
    "summary": "12월 FOMC 의사록에 따르면, 연준이 만장일치로 기준금리를 25bp(4.00~4.25%) 인상한 가운데 거의 모든 참석자가 현재 전망이 이어...",
    "keywords": [],
    "companies": [],
@@ -931,7 +952,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 17757,
+   "view_count": 18339,
    "summary": "일론 머스크는 스페이스X가 앤트로픽의 AI를 몰래 활용해 그록을 학습시켰다는 뉴욕타임스(NYT) 보도를 짜깁기와 거짓이라며 정면 반박함 - ...",
    "keywords": [],
    "companies": [],
@@ -950,7 +971,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 19835,
+   "view_count": 20090,
    "summary": "뉴욕타임스는 전·현직 직원들을 인용해, 스페이스X가 1년 넘게 앤트로픽의 AI 모델을 몰래 활용해 자사 챗봇 '그록(Grok)'을 학습시켜 왔다...",
    "keywords": [],
    "companies": [],
@@ -969,7 +990,7 @@
    "labels": [
     "정보"
    ],
-   "view_count": 15516,
+   "view_count": 15599,
    "summary": "디인포메이션은 소식통을 인용해, 오라클이 오픈AI의 자체 설계 데이터센터용 AI 칩 '할라페뇨'를 구매하기 위해 브로드컴과 최대 157억 달러 ...",
    "keywords": [],
    "companies": [
@@ -991,7 +1012,7 @@
    "labels": [
     "정보"
    ],
-   "view_count": 10975,
+   "view_count": 11025,
    "summary": "트럼프 대통령은 '미주 방패(Shield of the Americas)' 회의에서 루비오 국무장관이 미국의 요구 조건을 전달하기 위해 쿠바 측과...",
    "keywords": [
     "트럼프"
@@ -1013,7 +1034,7 @@
     "정보",
     "암호화폐"
    ],
-   "view_count": 8949,
+   "view_count": 8993,
    "summary": "미국 뉴욕 연방법원은 29일(현지시간) 칼시, 코인베이스, 크라켄의 자회사 비트노미얼 등 3개사의 개별주식 무기한 선물 거래를 잠정 중단시킴 ...",
    "keywords": [],
    "companies": [],
@@ -1021,26 +1042,6 @@
   }
  ],
  "calendar": [
-  {
-   "id": "12584",
-   "title": "신규실업수당청구건수 ★★★",
-   "market": "us",
-   "date": "2026-12-31",
-   "time": "22:30",
-   "datetime": "2026-12-31T22:30:00+09:00",
-   "note": "이전: 181K 예측: 187.0K",
-   "importance": 3
-  },
-  {
-   "id": "12588",
-   "title": "EIA 천연가스 재고 ★",
-   "market": "us",
-   "date": "2027-01-01",
-   "time": "00:30",
-   "datetime": "2027-01-01T00:30:00+09:00",
-   "note": "이전: -101Bcf",
-   "importance": 1
-  },
   {
    "id": "12846",
    "title": "신정 휴장",
@@ -1078,7 +1079,7 @@
    "date": "2027-01-06",
    "time": "00:00",
    "datetime": "2027-01-06T00:00:00+09:00",
-   "note": "이전: 55.4 예측: 55.5",
+   "note": "이전: 55.4 예측: 55.2",
    "importance": 3
   },
   {
@@ -1088,7 +1089,7 @@
    "date": "2027-01-06",
    "time": "00:00",
    "datetime": "2027-01-06T00:00:00+09:00",
-   "note": "이전: 7.739M 예측: 7.3M",
+   "note": "이전: 7.739M 예측: 7.73M",
    "importance": 3
   },
   {
@@ -1138,7 +1139,7 @@
    "date": "2027-01-07",
    "time": "22:30",
    "datetime": "2027-01-07T22:30:00+09:00",
-   "note": "이전: $-120.3B 예측: $-133.3B",
+   "note": "이전: $-120.3B 예측: $-119.0B",
    "importance": 2
   },
   {
@@ -1148,7 +1149,7 @@
    "date": "2027-01-07",
    "time": "22:30",
    "datetime": "2027-01-07T22:30:00+09:00",
-   "note": "예측: 193.0K",
+   "note": "이전: 188K 예측: 193.0K",
    "importance": 3
   },
   {
@@ -1178,7 +1179,7 @@
    "date": "2027-01-08",
    "time": "00:30",
    "datetime": "2027-01-08T00:30:00+09:00",
-   "note": "",
+   "note": "이전: -79Bcf",
    "importance": 1
   },
   {
@@ -1188,7 +1189,7 @@
    "date": "2027-01-08",
    "time": "22:30",
    "datetime": "2027-01-08T22:30:00+09:00",
-   "note": "이전: -6K 예측: 25.0K",
+   "note": "이전: -6K 예측: 50.0K",
    "importance": 3
   },
   {
@@ -1278,7 +1279,7 @@
    "date": "2027-01-09",
    "time": "05:00",
    "datetime": "2027-01-09T05:00:00+09:00",
-   "note": "이전: $6.15B 예측: $5.0B",
+   "note": "이전: $6.15B 예측: $9.0B",
    "importance": 1
   },
   {
@@ -1370,6 +1371,46 @@
    "datetime": "2027-01-14T03:00:00+09:00",
    "note": "이전: 5.3%",
    "importance": 2
+  },
+  {
+   "id": "12848",
+   "title": "신규실업수당청구건수 ★★★",
+   "market": "us",
+   "date": "2027-01-14",
+   "time": "22:30",
+   "datetime": "2027-01-14T22:30:00+09:00",
+   "note": "",
+   "importance": 3
+  },
+  {
+   "id": "12849",
+   "title": "12월 근원 PPI 상승률 ★★★",
+   "market": "us",
+   "date": "2027-01-14",
+   "time": "22:30",
+   "datetime": "2027-01-14T22:30:00+09:00",
+   "note": "이전: 4.9%",
+   "importance": 3
+  },
+  {
+   "id": "12850",
+   "title": "12월 PPI 상승률 ★★★",
+   "market": "us",
+   "date": "2027-01-14",
+   "time": "22:30",
+   "datetime": "2027-01-14T22:30:00+09:00",
+   "note": "이전: 5.7%",
+   "importance": 3
+  },
+  {
+   "id": "12851",
+   "title": "EIA 천연가스 재고 ★",
+   "market": "us",
+   "date": "2027-01-15",
+   "time": "00:30",
+   "datetime": "2027-01-15T00:30:00+09:00",
+   "note": "",
+   "importance": 1
   }
  ],
  "endpoints": {
