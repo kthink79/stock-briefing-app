@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "source": "SAVE(세이브티커) saveticker.com",
- "fetched_at": "2026-12-31T08:36:56+09:00",
+ "fetched_at": "2026-12-31T21:37:40+09:00",
  "fetched_via": "browser-session",
  "interests": {
   "keywords": [
@@ -20,115 +20,161 @@
  "count": 40,
  "news": [
   {
-   "keyword": "",
-   "title": "SAVE 마감 리포트｜ 26년 12월 30일 (수) - 텍스트",
-   "source": "SAVE PICK",
-   "url": "https://www.saveticker.com/news/news_rbrCrAh1mrpE",
+   "keyword": "트럼프",
+   "title": "속보-트럼프 대통령, 항공 안전 법안 서명…백악관 발표",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_ggC0d3x3lbJ2",
    "date": "2026-12-31",
-   "time": "07:45",
-   "published_at": "2026-12-31T07:45:59+09:00",
+   "time": "21:03",
+   "published_at": "2026-12-31T21:03:12+09:00",
    "origin": "SAVE",
-   "badge": "SAVE PICK",
+   "badge": "SAVE",
+   "labels": [
+    "속보"
+   ],
+   "view_count": 693,
+   "summary": "",
+   "keywords": [
+    "트럼프"
+   ],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "트럼프",
+   "title": "트럼프 대통령, 치명적인 공중 충돌 후 미국 항공 안전 법안에 서명",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_ecBsY4mrA23Z",
+   "date": "2026-12-31",
+   "time": "21:00",
+   "published_at": "2026-12-31T21:00:20+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [],
+   "view_count": 448,
+   "summary": "데이비드 셰퍼드슨 기자 워싱턴, 12월 31일 (로이터) - 백악관은 도널드 트럼프 미국 대통령이 인근 항공기를 표시하는 기술을 여객기에 장...",
+   "keywords": [
+    "트럼프"
+   ],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "트럼프",
+   "title": "트럼프 대통령, 항공 안전 법안 서명…백악관 밝혀",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_6fvslV8YQG8b",
+   "date": "2026-12-31",
+   "time": "21:00",
+   "published_at": "2026-12-31T21:00:11+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [
+    "속보"
+   ],
+   "view_count": 250,
+   "summary": "",
+   "keywords": [
+    "트럼프"
+   ],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "",
+   "title": "[미국증시] AI 불안과 금리 인상이 투자 수요를 꺾으면서 월가, 2022년 이후 가장 약한 한 해 맞을 전망",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_myuF-JiDIIWZ",
+   "date": "2026-12-31",
+   "time": "20:45",
+   "published_at": "2026-12-31T20:45:38+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
    "labels": [
     "종합"
    ],
-   "view_count": 3062,
-   "summary": "금일 미국 증시는 하락 마감했습니다. 연말을 맞아 거래가 한산한 가운데, 메타와 스페이스X 등 대형 기술주의 약세가 시장에 부담을 줬습니다...",
+   "view_count": 212,
+   "summary": "미국, 영국 및 유럽 증시에 관한 로이터 실시간 블로그를 보려면 LIVE/를 클릭하거나 뉴스 창에 LIVE/를 입력하라. 선물 하락: 다우 ...",
    "keywords": [],
    "companies": [],
    "is_top_story": false
   },
   {
    "keyword": "",
-   "title": "[곡물] 달러 강세와 원유 약세에 옥수수·대두 선물 하락",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_owbS4mjAeDYd",
+   "title": "하이퍼스케일 데이터의 얼라이언스 클라우드 서비스, 기존 네오클라우드 고객이 미시간 데이터센터에서 NVIDIA B300 서버 첫 설치를 완료했다고 발표",
+   "source": "prnewswire-us",
+   "url": "https://www.saveticker.com/news/news_8ZlqL27s3tV3",
    "date": "2026-12-31",
-   "time": "07:35",
-   "published_at": "2026-12-31T07:35:18+09:00",
+   "time": "20:45",
+   "published_at": "2026-12-31T20:45:00+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [],
+   "view_count": 148,
+   "summary": "라스베이거스, 2026년 12월 31일 /PRNewswire/ -- 인공지능(“AI”) 데이터센터 기업인 Hyperscale Data, Inc....",
+   "keywords": [],
+   "companies": [
+    "NVDA"
+   ],
+   "is_top_story": false
+  },
+  {
+   "keyword": "트럼프",
+   "title": "[분석] 태양광 발전부터 스파이 혐의까지: 트럼프 대통령의 공습, 중국-쿠바 관계 위협",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_3u7-QHrqbnVB",
+   "date": "2026-12-31",
+   "time": "20:41",
+   "published_at": "2026-12-31T20:41:17+09:00",
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [
     "시황/분석"
    ],
-   "view_count": 25,
-   "summary": "미국 종가 반영해 업데이트 줄리 잉거스엔 작성 시카고, 12월 30일 (로이터) - 애널리스트들은 휴일로 거래가 한산한 가운데 수요일 시...",
-   "keywords": [],
+   "view_count": 180,
+   "summary": "이념과 미국에 대한 반대를 바탕으로 한 베이징과 아바나의 유대 중국의 지원은 위기에 빠진 쿠바를 강화했다 베이징과 아바나, 미국의 간첩 ...",
+   "keywords": [
+    "트럼프"
+   ],
    "companies": [],
    "is_top_story": false
   },
   {
-   "keyword": "",
-   "title": "[글로벌] 매파적 연준 의사록 이후 세계 주가 하락세 지속, 유가 하락",
+   "keyword": "미국 이란 전쟁",
+   "title": "[종합2보] 2026년 원자재 중 상승률 최고인 석유, 귀금속은 큰 타격",
    "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_Up8wptNjd6II",
+   "url": "https://www.saveticker.com/news/news_vx1wgnk_Ix5H",
    "date": "2026-12-31",
-   "time": "07:03",
-   "published_at": "2026-12-31T07:03:20+09:00",
+   "time": "20:32",
+   "published_at": "2026-12-31T20:32:30+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [
+    "종합"
+   ],
+   "view_count": 43,
+   "summary": "유가 업데이트 이란 전쟁으로 공급 차질 빚어지며 2026년 원자재 상승 주도한 유가 금리 상승에 은과 팔라듐 약 40% 하락 기록적인...",
+   "keywords": [
+    "미국 이란 전쟁"
+   ],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "미국 이란 전쟁",
+   "title": "[글로벌] 트럼프 대통령의 새 관세 부과와 이란을 둘러싼 추측 확산에 유가와 구리 급등",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_qPbBDU9vDwt0",
+   "date": "2026-12-31",
+   "time": "20:24",
+   "published_at": "2026-12-31T20:24:14+09:00",
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [
     "종합"
    ],
    "view_count": 195,
-   "summary": "2142 GMT에 업데이트됨 대부분의 연준 당국자, 2027년 추가 금리 인상 필요성에 무게 사이버 공격 물결에 전 세계 경계 고조 ...",
-   "keywords": [],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "[로이터 뉴스 스케줄] 오전 6시 SGT/오후 10시 GMT",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_QBItgiQmqAK6",
-   "date": "2026-12-31",
-   "time": "07:01",
-   "published_at": "2026-12-31T07:01:16+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [
-    "종합"
-   ],
-   "view_count": 15,
-   "summary": "로이터 텍스트 서비스의 주요 뉴스와 예정된 취재 계획을 싱가포르 시간 오전 6시/그리니치 표준시 오후 10시 기준으로 전한다. 뉴스와 행사 전체...",
-   "keywords": [],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "[미국증시] AI 불확실성이 커지면서 주가 하락",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_oqBpAfMKAmuG",
-   "date": "2026-12-31",
-   "time": "06:24",
-   "published_at": "2026-12-31T06:24:15+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [
-    "종합"
-   ],
-   "view_count": 443,
-   "summary": "거래량과 시장 폭에 관한 내용 추가 뉴욕타임스 보도 후 스페이스X 주가 하락 연준 의사록, 상당수 위원이 2027년 추가 금리 인상이 필...",
-   "keywords": [],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "미국 이란 전쟁",
-   "title": "트럼프 대통령의 이란 관련 회의, 수요일 저녁 열릴 것으로 예상 - 미 당국자 2명을 인용한 악시오스",
-   "source": "financial-juice",
-   "url": "https://www.saveticker.com/news/news_3Df0J1MmDYFz",
-   "date": "2026-12-31",
-   "time": "06:02",
-   "published_at": "2026-12-31T06:02:15+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [
-    "속보"
-   ],
-   "view_count": 670,
-   "summary": "",
+   "summary": "유가 5% 급등, 2021년 이후 최대 연간 상승폭 기록할 전망 달러 랠리, 2015년 이후 가장 강력할 전망 트럼프 대통령의 새로운 관...",
    "keywords": [
     "미국 이란 전쟁",
     "트럼프"
@@ -138,38 +184,94 @@
   },
   {
    "keyword": "",
-   "title": "[이머징] 연준 의사록이 금리 장기 고공 유지 전망을 강화하면서 중남미 외환, 달러 대비 하락",
+   "title": "[로이터 뉴스 스케줄] 그리니치 표준시 오전 11시/미 동부시간 오전 6시",
    "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_o3VjxtxfQoFC",
+   "url": "https://www.saveticker.com/news/news_FIMbpV75ml5r",
    "date": "2026-12-31",
-   "time": "06:01",
-   "published_at": "2026-12-31T06:01:16+09:00",
+   "time": "20:01",
+   "published_at": "2026-12-31T20:01:26+09:00",
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [
     "종합"
    ],
-   "view_count": 56,
-   "summary": "칠레 중앙은행, 1월 금리를 5%로 인상할 것으로 예상된다고 트레이더들 밝혀 룰라의 예상 밖 10월 재선이 상반기 자산의 강한 성과 이후 브...",
+   "view_count": 36,
+   "summary": "다음은 그리니치표준시 오전 11시/미 동부시간 오전 6시 기준 로이터 텍스트 서비스의 주요 기사와 예정된 보도 계획이다. 뉴스와 행사 전체 일정...",
+   "keywords": [],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "",
+   "title": "[주간전망] 고용 데이터, 미국 주식에 2027년 초 충격을 줄 수도",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_mZXKtlWzD-vG",
+   "date": "2026-12-31",
+   "time": "20:00",
+   "published_at": "2026-12-31T20:00:28+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [
+    "시황/분석"
+   ],
+   "view_count": 218,
+   "summary": "12월 비농업 고용보고서, 1월 8일 발표 예정 11월 보고서, 예상 밖 고용 감소 보여 지표 발표와 함께 금리 인상 베팅에 관심 집중 ...",
+   "keywords": [],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "미국 이란 전쟁",
+   "title": "[4보] 트럼프 대통령이 공습 재개를 검토 중인 것으로 전해진 가운데 이란, 전쟁 재개 준비됐다고 경고",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_g75wZT-uq78s",
+   "date": "2026-12-31",
+   "time": "19:42",
+   "published_at": "2026-12-31T19:42:28+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [],
+   "view_count": 851,
+   "summary": "업데이트: 4문단에 유가 상승 내용 추가, 10문단에 예멘 관련 맥락 추가, 18~20문단에 이란 경제와 지도자 내용 추가 트럼프 대통령, ...",
+   "keywords": [
+    "미국 이란 전쟁",
+    "트럼프"
+   ],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "",
+   "title": "[이머징] 유가 급등에 신흥시장 통화 약세…대부분 연간 손실 전망",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_1oWpVriThLwz",
+   "date": "2026-12-31",
+   "time": "19:31",
+   "published_at": "2026-12-31T19:31:26+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [
+    "종합"
+   ],
+   "view_count": 88,
+   "summary": "대부분의 시장이 새해 연휴로 휴장할 예정이어서 1월 1일 금요일에는 EMEA 신흥시장 보고서가 나오지 않는다. 보고서는 1월 4일 월요일 재개된...",
    "keywords": [],
    "companies": [],
    "is_top_story": false
   },
   {
    "keyword": "트럼프",
-   "title": "트럼프 대통령, 해외 정보 권한 연장 법안 서명 - 백악관",
-   "source": "financial-juice",
-   "url": "https://www.saveticker.com/news/news_XFYGpBkyW2Fm",
+   "title": "트럼프 대통령이 정제 구리 수입품에 관세를 발표하면서 구리 광산업체 주가 상승",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_0pj5YCnvUBxY",
    "date": "2026-12-31",
-   "time": "05:30",
-   "published_at": "2026-12-31T05:30:14+09:00",
+   "time": "19:31",
+   "published_at": "2026-12-31T19:31:17+09:00",
    "origin": "SAVE",
    "badge": "SAVE",
-   "labels": [
-    "속보"
-   ],
-   "view_count": 299,
-   "summary": "",
+   "labels": [],
+   "view_count": 148,
+   "summary": "12월 31일 (로이터) - 도널드 트럼프 미국 대통령이 정제 구리 수입품에 새로운 관세를 부과한다고 발표한 뒤 목요일 장전 거래에서 구리 광산...",
    "keywords": [
     "트럼프"
    ],
@@ -178,19 +280,19 @@
   },
   {
    "keyword": "미국 이란 전쟁",
-   "title": "미국 당국자, 오늘 이란 관련 트럼프 대통령 각료급 회의 확인 - 악시오스",
-   "source": "financial-juice",
-   "url": "https://www.saveticker.com/news/news_9WfQtF5HQpGc",
+   "title": "[미국채] 미국이 이란에 대한 새로운 공습을 검토 중이라는 보도 후 수익률 급등",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_xzcvhQAy-DEr",
    "date": "2026-12-31",
-   "time": "05:20",
-   "published_at": "2026-12-31T05:20:08+09:00",
+   "time": "19:26",
+   "published_at": "2026-12-31T19:26:16+09:00",
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [
-    "속보"
+    "시황/분석"
    ],
-   "view_count": 540,
-   "summary": "",
+   "view_count": 330,
+   "summary": "해리 로버트슨 런던, 12월 31일 (로이터) - 목요일 유가가 급등하면서 국채 수익률이 큰 폭으로 상승했다. 도널드 트럼프 미국 대통령이 ...",
    "keywords": [
     "미국 이란 전쟁",
     "트럼프"
@@ -199,124 +301,182 @@
    "is_top_story": false
   },
   {
-   "keyword": "미국 이란 전쟁",
-   "title": "(카더라) 트럼프 행정부, 오늘 오후 이란 관련 장관급 회의 개최 예정",
-   "source": "CBS",
-   "url": "https://www.saveticker.com/news/news_0LY9zXoYRtnQ",
+   "keyword": "",
+   "title": "연말 거래에서 런던 FTSE 보합세… 6년 연속 연간 상승 향해",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_qcmnpT4e-4SE",
    "date": "2026-12-31",
-   "time": "05:13",
-   "published_at": "2026-12-31T05:13:01+09:00",
+   "time": "19:08",
+   "published_at": "2026-12-31T19:08:29+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [],
+   "view_count": 56,
+   "summary": "미국, 영국 및 유럽 주식시장 관련 로이터 라이브 블로그를 보려면 LIVE/를 클릭하거나 뉴스 창에 LIVE/를 입력하라. 12월 31일 - ...",
+   "keywords": [],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "트럼프",
+   "title": "인용-미국의 정제 구리 수입 관세 부과에 대한 반응",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_-gw0kEETEkIX",
+   "date": "2026-12-31",
+   "time": "18:42",
+   "published_at": "2026-12-31T18:42:32+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [],
+   "view_count": 166,
+   "summary": "추가 반응 12월 31일 (로이터) - 트럼프 대통령은 금요일부터 정제 구리에 15%의 수입 관세를 부과하며, 1년 뒤에는 30%로 오른다....",
+   "keywords": [
+    "트럼프"
+   ],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "미국 이란 전쟁",
+   "title": "(카더라) 이스라엘, 이란 공습 재개 가능성 속 안보 내각 소집",
+   "source": "블룸버그",
+   "url": "https://www.saveticker.com/news/news_HB-Vih-k8II8",
+   "date": "2026-12-31",
+   "time": "18:35",
+   "published_at": "2026-12-31T18:35:07+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "정보"
+   ],
+   "view_count": 8903,
+   "summary": "블룸버그 통신은 소식통을 인용해, 미국의 이란 공습 재개 가능성이 제기된 가운데 이스라엘이 목요일 안보 내각 회의를 열 예정임 - 이스라엘군...",
+   "keywords": [
+    "미국 이란 전쟁"
+   ],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "미국 이란 전쟁",
+   "title": "중동 증시-트럼프 대통령이 새로운 이란 공격을 검토 중이라는 보도에 주요 걸프 증시 하락",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_XKUASzvzfT2s",
+   "date": "2026-12-31",
+   "time": "17:43",
+   "published_at": "2026-12-31T17:43:20+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [],
+   "view_count": 397,
+   "summary": "12월 31일(로이터) - 뉴욕타임스가 트럼프 대통령이 이란에 대한 새로운 공습을 검토하고 있다고 보도한 뒤 목요일 이른 거래에서 걸프 지역 주...",
+   "keywords": [
+    "미국 이란 전쟁",
+    "트럼프"
+   ],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "트럼프",
+   "title": "[정리] 트럼프 대통령의 새로운 구리 관세는 무엇을 대상으로 하며 미국에는 누가 공급하는가?",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_0l_j57A-76YV",
+   "date": "2026-12-31",
+   "time": "17:07",
+   "published_at": "2026-12-31T17:07:11+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [],
+   "view_count": 302,
+   "summary": "12월 31일 (로이터) - 도널드 트럼프 대통령은 수요일 2027년 1월 1일부터 정련 구리 수입에 15% 관세를 부과하고, 1년 뒤에는 세율...",
+   "keywords": [
+    "트럼프"
+   ],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "",
+   "title": "미 쿠바 공습 이후 2028년 대선 줄타기…전면 나선 루비오, 거리 두는 밴스",
+   "source": "월스트리트저널",
+   "url": "https://www.saveticker.com/news/news_bt_0ofK39g13",
+   "date": "2026-12-31",
+   "time": "17:01",
+   "published_at": "2026-12-31T17:01:54+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "정보",
+    "분석"
+   ],
+   "view_count": 1999,
+   "summary": "월스트리트저널에 따르면, 2028년 대선 출마를 저울질하는 JD 밴스 부통령과 마코 루비오 국무장관이 미국의 쿠바 공습 이후 서로 다른 행보를 ...",
+   "keywords": [],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "트럼프",
+   "title": "트럼프, 내년 1월부터 정제 구리에 15% 관세…2028년에는 30%로 인상",
+   "source": "블룸버그",
+   "url": "https://www.saveticker.com/news/news_C5H5MOCiInVf",
+   "date": "2026-12-31",
+   "time": "15:40",
+   "published_at": "2026-12-31T15:40:54+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "정보"
+   ],
+   "view_count": 13620,
+   "summary": "트럼프 행정부는 2027년 1월 1일부터 구리 합금을 포함한 수입 정제 구리에 15%의 관세를 부과하고, 2028년 1월 1일부터는 관세율을 3...",
+   "keywords": [
+    "트럼프"
+   ],
+   "companies": [],
+   "is_top_story": true
+  },
+  {
+   "keyword": "미국 이란 전쟁",
+   "title": "(카더라) 트럼프, 이란 대규모 공습 재개 검토",
+   "source": "뉴욕타임스",
+   "url": "https://www.saveticker.com/news/news_fLIY_sZPZ8R8",
+   "date": "2026-12-31",
+   "time": "15:27",
+   "published_at": "2026-12-31T15:27:32+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "정보"
+   ],
+   "view_count": 22663,
+   "summary": "뉴욕타임스는 당국자를 인용해, 트럼프 대통령이 이란에 대한 대규모 군사 공격 재개를 진지하게 검토하고 있다고 보도함 - 트럼프 행정부 고위 ...",
+   "keywords": [
+    "미국 이란 전쟁",
+    "트럼프"
+   ],
+   "companies": [],
+   "is_top_story": true
+  },
+  {
+   "keyword": "",
+   "title": "앤트로픽 CEO, “이번 주 해킹 시도 막아내…보안 대폭 강화할 것”",
+   "source": "SAVE PICK",
+   "url": "https://www.saveticker.com/news/news_KwIzf6Ta1sYR",
+   "date": "2026-12-31",
+   "time": "08:37",
+   "published_at": "2026-12-31T08:37:06+09:00",
    "origin": "SAVE",
    "badge": "SAVE PICK",
    "labels": [
     "속보"
    ],
-   "view_count": 7856,
-   "summary": "CBS는 소식통을 인용해 트럼프 행정부가 오늘 오후(현지시간) 이란 문제를 논의하기 위한 장관급 회의를 개최할 예정이라고 보도함",
-   "keywords": [
-    "미국 이란 전쟁",
-    "트럼프"
-   ],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "미국 이란 전쟁",
-   "title": "트럼프 대통령의 이란 관련 오늘 각료급 회의 - CBS",
-   "source": "financial-juice",
-   "url": "https://www.saveticker.com/news/news_czWFLkFnw4KE",
-   "date": "2026-12-31",
-   "time": "05:11",
-   "published_at": "2026-12-31T05:11:09+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [
-    "속보"
-   ],
-   "view_count": 455,
-   "summary": "",
-   "keywords": [
-    "미국 이란 전쟁",
-    "트럼프"
-   ],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "[외환] 연준 회의록 공개 후 달러 상승분 유지",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_UesRhJoe249w",
-   "date": "2026-12-31",
-   "time": "05:02",
-   "published_at": "2026-12-31T05:02:19+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [
-    "시황/분석"
-   ],
-   "view_count": 100,
-   "summary": "달러 지수, 2015년 이후 최대 연간 상승폭 기록 전망 유로화, 2015년 이후 최악의 연간 성적 기록 전망 연준 정책 결정자 과반, ...",
+   "view_count": 11672,
+   "summary": "다리오 아모데이 앤트로픽 CEO는 X를 통해 이번 주 공격에서 피해는 면했지만, 공격 방어에는 운도 크게 따르는 만큼 조만간 보안 수준을 훨씬 ...",
    "keywords": [],
    "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "[글로벌] 연준 의사록 공개 후 세계 증시 하락세 지속, 미국 재고 증가에 유가 하락",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_xQcvjwO2k9Vt",
-   "date": "2026-12-31",
-   "time": "04:43",
-   "published_at": "2026-12-31T04:43:24+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [
-    "종합"
-   ],
-   "view_count": 150,
-   "summary": "대부분의 연준 당국자, 2027년 추가 금리 인상 필요성 봐 사이버 공격 물결에 전 세계 경계 고조 유럽 증시, 추세를 거슬러 상승 마감...",
-   "keywords": [],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "[미국증시] AI 불확실성 고조에 월가 하락",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_69Mmy4AO-SfT",
-   "date": "2026-12-31",
-   "time": "04:31",
-   "published_at": "2026-12-31T04:31:11+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [
-    "종합"
-   ],
-   "view_count": 259,
-   "summary": "오후 거래 업데이트 뉴욕타임스 보도 후 스페이스X 주가 하락 연준 의사록, 상당수 위원이 2027년 추가 금리 인상이 필요하다고 본 것으...",
-   "keywords": [],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "[곡물] 달러 강세, 원유 약세에 옥수수·대두 선물 하락",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_FBGfsNkqLLZI",
-   "date": "2026-12-31",
-   "time": "04:20",
-   "published_at": "2026-12-31T04:20:25+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [
-    "시황/분석"
-   ],
-   "view_count": 40,
-   "summary": "가격을 업데이트하고 인용을 추가했으며 이전 PARIS/BEIJING 발신지 표기를 변경 줄리 잉거슨 기자 시카고, 12월 30일 (로이터...",
-   "keywords": [],
-   "companies": [],
-   "is_top_story": false
+   "is_top_story": true
   },
   {
    "keyword": "",
@@ -332,7 +492,7 @@
     "속보",
     "연준"
    ],
-   "view_count": 24561,
+   "view_count": 36677,
    "summary": "12월 FOMC 의사록에 따르면, 연준이 만장일치로 기준금리를 25bp(4.00~4.25%) 인상한 가운데 거의 모든 참석자가 현재 전망이 이어...",
    "keywords": [],
    "companies": [],
@@ -351,30 +511,11 @@
    "labels": [
     "속보"
    ],
-   "view_count": 13057,
+   "view_count": 17757,
    "summary": "일론 머스크는 스페이스X가 앤트로픽의 AI를 몰래 활용해 그록을 학습시켰다는 뉴욕타임스(NYT) 보도를 짜깁기와 거짓이라며 정면 반박함 - ...",
    "keywords": [],
    "companies": [],
    "is_top_story": true
-  },
-  {
-   "keyword": "",
-   "title": "[미국증시] 연준 의사록 공개를 앞두고 AI 회복세가 사그라들면서 월가 흔들려",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_E-uU8q18Nm-N",
-   "date": "2026-12-31",
-   "time": "02:22",
-   "published_at": "2026-12-31T02:22:25+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [
-    "종합"
-   ],
-   "view_count": 330,
-   "summary": "반도체주, 칩 수출 제한 우려 속 하락 알파벳과 메타, 커뮤니케이션 서비스주에 부담 통화정책 단서 찾기 위해 연준 의사록 주목 지수 ...",
-   "keywords": [],
-   "companies": [],
-   "is_top_story": false
   },
   {
    "keyword": "",
@@ -387,50 +528,12 @@
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 258,
+   "view_count": 297,
    "summary": "12월 30일(로이터) - 뉴욕타임스는 수요일, 일론 머스크의 스페이스X SPCX.O 엔지니어들이 앤트로픽 ANT.O의 인공지능 모델을 은밀히 ...",
    "keywords": [],
    "companies": [
     "NVDA"
    ],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "[글로벌] 연준 의사록 공개 앞두고 글로벌·월가 주가 하락",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_NVp8mrRGrCdP",
-   "date": "2026-12-31",
-   "time": "01:12",
-   "published_at": "2026-12-31T01:12:29+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [
-    "종합"
-   ],
-   "view_count": 445,
-   "summary": "1530 GMT 기준 업데이트 연준 의사록 공개 앞두고 22개월 만의 고점 부근에 있는 달러 사이버 공격 물결에 전 세계 경계 고조 ...",
-   "keywords": [],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "[미국증시] 대형주와 반도체주가 연준 의사록 공개를 앞두고 등락을 거듭하면서 월가 보합세",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_xJbV2kxU2uct",
-   "date": "2026-12-31",
-   "time": "00:53",
-   "published_at": "2026-12-31T00:53:25+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [
-    "종합"
-   ],
-   "view_count": 189,
-   "summary": "반도체주, 칩 수출 제한 우려 속 등락 알파벳과 메타, 통신서비스주에 부담 통화정책 단서 찾기 위해 연준 의사록 주목 지수: 다우 0...",
-   "keywords": [],
-   "companies": [],
    "is_top_story": false
   },
   {
@@ -446,7 +549,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 18254,
+   "view_count": 19835,
    "summary": "뉴욕타임스는 전·현직 직원들을 인용해, 스페이스X가 1년 넘게 앤트로픽의 AI 모델을 몰래 활용해 자사 챗봇 '그록(Grok)'을 학습시켜 왔다...",
    "keywords": [],
    "companies": [],
@@ -463,7 +566,7 @@
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 598,
+   "view_count": 618,
    "summary": "SK하이닉스와 애널리스트의 의견 추가 서울, 12월 30일 (로이터) - 한국 반도체 제조업체 SK하이닉스 000660.KS는 AI 주도 수...",
    "keywords": [],
    "companies": [
@@ -484,7 +587,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 14122,
+   "view_count": 14460,
    "summary": "SK하이닉스는 메모리 반도체 생산을 위해 네덜란드 ASML로부터 약 9조 3,135억 원 규모의 심자외선(DUV) 노광장비를 도입하기로 했다고 ...",
    "keywords": [],
    "companies": [
@@ -501,11 +604,11 @@
    "time": "16:45",
    "published_at": "2026-12-30T16:45:22+09:00",
    "origin": "SAVE",
-   "badge": "SAVE PICK",
+   "badge": "SAVE",
    "labels": [
     "정보"
    ],
-   "view_count": 2382,
+   "view_count": 2495,
    "summary": "파이낸셜타임스(FT)는 중국으로 밀반입된 엔비디아 반도체를 유통하는 업체들이 자금력과 컴퓨팅 자원, 업계 인맥을 발판 삼아 AI 소프트웨어와 데...",
    "keywords": [
     "엔비디아"
@@ -528,7 +631,7 @@
    "labels": [
     "정보"
    ],
-   "view_count": 15215,
+   "view_count": 15516,
    "summary": "디인포메이션은 소식통을 인용해, 오라클이 오픈AI의 자체 설계 데이터센터용 AI 칩 '할라페뇨'를 구매하기 위해 브로드컴과 최대 157억 달러 ...",
    "keywords": [],
    "companies": [
@@ -550,7 +653,7 @@
    "labels": [
     "정보"
    ],
-   "view_count": 10782,
+   "view_count": 10975,
    "summary": "트럼프 대통령은 '미주 방패(Shield of the Americas)' 회의에서 루비오 국무장관이 미국의 요구 조건을 전달하기 위해 쿠바 측과...",
    "keywords": [
     "트럼프"
@@ -572,7 +675,7 @@
     "정보",
     "암호화폐"
    ],
-   "view_count": 8780,
+   "view_count": 8949,
    "summary": "미국 뉴욕 연방법원은 29일(현지시간) 칼시, 코인베이스, 크라켄의 자회사 비트노미얼 등 3개사의 개별주식 무기한 선물 거래를 잠정 중단시킴 ...",
    "keywords": [],
    "companies": [],
@@ -591,7 +694,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 17979,
+   "view_count": 18065,
    "summary": "로이터 통신은 업계 관계자들을 인용해, 엔비디아 고객사들이 구글과 AMD의 AI 반도체를 대안으로 검토하는 데 점차 적극적인 모습을 보이고 있다...",
    "keywords": [
     "엔비디아"
@@ -613,7 +716,7 @@
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 327,
+   "view_count": 333,
    "summary": "엔비디아 칩 고객들, 구글과 AMD를 대안으로 논의할 의향이 점점 커져, 소식통 전해 소규모 클라우드 기업들은 경쟁 프로세서를 택하면 엔비디...",
    "keywords": [
     "엔비디아"
@@ -637,7 +740,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 446,
+   "view_count": 453,
    "summary": "",
    "keywords": [],
    "companies": [
@@ -658,7 +761,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 252,
+   "view_count": 255,
    "summary": "",
    "keywords": [
     "엔비디아"
@@ -682,7 +785,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 197,
+   "view_count": 198,
    "summary": "",
    "keywords": [
     "엔비디아"
@@ -704,7 +807,7 @@
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 193,
+   "view_count": 196,
    "summary": "9번째 문단에 논평 응답 추가 안하타 루프라이 기자 12월 29일 (로이터) - 일론 머스크, 샘 올트먼, 다리오 아모데이는 미국 주요 ...",
    "keywords": [],
    "companies": [
@@ -723,113 +826,78 @@
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 227,
+   "view_count": 230,
    "summary": "글로벌 M&A 규모, 12월 29일까지 15% 증가한 5조 2000억 달러 2026년 국경 간 거래 26% 증가한 1조 7600억 달러 ...",
    "keywords": [],
    "companies": [
     "NVDA"
    ],
    "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "구글, 사이버 공격으로 제미나이 4 모델 2종 코드 유출",
-   "source": "SAVE PICK",
-   "url": "https://www.saveticker.com/news/news_PSGe2iC1ipit",
-   "date": "2026-12-29",
-   "time": "23:15",
-   "published_at": "2026-12-29T23:15:07+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE PICK",
-   "labels": [
-    "속보"
-   ],
-   "view_count": 23688,
-   "summary": "구글은 29일(현지시간) 공식 블로그를 통해 지난 24~25일 외부 공격자가 독립된 클라우드 테스트 환경에 침입해 AI 모델인 '제미나이 4 하...",
-   "keywords": [],
-   "companies": [],
-   "is_top_story": true
-  },
-  {
-   "keyword": "",
-   "title": "미국 반도체주 상승세를 따라 AI 관련주 오르며 일본 닛케이 상승",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_5p2lkneuQUaK",
-   "date": "2026-12-29",
-   "time": "15:48",
-   "published_at": "2026-12-29T15:48:31+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [],
-   "view_count": 264,
-   "summary": "종가 반영 업데이트 도쿄, 12월 29일 (로이터) - 일본 닛케이 주가지수는 화요일 상승했다. 간밤 미국 동종업체들의 주가 상승에 뒤이어 ...",
-   "keywords": [],
-   "companies": [
-    "000660"
-   ],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "미국 반도체주 상승을 따라 기술주가 오르면서 일본 닛케이 상승",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_QrUgADRme8j9",
-   "date": "2026-12-29",
-   "time": "11:02",
-   "published_at": "2026-12-29T11:02:26+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [],
-   "view_count": 216,
-   "summary": "도쿄, 12월 29일 (로이터) - 일본 닛케이 평균주가는 화요일 상승했다. 밤사이 미국 동종주가 상승한 뒤 AI 관련주가 랠리를 주도했고, 투...",
-   "keywords": [],
-   "companies": [
-    "000660"
-   ],
-   "is_top_story": false
-  },
-  {
-   "keyword": "엔비디아",
-   "title": "젠슨 황, 엔비디아 주식 93만 3,000주 기부",
-   "source": "SAVE",
-   "url": "https://www.saveticker.com/news/news_lf7ZfzaggY-l",
-   "date": "2026-12-29",
-   "time": "08:22",
-   "published_at": "2026-12-29T08:22:43+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [],
-   "view_count": 3604,
-   "summary": "젠슨 황 엔비디아 CEO는 지난 22일 신탁을 통해 자신의 재단과 기부자조언기금(DAF)에 엔비디아 보통주 총 93만 3,000주를 기부함 ...",
-   "keywords": [
-    "엔비디아"
-   ],
-   "companies": [
-    "NVDA"
-   ],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "아이온큐, S&P 미드캡 400 편입 예정",
-   "source": "SAVE PICK",
-   "url": "https://www.saveticker.com/news/news_B5WldU0Ue1H3",
-   "date": "2026-12-29",
-   "time": "07:16",
-   "published_at": "2026-12-29T07:16:39+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE PICK",
-   "labels": [
-    "속보"
-   ],
-   "view_count": 14072,
-   "summary": "아이온큐, S&P 미드캡 400 편입 예정",
-   "keywords": [],
-   "companies": [],
-   "is_top_story": true
   }
  ],
  "top_stories": [
+  {
+   "keyword": "트럼프",
+   "title": "트럼프, 내년 1월부터 정제 구리에 15% 관세…2028년에는 30%로 인상",
+   "source": "블룸버그",
+   "url": "https://www.saveticker.com/news/news_C5H5MOCiInVf",
+   "date": "2026-12-31",
+   "time": "15:40",
+   "published_at": "2026-12-31T15:40:54+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "정보"
+   ],
+   "view_count": 13620,
+   "summary": "트럼프 행정부는 2027년 1월 1일부터 구리 합금을 포함한 수입 정제 구리에 15%의 관세를 부과하고, 2028년 1월 1일부터는 관세율을 3...",
+   "keywords": [
+    "트럼프"
+   ],
+   "companies": [],
+   "is_top_story": true
+  },
+  {
+   "keyword": "미국 이란 전쟁",
+   "title": "(카더라) 트럼프, 이란 대규모 공습 재개 검토",
+   "source": "뉴욕타임스",
+   "url": "https://www.saveticker.com/news/news_fLIY_sZPZ8R8",
+   "date": "2026-12-31",
+   "time": "15:27",
+   "published_at": "2026-12-31T15:27:32+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "정보"
+   ],
+   "view_count": 22663,
+   "summary": "뉴욕타임스는 당국자를 인용해, 트럼프 대통령이 이란에 대한 대규모 군사 공격 재개를 진지하게 검토하고 있다고 보도함 - 트럼프 행정부 고위 ...",
+   "keywords": [
+    "미국 이란 전쟁",
+    "트럼프"
+   ],
+   "companies": [],
+   "is_top_story": true
+  },
+  {
+   "keyword": "",
+   "title": "앤트로픽 CEO, “이번 주 해킹 시도 막아내…보안 대폭 강화할 것”",
+   "source": "SAVE PICK",
+   "url": "https://www.saveticker.com/news/news_KwIzf6Ta1sYR",
+   "date": "2026-12-31",
+   "time": "08:37",
+   "published_at": "2026-12-31T08:37:06+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "속보"
+   ],
+   "view_count": 11672,
+   "summary": "다리오 아모데이 앤트로픽 CEO는 X를 통해 이번 주 공격에서 피해는 면했지만, 공격 방어에는 운도 크게 따르는 만큼 조만간 보안 수준을 훨씬 ...",
+   "keywords": [],
+   "companies": [],
+   "is_top_story": true
+  },
   {
    "keyword": "",
    "title": "12월 FOMC 의사록 (요약)",
@@ -844,7 +912,7 @@
     "속보",
     "연준"
    ],
-   "view_count": 24561,
+   "view_count": 36677,
    "summary": "12월 FOMC 의사록에 따르면, 연준이 만장일치로 기준금리를 25bp(4.00~4.25%) 인상한 가운데 거의 모든 참석자가 현재 전망이 이어...",
    "keywords": [],
    "companies": [],
@@ -863,7 +931,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 13057,
+   "view_count": 17757,
    "summary": "일론 머스크는 스페이스X가 앤트로픽의 AI를 몰래 활용해 그록을 학습시켰다는 뉴욕타임스(NYT) 보도를 짜깁기와 거짓이라며 정면 반박함 - ...",
    "keywords": [],
    "companies": [],
@@ -882,7 +950,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 18254,
+   "view_count": 19835,
    "summary": "뉴욕타임스는 전·현직 직원들을 인용해, 스페이스X가 1년 넘게 앤트로픽의 AI 모델을 몰래 활용해 자사 챗봇 '그록(Grok)'을 학습시켜 왔다...",
    "keywords": [],
    "companies": [],
@@ -901,7 +969,7 @@
    "labels": [
     "정보"
    ],
-   "view_count": 15215,
+   "view_count": 15516,
    "summary": "디인포메이션은 소식통을 인용해, 오라클이 오픈AI의 자체 설계 데이터센터용 AI 칩 '할라페뇨'를 구매하기 위해 브로드컴과 최대 157억 달러 ...",
    "keywords": [],
    "companies": [
@@ -923,7 +991,7 @@
    "labels": [
     "정보"
    ],
-   "view_count": 10782,
+   "view_count": 10975,
    "summary": "트럼프 대통령은 '미주 방패(Shield of the Americas)' 회의에서 루비오 국무장관이 미국의 요구 조건을 전달하기 위해 쿠바 측과...",
    "keywords": [
     "트럼프"
@@ -945,72 +1013,14 @@
     "정보",
     "암호화폐"
    ],
-   "view_count": 8780,
+   "view_count": 8949,
    "summary": "미국 뉴욕 연방법원은 29일(현지시간) 칼시, 코인베이스, 크라켄의 자회사 비트노미얼 등 3개사의 개별주식 무기한 선물 거래를 잠정 중단시킴 ...",
-   "keywords": [],
-   "companies": [],
-   "is_top_story": true
-  },
-  {
-   "keyword": "",
-   "title": "구글, 사이버 공격으로 제미나이 4 모델 2종 코드 유출",
-   "source": "SAVE PICK",
-   "url": "https://www.saveticker.com/news/news_PSGe2iC1ipit",
-   "date": "2026-12-29",
-   "time": "23:15",
-   "published_at": "2026-12-29T23:15:07+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE PICK",
-   "labels": [
-    "속보"
-   ],
-   "view_count": 23688,
-   "summary": "구글은 29일(현지시간) 공식 블로그를 통해 지난 24~25일 외부 공격자가 독립된 클라우드 테스트 환경에 침입해 AI 모델인 '제미나이 4 하...",
-   "keywords": [],
-   "companies": [],
-   "is_top_story": true
-  },
-  {
-   "keyword": "",
-   "title": "아이온큐, S&P 미드캡 400 편입 예정",
-   "source": "SAVE PICK",
-   "url": "https://www.saveticker.com/news/news_B5WldU0Ue1H3",
-   "date": "2026-12-29",
-   "time": "07:16",
-   "published_at": "2026-12-29T07:16:39+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE PICK",
-   "labels": [
-    "속보"
-   ],
-   "view_count": 14072,
-   "summary": "아이온큐, S&P 미드캡 400 편입 예정",
    "keywords": [],
    "companies": [],
    "is_top_story": true
   }
  ],
  "calendar": [
-  {
-   "id": "12580",
-   "title": "베이커휴즈 총시추기수 ★★",
-   "market": "us",
-   "date": "2026-12-31",
-   "time": "03:00",
-   "datetime": "2026-12-31T03:00:00+09:00",
-   "note": "이전: 614 실제: 614",
-   "importance": 2
-  },
-  {
-   "id": "12581",
-   "title": "FOMC 의사록 ★★★",
-   "market": "us",
-   "date": "2026-12-31",
-   "time": "04:00",
-   "datetime": "2026-12-31T04:00:00+09:00",
-   "note": "",
-   "importance": 3
-  },
   {
    "id": "12584",
    "title": "신규실업수당청구건수 ★★★",
