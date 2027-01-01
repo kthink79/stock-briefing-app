@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2027-01-01T11:54:46+09:00",
- "generated_at_kst": "2027-01-01(금) 11:54",
+ "generated_at": "2027-01-01T19:45:13+09:00",
+ "generated_at_kst": "2027-01-01(금) 19:45",
  "source": "네이버 금융 실시간 (polling.finance.naver.com)",
  "market": {
   "indices": {
@@ -121,12 +121,12 @@
   "fx": {
    "USDKRW": {
     "name": "미국 USD",
-    "price": 1333.0,
-    "change": -3.5,
-    "pct": -0.26,
+    "price": 1334.0,
+    "change": -2.5,
+    "pct": -0.19,
     "currency": null,
     "market_status": "OPEN",
-    "as_of": "2027-01-01T07:09:38+09:00"
+    "as_of": "2027-01-01T17:42:44+09:00"
    }
   },
   "stocks": {
@@ -478,7 +478,7 @@
     "url": "https://markets.newyorkfed.org/api/rates/unsecured/effr/last/1.json",
     "status": "ok",
     "stale": false,
-    "checked_at": "2027-01-01T11:52:44+09:00"
+    "checked_at": "2027-01-01T19:43:31+09:00"
    },
    "KR": {
     "rate": 3.25,
@@ -487,7 +487,7 @@
     "url": "https://www.bok.or.kr/portal/singl/baseRate/list.do?dataSeCd=01&menuNo=200643",
     "status": "ok",
     "stale": false,
-    "checked_at": "2027-01-01T11:52:44+09:00"
+    "checked_at": "2027-01-01T19:43:31+09:00"
    }
   },
   "session": {
@@ -848,7 +848,7 @@
    },
    {
     "title": "금리·환율",
-    "detail": "미 10년물 5.200% (+14.36bp), 미 2년물 4.983%, 원/달러 1,333.00원 (-0.26%)."
+    "detail": "미 10년물 5.200% (+14.36bp), 미 2년물 4.983%, 원/달러 1,334.00원 (-0.19%)."
    },
    {
     "title": "국내 증시",
@@ -858,24 +858,24 @@
   "sector_news": [
    {
     "tag": "반도체",
-    "text": "반도체 쏘아올린 수출 ‘신기록’…1조달러 넘겨 “세계 4위 유력”",
+    "text": "[사설]반도체 호황이 이끈 4000억달러 최대 무역흑자, 체질 개선 기회로",
     "date": "2027-01-01",
-    "source": "에너지경제신문",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBnWDg5QzVYOFFBY0xENmtSbWFRNUZWcWdZZXpUY19JTmZiLVZiRUwzVnVVOEY2VXJxTGhJaFNMdlNXaElGQ0JNSW1VM0lqU0RaV0VLampQNW9heHhsdGdBNExadw?oc=5"
+    "source": "경향신문",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JbE1BVS1scGFKd19fd3BoWUZxekNoQTRtZ1JtLVJtQ29ZSEhPUTBCVE9GaUNmUWRoWDg1VHh5aWM4VTMzblgxaVJwQkVWeDVyRDBZUnhpVURMUdIBX0FVX3lxTFBPakQ2aDc4aU5kc196blhpcTN2RWxXV1RXYTNxczl4dXcwaFVBei02ZVFaekpHZGthcXhzVUhNQS1QLV9ZZ3FxZzJZY1dRc2NKSEZ4dlhyMWF0QjNlNVp3?oc=5"
    },
    {
     "tag": "국내증시",
-    "text": "외국인 ‘팔자’ 잦아든 코스피…올해는 돌아올까",
+    "text": "[마켓] 2027 코스피 열쇠 쥔 외국인…2분기가 분수령",
     "date": "2027-01-01",
-    "source": "부산일보",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBqYzRUM2xfenVLa0FtS202SURiR1BJcnZoWGNmWGFuS0lCS01uZnBtZDVyMkhJQV94cUVkSFV2MGdnck1jWkxJekF3SEpXMVgtYzlYT3dkR0RqS1ZTSHJRUmFhbC01T19sTzVmT0lqTFR3UUtu?oc=5"
+    "source": "자본시장뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Ocko5S0NZUEFqQmRVLXVrZjVaYVRmZldndC1GUE8xMzZJUEs1Z3RMMHl4ZGFxWTVubHlsVWpQZ2dmVTdPM3JZTkx6RzV2RGxfZ1ZXTUVSd3pSR1RVVTNDNXJsNlpaTmZL?oc=5"
    },
    {
     "tag": "AI",
-    "text": "반세기 키워온 한국 제조업, AI 만나 수출 1조 달러 시대 열었다",
+    "text": "[데이터센터 REPORT ⑪] 블랙스톤은 왜 데이터센터를 사들이는가… 글로벌 금융자본의 AI 인프라 쟁탈전",
     "date": "2027-01-01",
-    "source": "비즈한국",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOM0oyeWFuQXk5czFVbmdsdFh0RGttRUZYMHZoTnMwTW9FVGZDc0JHb1BYUVFtU3hBQ1RJWHB3MkpEcm1DR3hoQ2plaGxxcE10UElubXR3TGxueXFhbl9BakRaSmN5akozVkFmS2lPZlgwYzNrbWtsekVnUDlZam1ib3o4ZmljZw?oc=5"
+    "source": "https://www.climatepol.com/",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UWmtwT1hKMnBEQi0wV2YwU1pDRHB4eWxnbndRdmVZd2l5YWI3bEVDd1BwcG5DY3ZVd09fMHhPTHl4X3Z2NW5TelR4a0NhMlJIZ0VHS1hxam5TY1dvMVAyTFdITURmSW00cVRqbg?oc=5"
    }
   ]
  }
