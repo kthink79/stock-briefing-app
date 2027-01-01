@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2027-01-01T07:22:05+09:00",
- "generated_at_kst": "2027-01-01(금) 07:22",
+ "generated_at": "2027-01-01T11:54:46+09:00",
+ "generated_at_kst": "2027-01-01(금) 11:54",
  "source": "네이버 금융 실시간 (polling.finance.naver.com)",
  "market": {
   "indices": {
@@ -341,14 +341,14 @@
     "high": 136.64,
     "low": 133.91,
     "open": 135.45,
-    "volume": 139591327.0,
+    "volume": 141320351.0,
     "market_value": 3236400000000.0,
     "extended": {
      "session": "AFTER_MARKET",
-     "price": 134.9,
-     "pct": 0.04,
-     "change": 0.05,
-     "as_of": "2026-12-31T17:18:30-05:00",
+     "price": 134.45,
+     "pct": -0.3,
+     "change": -0.4,
+     "as_of": "2026-12-31T20:00:00-05:00",
      "volume": null
     }
    },
@@ -364,14 +364,14 @@
     "high": 393.19,
     "low": 383.6,
     "open": 387.48,
-    "volume": 24023100.0,
+    "volume": 24273684.0,
     "market_value": 1541536071361.0,
     "extended": {
      "session": "AFTER_MARKET",
-     "price": 390.0,
-     "pct": 0.0,
-     "change": 0.01,
-     "as_of": "2026-12-31T17:18:11-05:00",
+     "price": 389.6,
+     "pct": -0.1,
+     "change": -0.39,
+     "as_of": "2026-12-31T20:00:00-05:00",
      "volume": null
     }
    },
@@ -387,14 +387,14 @@
     "high": 340.23,
     "low": 335.1,
     "open": 339.94,
-    "volume": 26215839.0,
+    "volume": 26294549.0,
     "market_value": 4902140954060.0,
     "extended": {
      "session": "AFTER_MARKET",
-     "price": 336.68,
-     "pct": -0.19,
-     "change": -0.65,
-     "as_of": "2026-12-31T17:15:31-05:00",
+     "price": 337.01,
+     "pct": -0.09,
+     "change": -0.32,
+     "as_of": "2026-12-31T20:00:00-05:00",
      "volume": null
     }
    },
@@ -410,14 +410,14 @@
     "high": 473.77,
     "low": 459.07,
     "open": 469.51,
-    "volume": 15728875.0,
+    "volume": 15787155.0,
     "market_value": 764887491249.0,
     "extended": {
      "session": "AFTER_MARKET",
-     "price": 466.56,
-     "pct": 0.04,
-     "change": 0.19,
-     "as_of": "2026-12-31T17:17:06-05:00",
+     "price": 465.01,
+     "pct": -0.29,
+     "change": -1.36,
+     "as_of": "2026-12-31T20:00:00-05:00",
      "volume": null
     }
    },
@@ -433,14 +433,14 @@
     "high": 391.85,
     "low": 385.25,
     "open": 390.65,
-    "volume": 14120836.0,
+    "volume": 14173717.0,
     "market_value": 1850681232816.0,
     "extended": {
      "session": "AFTER_MARKET",
-     "price": 387.31,
-     "pct": 0.12,
-     "change": 0.46,
-     "as_of": "2026-12-31T17:17:37-05:00",
+     "price": 387.07,
+     "pct": 0.06,
+     "change": 0.22,
+     "as_of": "2026-12-31T20:00:00-05:00",
      "volume": null
     }
    },
@@ -456,14 +456,14 @@
     "high": 698.0,
     "low": 672.47,
     "open": 685.67,
-    "volume": 26475713.0,
+    "volume": 26776517.0,
     "market_value": 768879371332.0,
     "extended": {
      "session": "AFTER_MARKET",
-     "price": 677.48,
-     "pct": -0.38,
-     "change": -2.55,
-     "as_of": "2026-12-31T17:18:33-05:00",
+     "price": 675.62,
+     "pct": -0.65,
+     "change": -4.41,
+     "as_of": "2026-12-31T20:00:00-05:00",
      "volume": null
     }
    }
@@ -478,7 +478,7 @@
     "url": "https://markets.newyorkfed.org/api/rates/unsecured/effr/last/1.json",
     "status": "ok",
     "stale": false,
-    "checked_at": "2027-01-01T07:18:41+09:00"
+    "checked_at": "2027-01-01T11:52:44+09:00"
    },
    "KR": {
     "rate": 3.25,
@@ -487,7 +487,7 @@
     "url": "https://www.bok.or.kr/portal/singl/baseRate/list.do?dataSeCd=01&menuNo=200643",
     "status": "ok",
     "stale": false,
-    "checked_at": "2027-01-01T07:18:41+09:00"
+    "checked_at": "2027-01-01T11:52:44+09:00"
    }
   },
   "session": {
@@ -708,14 +708,14 @@
    "high": 136.64,
    "low": 133.91,
    "open": 135.45,
-   "volume": 139591327.0,
+   "volume": 141320351.0,
    "market_value": 3236400000000.0,
    "extended": {
     "session": "AFTER_MARKET",
-    "price": 134.9,
-    "pct": 0.04,
-    "change": 0.05,
-    "as_of": "2026-12-31T17:18:30-05:00",
+    "price": 134.45,
+    "pct": -0.3,
+    "change": -0.4,
+    "as_of": "2026-12-31T20:00:00-05:00",
     "volume": null
    }
   },
@@ -731,14 +731,14 @@
    "high": 393.19,
    "low": 383.6,
    "open": 387.48,
-   "volume": 24023100.0,
+   "volume": 24273684.0,
    "market_value": 1541536071361.0,
    "extended": {
     "session": "AFTER_MARKET",
-    "price": 390.0,
-    "pct": 0.0,
-    "change": 0.01,
-    "as_of": "2026-12-31T17:18:11-05:00",
+    "price": 389.6,
+    "pct": -0.1,
+    "change": -0.39,
+    "as_of": "2026-12-31T20:00:00-05:00",
     "volume": null
    }
   },
@@ -754,14 +754,14 @@
    "high": 340.23,
    "low": 335.1,
    "open": 339.94,
-   "volume": 26215839.0,
+   "volume": 26294549.0,
    "market_value": 4902140954060.0,
    "extended": {
     "session": "AFTER_MARKET",
-    "price": 336.68,
-    "pct": -0.19,
-    "change": -0.65,
-    "as_of": "2026-12-31T17:15:31-05:00",
+    "price": 337.01,
+    "pct": -0.09,
+    "change": -0.32,
+    "as_of": "2026-12-31T20:00:00-05:00",
     "volume": null
    }
   },
@@ -777,14 +777,14 @@
    "high": 473.77,
    "low": 459.07,
    "open": 469.51,
-   "volume": 15728875.0,
+   "volume": 15787155.0,
    "market_value": 764887491249.0,
    "extended": {
     "session": "AFTER_MARKET",
-    "price": 466.56,
-    "pct": 0.04,
-    "change": 0.19,
-    "as_of": "2026-12-31T17:17:06-05:00",
+    "price": 465.01,
+    "pct": -0.29,
+    "change": -1.36,
+    "as_of": "2026-12-31T20:00:00-05:00",
     "volume": null
    }
   },
@@ -800,14 +800,14 @@
    "high": 391.85,
    "low": 385.25,
    "open": 390.65,
-   "volume": 14120836.0,
+   "volume": 14173717.0,
    "market_value": 1850681232816.0,
    "extended": {
     "session": "AFTER_MARKET",
-    "price": 387.31,
-    "pct": 0.12,
-    "change": 0.46,
-    "as_of": "2026-12-31T17:17:37-05:00",
+    "price": 387.07,
+    "pct": 0.06,
+    "change": 0.22,
+    "as_of": "2026-12-31T20:00:00-05:00",
     "volume": null
    }
   },
@@ -823,14 +823,14 @@
    "high": 698.0,
    "low": 672.47,
    "open": 685.67,
-   "volume": 26475713.0,
+   "volume": 26776517.0,
    "market_value": 768879371332.0,
    "extended": {
     "session": "AFTER_MARKET",
-    "price": 677.48,
-    "pct": -0.38,
-    "change": -2.55,
-    "as_of": "2026-12-31T17:18:33-05:00",
+    "price": 675.62,
+    "pct": -0.65,
+    "change": -4.41,
+    "as_of": "2026-12-31T20:00:00-05:00",
     "volume": null
    }
   }
@@ -858,24 +858,24 @@
   "sector_news": [
    {
     "tag": "반도체",
-    "text": "美 반도체지수 작년 32%↑ 마감…4분기엔 26% 급락",
+    "text": "반도체 쏘아올린 수출 ‘신기록’…1조달러 넘겨 “세계 4위 유력”",
     "date": "2027-01-01",
-    "source": "연합뉴스",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZdEVEVUppZmZTM3VyeTJGNFhqYWhSdmNOVnZxZDNGRVdaOXVDbk1LQS0tRXgtcFBLNENSejUwRXVBdEVsTmJnaVpqSXRkRW05ZWZvbkUxT1lmRzjSAWBBVV95cUxOMTU5bkVTOHl4am1ONHF4ZUpKTWg5Wi1Yd29KYzUxU3RnMW5WMnhIaUFERHF5WmpMdWtUbFdvcFZMb3RpYnl3QlUwZ1pNX3lCSzdLaXBpb2FrQ0hFV19VNm0?oc=5"
+    "source": "에너지경제신문",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBnWDg5QzVYOFFBY0xENmtSbWFRNUZWcWdZZXpUY19JTmZiLVZiRUwzVnVVOEY2VXJxTGhJaFNMdlNXaElGQ0JNSW1VM0lqU0RaV0VLampQNW9heHhsdGdBNExadw?oc=5"
    },
    {
     "tag": "국내증시",
-    "text": "올해 증시도 외국인 손에…연말 매도세 주춤, '사자' 전환 언제쯤?",
+    "text": "외국인 ‘팔자’ 잦아든 코스피…올해는 돌아올까",
     "date": "2027-01-01",
-    "source": "연합뉴스",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0VTh5QzhNOFNOVlBOMl9IOVlGZnFqbzNwUEU1d0Y4cFBnd2hUeE5Zei1rd2FFajJobDVqMDRJdFdGWGxGeG8tV0ptallsdkxsUHBFMUQ5WXlOXzTSAWBBVV95cUxPcVQzWDdya25XeWFkbk5uS2tDcnBkM3pkWDNUd2c0LXpvTWJqMUd2UmFkcjNWeVdyWk1kVnJQc00xV3kwTC1qSHVuOHBjTE95LW9DYVkxUWR1XzVjeWZrMnU?oc=5"
+    "source": "부산일보",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBqYzRUM2xfenVLa0FtS202SURiR1BJcnZoWGNmWGFuS0lCS01uZnBtZDVyMkhJQV94cUVkSFV2MGdnck1jWkxJekF3SEpXMVgtYzlYT3dkR0RqS1ZTSHJRUmFhbC01T19sTzVmT0lqTFR3UUtu?oc=5"
    },
    {
     "tag": "AI",
-    "text": "[2027 건설산업 전망] 건설사, 도시정비 넘어 첨단산업으로…반도체·AI·원전 미래 먹거리 경쟁",
+    "text": "반세기 키워온 한국 제조업, AI 만나 수출 1조 달러 시대 열었다",
     "date": "2027-01-01",
-    "source": "글로벌이코노믹",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPM0lNMExwWkVFQlJsX3NLX3F4cWpKTE5jR2RaSkZRT2ozSzZlY3VWeWtFRm5VWUlYX0o0c0dRaFk2bWZEYVZxc054dC1KNVdPLXMwVlM0Nks3djZhb295NVFscTJINDJuVkpZRHJteTk5b1BpVjFMQ3dRdFh4UVV0TVozcFQ?oc=5"
+    "source": "비즈한국",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOM0oyeWFuQXk5czFVbmdsdFh0RGttRUZYMHZoTnMwTW9FVGZDc0JHb1BYUVFtU3hBQ1RJWHB3MkpEcm1DR3hoQ2plaGxxcE10UElubXR3TGxueXFhbl9BakRaSmN5akozVkFmS2lPZlgwYzNrbWtsekVnUDlZam1ib3o4ZmljZw?oc=5"
    }
   ]
  }
