@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2027-01-02T09:10:26+09:00",
- "generated_at_kst": "2027-01-02(토) 09:10",
+ "generated_at": "2027-01-02T14:58:21+09:00",
+ "generated_at_kst": "2027-01-02(토) 14:58",
  "source": "네이버 금융 실시간 (polling.finance.naver.com)",
  "market": {
   "indices": {
@@ -103,7 +103,7 @@
     "change": 0.1436,
     "pct": 2.84,
     "currency": null,
-    "market_status": "OPEN",
+    "market_status": "CLOSE",
     "as_of": "2026-12-31T14:30:00-05:00",
     "bp": 14.36
    },
@@ -113,7 +113,7 @@
     "change": 0.1444,
     "pct": 2.98,
     "currency": null,
-    "market_status": "OPEN",
+    "market_status": "CLOSE",
     "as_of": "2026-12-31T14:30:00-05:00",
     "bp": 14.44
    }
@@ -121,12 +121,12 @@
   "fx": {
    "USDKRW": {
     "name": "미국 USD",
-    "price": 1334.0,
-    "change": -2.5,
-    "pct": -0.19,
+    "price": 1336.0,
+    "change": -0.5,
+    "pct": -0.04,
     "currency": null,
     "market_status": "OPEN",
-    "as_of": "2027-01-01T17:42:44+09:00"
+    "as_of": "2027-01-02T13:02:49+09:00"
    }
   },
   "stocks": {
@@ -478,7 +478,7 @@
     "url": "https://markets.newyorkfed.org/api/rates/unsecured/effr/last/1.json",
     "status": "ok",
     "stale": false,
-    "checked_at": "2027-01-02T09:07:00+09:00"
+    "checked_at": "2027-01-02T14:56:54+09:00"
    },
    "KR": {
     "rate": 3.25,
@@ -487,7 +487,7 @@
     "url": "https://www.bok.or.kr/portal/singl/baseRate/list.do?dataSeCd=01&menuNo=200643",
     "status": "ok",
     "stale": false,
-    "checked_at": "2027-01-02T09:07:00+09:00"
+    "checked_at": "2027-01-02T14:56:54+09:00"
    }
   },
   "session": {
@@ -848,7 +848,7 @@
    },
    {
     "title": "금리·환율",
-    "detail": "미 10년물 5.200% (+14.36bp), 미 2년물 4.983%, 원/달러 1,334.00원 (-0.19%)."
+    "detail": "미 10년물 5.200% (+14.36bp), 미 2년물 4.983%, 원/달러 1,336.00원 (-0.04%)."
    },
    {
     "title": "국내 증시",
@@ -858,10 +858,10 @@
   "sector_news": [
    {
     "tag": "반도체",
-    "text": "반도체 수출이 끌고 온라인 소비가 받친다…삼성전자· SK하이닉스 눈여겨 봐라",
+    "text": "작년 한국 수출 1조1천931억 달러…사상 첫 ′1조 클럽′ 가입, 세계 4위 ′쐐기′",
     "date": "2027-01-02",
-    "source": "핀포인트뉴스",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9lR0E4Zjc5aUhhdl9GdE5tZ0lTc0hObnBhdUZUNi1jZ1dVZ3FXd1BITzRidTBtS3lJQVdielJfQWFacEM3TkNsOEZadU5VWXdYZjhEZVN6aXFydWppbDNQak9SUTY4STRzaHlybXZaTmxaU0E?oc=5"
+    "source": "데일리매거진",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1aQ3ExUkFFSlI1dlhQN0NNSHppc2FLZzVqenFLeE5wOFVMUFEtaGVtLXQ1TmpMLXJ1c3JuZXJvUzB3dDhnamt2X2N0Ti1SVlRsc1BPMlpKc3FZLVAwc092R2NyMWoxTk44Wjl3bWllNnBUSU1WckRQc0hOdw?oc=5"
    },
    {
     "tag": "국내증시",
@@ -872,10 +872,10 @@
    },
    {
     "tag": "AI",
-    "text": "[IT백과] 간판은 빅테크인데 건물주는 따로?…데이터센터 짓는 3가지 방법",
+    "text": "[특집: 외국 정부의 한국 기업 유치 전략: 제5편 베트남] 베트남, 한국 기업의 핵심 생산기지 넘어 첨단산업 투자 파트너로 부상",
     "date": "2027-01-02",
-    "source": "디지털데일리",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5LODdMa05LNHRjcTBJWXVLMGNwejBMSlUxejhBakpCOGhHbHgxRWxIZWdaQ1Blbzd2OEpqbE5XdFFEVDBBUWN1ZlMzelREcjZ6QllTc2c3eHBOUUhXekJHZHFB?oc=5"
+    "source": "코리아포스트 한글판",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1tcG1yeHJUU2R4Y3k1VWFsUUFzTkZJNHhseWQydGpOMG5SYnRKSnI2c0NxVFBadFBoUVJjd0FrZHVydjFNWmVJY2ZvVnNqWWNUUFA1RjU1dmFJNjRZSVI3dldhem95bzR1MGYxdXhB?oc=5"
    }
   ]
  }
