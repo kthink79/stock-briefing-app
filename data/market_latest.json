@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2027-01-02T14:58:21+09:00",
- "generated_at_kst": "2027-01-02(토) 14:58",
+ "generated_at": "2027-01-02T22:06:16+09:00",
+ "generated_at_kst": "2027-01-02(토) 22:06",
  "source": "네이버 금융 실시간 (polling.finance.naver.com)",
  "market": {
   "indices": {
@@ -478,7 +478,7 @@
     "url": "https://markets.newyorkfed.org/api/rates/unsecured/effr/last/1.json",
     "status": "ok",
     "stale": false,
-    "checked_at": "2027-01-02T14:56:54+09:00"
+    "checked_at": "2027-01-02T22:04:10+09:00"
    },
    "KR": {
     "rate": 3.25,
@@ -487,7 +487,7 @@
     "url": "https://www.bok.or.kr/portal/singl/baseRate/list.do?dataSeCd=01&menuNo=200643",
     "status": "ok",
     "stale": false,
-    "checked_at": "2027-01-02T14:56:54+09:00"
+    "checked_at": "2027-01-02T22:04:10+09:00"
    }
   },
   "session": {
@@ -858,24 +858,24 @@
   "sector_news": [
    {
     "tag": "반도체",
-    "text": "작년 한국 수출 1조1천931억 달러…사상 첫 ′1조 클럽′ 가입, 세계 4위 ′쐐기′",
+    "text": "미국 반도체 수출통제법, 트럼프 서명 없이 성립",
     "date": "2027-01-02",
-    "source": "데일리매거진",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1aQ3ExUkFFSlI1dlhQN0NNSHppc2FLZzVqenFLeE5wOFVMUFEtaGVtLXQ1TmpMLXJ1c3JuZXJvUzB3dDhnamt2X2N0Ti1SVlRsc1BPMlpKc3FZLVAwc092R2NyMWoxTk44Wjl3bWllNnBUSU1WckRQc0hOdw?oc=5"
+    "source": "토큰포스트",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9POG85bWhiZ1lqN0ttUzNQUDRQVFdONnMxc2RFc1d2NC16aGkyeXVCNVhfWjFkcUtwQnlpVmlmNDVHb1Bmd3MxM2wyS2piTzNFc3RuMVF30gFbQVVfeXFMTUlBS1pXNTFlMWQzcGpFazVwSW1nbnhwZkdEX1gweWpXak5KMWp2ZUNfYlNKUE96ckozSzNGZTlERXdsc0JNV2NreW8yWlM3Vjc4LW56RDBTN1E2TQ?oc=5"
    },
    {
     "tag": "국내증시",
-    "text": "[기로에 선 코스피] 개미 체력 한계…외국인에 달린 2027년",
+    "text": "외국인 '232조' 매도 폭탄 버티다 무너진 코스피…새해 증시 버팀목 될 큰손은?",
     "date": "2027-01-02",
-    "source": "www.ebn.co.kr",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LUjAyS0czakpuekUyZTI5VGhwcVh5NzNsWG1Bam9LRzZJakcyNUpPQzBMVDlSRDNoUmNxNjRVZ2lVNkRoZXVGdGpEa1FkMTh1WnduenRmUHNZZHd2Mm5nZy0tQndDMFFX?oc=5"
+    "source": "전자신문",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ON2MxOS1pbXpmN01TaVdVQXJRSEJCSENRMmduWXJITVdXSWZqbVJxQjkyaWN5X08wbVB2blJhajZVcE9UMGs2MzJuem1kdw?oc=5"
    },
    {
     "tag": "AI",
-    "text": "[특집: 외국 정부의 한국 기업 유치 전략: 제5편 베트남] 베트남, 한국 기업의 핵심 생산기지 넘어 첨단산업 투자 파트너로 부상",
+    "text": "AI 데이터센터·전력 인프라 투자 확대…서진시스템 기회 잡나",
     "date": "2027-01-02",
-    "source": "코리아포스트 한글판",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1tcG1yeHJUU2R4Y3k1VWFsUUFzTkZJNHhseWQydGpOMG5SYnRKSnI2c0NxVFBadFBoUVJjd0FrZHVydjFNWmVJY2ZvVnNqWWNUUFA1RjU1dmFJNjRZSVI3dldhem95bzR1MGYxdXhB?oc=5"
+    "source": "핀포인트뉴스",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBYYXdVUGM2S1pGYW5ERHNMbFJyazJrMEFVdjF3TlRDNXlsSlRXWkxiUTBKRUFUUlVaMFlJQkdsYk9qX2s2U1dPY0tGdy1INVVoQW5OamZUTHZ0Z2lSUDMxMUI3S0FXal9WU1NVSncxVnFXMzA?oc=5"
    }
   ]
  }
