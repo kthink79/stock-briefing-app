@@ -14,6 +14,29 @@
    "articles": [
     {
      "keyword": "엔비디아",
+     "title": "[2보] 엔비디아 스캔들 이후 미국, 중국의 AI 칩 접근 제한",
+     "source": "로이터",
+     "url": "https://www.saveticker.com/news/news_6cpPsprgkrMJ",
+     "date": "2027-01-02",
+     "time": "14:33",
+     "published_at": "2027-01-02T14:33:13+09:00",
+     "origin": "SAVE",
+     "badge": "SAVE",
+     "labels": [],
+     "view_count": 1277,
+     "summary": "법안 발효 사실을 1~4문단에 반영해 기사 업데이트 첨단 칩과 칩 제조 장비에 대한 규제를 강화하는 법안 외국 기술에 크게 의존하는 중국...",
+     "keywords": [
+      "엔비디아"
+     ],
+     "companies": [
+      "NVDA",
+      "AMD",
+      "AVGO"
+     ],
+     "is_top_story": false
+    },
+    {
+     "keyword": "엔비디아",
      "title": "엔비디아 칩 고객들, 구글과 어드밴스드 마이크로 디바이스를 대안으로 논의할 의향 점점 커져, 소식통 전해",
      "source": "로이터",
      "url": "https://www.saveticker.com/news/news_MhrHj3zZbkzI",
@@ -71,8 +94,8 @@
      "origin": "SAVE",
      "badge": "SAVE",
      "labels": [],
-     "view_count": 340,
-     "summary": "엔비디아 칩 고객들, 구글과 AMD를 대안으로 논의할 의향이 점점 커져, 소식통 전해\\n\\n\\n소규모 클라우드 기업들은 경쟁 프로세서를 택하면 엔비디...",
+     "view_count": 342,
+     "summary": "엔비디아 칩 고객들, 구글과 AMD를 대안으로 논의할 의향이 점점 커져, 소식통 전해 소규모 클라우드 기업들은 경쟁 프로세서를 택하면 엔비디...",
      "keywords": [
       "엔비디아"
      ],
@@ -95,7 +118,7 @@
      "labels": [
       "속보"
      ],
-     "view_count": 18129,
+     "view_count": 18149,
      "summary": "로이터 통신은 업계 관계자들을 인용해, 엔비디아 고객사들이 구글과 AMD의 AI 반도체를 대안으로 검토하는 데 점차 적극적인 모습을 보이고 있다...",
      "keywords": [
       "엔비디아"
@@ -119,7 +142,7 @@
      "labels": [
       "정보"
      ],
-     "view_count": 2537,
+     "view_count": 2550,
      "summary": "파이낸셜타임스(FT)는 중국으로 밀반입된 엔비디아 반도체를 유통하는 업체들이 자금력과 컴퓨팅 자원, 업계 인맥을 발판 삼아 AI 소프트웨어와 데...",
      "keywords": [
       "엔비디아"
@@ -642,6 +665,47 @@
    "articles": [
     {
      "keyword": "미국 이란 전쟁",
+     "title": "백악관, 이란 관련 기밀문건 공개",
+     "source": "SAVE PICK",
+     "url": "https://www.saveticker.com/news/news_Xgs7MEUpPcc_",
+     "date": "2027-01-02",
+     "time": "14:20",
+     "published_at": "2027-01-02T14:20:25+09:00",
+     "origin": "SAVE",
+     "badge": "SAVE PICK",
+     "labels": [
+      "정보"
+     ],
+     "view_count": 34048,
+     "summary": "백악관은 미국이 이란에 대한 공격을 재개한 뒤인 금요일 밤(현지시간) 이란 전쟁과 관련해 기밀 해제된 4쪽 분량의 정보 문건을 공개함 - 트...",
+     "keywords": [
+      "미국 이란 전쟁"
+     ],
+     "companies": [],
+     "is_top_story": false
+    },
+    {
+     "keyword": "미국 이란 전쟁",
+     "title": "[9보] 트럼프 대통령, 대규모 공습으로 이란 전쟁 재개… 지도자 사망했을 수도 있다고 밝혀",
+     "source": "로이터",
+     "url": "https://www.saveticker.com/news/news_2WOckAe-hOz9",
+     "date": "2027-01-02",
+     "time": "21:21",
+     "published_at": "2027-01-02T21:21:11+09:00",
+     "origin": "SAVE",
+     "badge": "SAVE",
+     "labels": [],
+     "view_count": 515,
+     "summary": "트럼프 대통령 “하메이네이가 사망했을 가능성 ‘50대 50, 어쩌면 70대 30’” 미국, 이란 섬에 ‘모든 폭탄의 어머니’ 사용 이란,...",
+     "keywords": [
+      "미국 이란 전쟁",
+      "트럼프"
+     ],
+     "companies": [],
+     "is_top_story": false
+    },
+    {
+     "keyword": "미국 이란 전쟁",
      "title": "(카더라) 트럼프, 이란 대규모 공습 재개 검토",
      "source": "뉴욕타임스",
      "url": "https://www.saveticker.com/news/news_fLIY_sZPZ8R8",
@@ -653,7 +717,7 @@
      "labels": [
       "정보"
      ],
-     "view_count": 25540,
+     "view_count": 25817,
      "summary": "뉴욕타임스는 당국자를 인용해, 트럼프 대통령이 이란에 대한 대규모 군사 공격 재개를 진지하게 검토하고 있다고 보도함 - 트럼프 행정부 고위 ...",
      "keywords": [
       "미국 이란 전쟁",
@@ -675,7 +739,7 @@
      "labels": [
       "속보"
      ],
-     "view_count": 18345,
+     "view_count": 21514,
      "summary": "트럼프 대통령은 Axios와의 전화 인터뷰에서 이란에 대한 군사 공격 여부를 아직 결정하지 않았다고 밝힘 - 미 당국자들에 따르면 트럼프 대...",
      "keywords": [
       "미국 이란 전쟁",
@@ -1631,7 +1695,7 @@
      "labels": [
       "속보"
      ],
-     "view_count": 14604,
+     "view_count": 14645,
      "summary": "SK하이닉스는 메모리 반도체 생산을 위해 네덜란드 ASML로부터 약 9조 3,135억 원 규모의 심자외선(DUV) 노광장비를 도입하기로 했다고 ...",
      "keywords": [],
      "companies": [
@@ -1650,8 +1714,8 @@
      "origin": "SAVE",
      "badge": "SAVE",
      "labels": [],
-     "view_count": 639,
-     "summary": "SK하이닉스와 애널리스트의 의견 추가\\n\\n\\n서울, 12월 30일 (로이터) - 한국 반도체 제조업체 SK하이닉스 000660.KS는 AI 주도 수...",
+     "view_count": 645,
+     "summary": "SK하이닉스와 애널리스트의 의견 추가 서울, 12월 30일 (로이터) - 한국 반도체 제조업체 SK하이닉스 000660.KS는 AI 주도 수...",
      "keywords": [],
      "companies": [
       "000660"
@@ -2058,8 +2122,8 @@
      "origin": "SAVE",
      "badge": "SAVE",
      "labels": [],
-     "view_count": 340,
-     "summary": "엔비디아 칩 고객들, 구글과 AMD를 대안으로 논의할 의향이 점점 커져, 소식통 전해\\n\\n\\n소규모 클라우드 기업들은 경쟁 프로세서를 택하면 엔비디...",
+     "view_count": 342,
+     "summary": "엔비디아 칩 고객들, 구글과 AMD를 대안으로 논의할 의향이 점점 커져, 소식통 전해 소규모 클라우드 기업들은 경쟁 프로세서를 택하면 엔비디...",
      "keywords": [
       "엔비디아"
      ],
@@ -2082,7 +2146,7 @@
      "labels": [
       "속보"
      ],
-     "view_count": 18129,
+     "view_count": 18149,
      "summary": "로이터 통신은 업계 관계자들을 인용해, 엔비디아 고객사들이 구글과 AMD의 AI 반도체를 대안으로 검토하는 데 점차 적극적인 모습을 보이고 있다...",
      "keywords": [
       "엔비디아"
@@ -2106,7 +2170,7 @@
      "labels": [
       "정보"
      ],
-     "view_count": 15705,
+     "view_count": 15753,
      "summary": "디인포메이션은 소식통을 인용해, 오라클이 오픈AI의 자체 설계 데이터센터용 AI 칩 '할라페뇨'를 구매하기 위해 브로드컴과 최대 157억 달러 ...",
      "keywords": [],
      "companies": [
@@ -2128,7 +2192,7 @@
      "labels": [
       "정보"
      ],
-     "view_count": 2537,
+     "view_count": 2550,
      "summary": "파이낸셜타임스(FT)는 중국으로 밀반입된 엔비디아 반도체를 유통하는 업체들이 자금력과 컴퓨팅 자원, 업계 인맥을 발판 삼아 AI 소프트웨어와 데...",
      "keywords": [
       "엔비디아"
@@ -2149,7 +2213,7 @@
      "origin": "SAVE",
      "badge": "SAVE",
      "labels": [],
-     "view_count": 315,
+     "view_count": 316,
      "summary": "12월 30일(로이터) - 뉴욕타임스는 수요일, 일론 머스크의 스페이스X SPCX.O 엔지니어들이 앤트로픽 ANT.O의 인공지능 모델을 은밀히 ...",
      "keywords": [],
      "companies": [
@@ -2168,7 +2232,7 @@
      "origin": "SAVE",
      "badge": "SAVE",
      "labels": [],
-     "view_count": 237,
+     "view_count": 239,
      "summary": "라스베이거스, 2026년 12월 31일 /PRNewswire/ -- 인공지능(“AI”) 데이터센터 기업인 Hyperscale Data, Inc....",
      "keywords": [],
      "companies": [
@@ -2281,6 +2345,29 @@
    "articles": [
     {
      "keyword": "AMD(어드밴스드 마이크로 디바이시스) 실적",
+     "title": "[2보] 엔비디아 스캔들 이후 미국, 중국의 AI 칩 접근 제한",
+     "source": "로이터",
+     "url": "https://www.saveticker.com/news/news_6cpPsprgkrMJ",
+     "date": "2027-01-02",
+     "time": "14:33",
+     "published_at": "2027-01-02T14:33:13+09:00",
+     "origin": "SAVE",
+     "badge": "SAVE",
+     "labels": [],
+     "view_count": 1277,
+     "summary": "법안 발효 사실을 1~4문단에 반영해 기사 업데이트 첨단 칩과 칩 제조 장비에 대한 규제를 강화하는 법안 외국 기술에 크게 의존하는 중국...",
+     "keywords": [
+      "엔비디아"
+     ],
+     "companies": [
+      "NVDA",
+      "AMD",
+      "AVGO"
+     ],
+     "is_top_story": false
+    },
+    {
+     "keyword": "AMD(어드밴스드 마이크로 디바이시스) 실적",
      "title": "엔비디아 칩 고객들, 구글과 어드밴스드 마이크로 디바이스를 대안으로 논의할 의향 점점 커져, 소식통 전해",
      "source": "로이터",
      "url": "https://www.saveticker.com/news/news_MhrHj3zZbkzI",
@@ -2338,8 +2425,8 @@
      "origin": "SAVE",
      "badge": "SAVE",
      "labels": [],
-     "view_count": 340,
-     "summary": "엔비디아 칩 고객들, 구글과 AMD를 대안으로 논의할 의향이 점점 커져, 소식통 전해\\n\\n\\n소규모 클라우드 기업들은 경쟁 프로세서를 택하면 엔비디...",
+     "view_count": 342,
+     "summary": "엔비디아 칩 고객들, 구글과 AMD를 대안으로 논의할 의향이 점점 커져, 소식통 전해 소규모 클라우드 기업들은 경쟁 프로세서를 택하면 엔비디...",
      "keywords": [
       "엔비디아"
      ],
@@ -2362,7 +2449,7 @@
      "labels": [
       "속보"
      ],
-     "view_count": 18129,
+     "view_count": 18149,
      "summary": "로이터 통신은 업계 관계자들을 인용해, 엔비디아 고객사들이 구글과 AMD의 AI 반도체를 대안으로 검토하는 데 점차 적극적인 모습을 보이고 있다...",
      "keywords": [
       "엔비디아"
@@ -2384,7 +2471,7 @@
      "origin": "SAVE",
      "badge": "SAVE",
      "labels": [],
-     "view_count": 907,
+     "view_count": 1000,
      "summary": "첨단 칩과 칩 제조 장비 규제 강화하는 법안 해외 기술에 크게 의존하는 중국 칩 제조업체들 규제로 중국의 AI 야망이 늦춰질 수 있다 ...",
      "keywords": [],
      "companies": [
@@ -2412,6 +2499,29 @@
    "articles": [
     {
      "keyword": "브로드컴 실적",
+     "title": "[2보] 엔비디아 스캔들 이후 미국, 중국의 AI 칩 접근 제한",
+     "source": "로이터",
+     "url": "https://www.saveticker.com/news/news_6cpPsprgkrMJ",
+     "date": "2027-01-02",
+     "time": "14:33",
+     "published_at": "2027-01-02T14:33:13+09:00",
+     "origin": "SAVE",
+     "badge": "SAVE",
+     "labels": [],
+     "view_count": 1277,
+     "summary": "법안 발효 사실을 1~4문단에 반영해 기사 업데이트 첨단 칩과 칩 제조 장비에 대한 규제를 강화하는 법안 외국 기술에 크게 의존하는 중국...",
+     "keywords": [
+      "엔비디아"
+     ],
+     "companies": [
+      "NVDA",
+      "AMD",
+      "AVGO"
+     ],
+     "is_top_story": false
+    },
+    {
+     "keyword": "브로드컴 실적",
      "title": "중국에 대한 미국의 반도체 규제 법제화 예정, 무역 긴장 재고조 위험",
      "source": "로이터",
      "url": "https://www.saveticker.com/news/news_SzxfQ-fIkRZG",
@@ -2421,7 +2531,7 @@
      "origin": "SAVE",
      "badge": "SAVE",
      "labels": [],
-     "view_count": 907,
+     "view_count": 1000,
      "summary": "첨단 칩과 칩 제조 장비 규제 강화하는 법안 해외 기술에 크게 의존하는 중국 칩 제조업체들 규제로 중국의 AI 야망이 늦춰질 수 있다 ...",
      "keywords": [],
      "companies": [
@@ -2444,7 +2554,7 @@
      "labels": [
       "정보"
      ],
-     "view_count": 15705,
+     "view_count": 15753,
      "summary": "디인포메이션은 소식통을 인용해, 오라클이 오픈AI의 자체 설계 데이터센터용 AI 칩 '할라페뇨'를 구매하기 위해 브로드컴과 최대 157억 달러 ...",
      "keywords": [],
      "companies": [
@@ -5080,12 +5190,120 @@
   }
  },
  "save": {
-  "status": "cached",
-  "stale": true,
-  "fetched_at": "2027-01-02T08:37:10+09:00",
+  "status": "live",
+  "stale": false,
+  "fetched_at": "2027-01-02T21:36:08+09:00",
   "fetched_via": "browser-session",
   "count": 40,
   "top_stories": [
+   {
+    "keyword": "미국 이란 전쟁",
+    "title": "이란 전 핵협상 수석대표, 미·이스라엘 공격으로 사망",
+    "source": "이란 프레스TV",
+    "url": "https://www.saveticker.com/news/news_PSFJ9bb0H-4e",
+    "date": "2027-01-02",
+    "time": "11:03",
+    "published_at": "2027-01-02T11:03:47+09:00",
+    "origin": "SAVE",
+    "badge": "SAVE PICK",
+    "labels": [
+     "속보"
+    ],
+    "view_count": 48550,
+    "summary": "이란 프레스TV에 따르면, 이란의 전 핵협상 수석대표인 사이드 잘릴이 미국과 이스라엘의 공격으로 사망함",
+    "keywords": [
+     "미국 이란 전쟁"
+    ],
+    "companies": [],
+    "is_top_story": true
+   },
+   {
+    "keyword": "미국 이란 전쟁",
+    "title": "트럼프 “이란 공격 끝나려면 한참 멀었다…필요시 B-2 폭격 준비”",
+    "source": "FOX뉴스",
+    "url": "https://www.saveticker.com/news/news_1PyXA4tFB9Q2",
+    "date": "2027-01-02",
+    "time": "10:58",
+    "published_at": "2027-01-02T10:58:16+09:00",
+    "origin": "SAVE",
+    "badge": "SAVE PICK",
+    "labels": [
+     "속보"
+    ],
+    "view_count": 32607,
+    "summary": "트럼프 대통령은 폭스뉴스 인터뷰에서 이란과의 싸움은 끝나려면 아직 한참 멀었다며, 이번 사태가 오랫동안 이어질 것이라고 밝힘 - 또한 필요할...",
+    "keywords": [
+     "미국 이란 전쟁",
+     "트럼프"
+    ],
+    "companies": [],
+    "is_top_story": true
+   },
+   {
+    "keyword": "미국 이란 전쟁",
+    "title": "트럼프, 이란 공격 관련 기자회견 예고…군·정보기관 수장 총출동",
+    "source": "SAVE PICK",
+    "url": "https://www.saveticker.com/news/news_CrT0L3RiOOGa",
+    "date": "2027-01-02",
+    "time": "10:25",
+    "published_at": "2027-01-02T10:25:42+09:00",
+    "origin": "SAVE",
+    "badge": "SAVE PICK",
+    "labels": [
+     "속보"
+    ],
+    "view_count": 21658,
+    "summary": "트럼프 대통령은 현지시간으로 내일 오전 9시(한국시간 같은 날 오후 11시) 마러라고에서 이란 공격 관련 기자회견이 열 예정이라고 밝힘 - ...",
+    "keywords": [
+     "미국 이란 전쟁",
+     "트럼프"
+    ],
+    "companies": [],
+    "is_top_story": true
+   },
+   {
+    "keyword": "미국 이란 전쟁",
+    "title": "[종합] 미국·이스라엘, 이란 공격 재개…이란도 중동 미군기지 보복 공격",
+    "source": "블룸버그",
+    "url": "https://www.saveticker.com/news/news_qxzpoqotb0pi",
+    "date": "2027-01-02",
+    "time": "09:52",
+    "published_at": "2027-01-02T09:52:14+09:00",
+    "origin": "SAVE",
+    "badge": "SAVE PICK",
+    "labels": [
+     "정보"
+    ],
+    "view_count": 26505,
+    "summary": "트럼프 대통령은 미국이 미사일과 드론을 동원해 이란 내 여러 목표물을 공격했다고 발표했으며, 이스라엘도 자국이 이번 공격에 참여했다고 밝힘 ...",
+    "keywords": [
+     "미국 이란 전쟁",
+     "트럼프"
+    ],
+    "companies": [],
+    "is_top_story": true
+   },
+   {
+    "keyword": "미국 이란 전쟁",
+    "title": "미군, 대통령 지시로 이란 혁명수비대 대상 대규모 전투 작전 돌입",
+    "source": "SAVE PICK",
+    "url": "https://www.saveticker.com/news/news_W9Tl29k_ViBp",
+    "date": "2027-01-02",
+    "time": "09:49",
+    "published_at": "2027-01-02T09:49:25+09:00",
+    "origin": "SAVE",
+    "badge": "SAVE PICK",
+    "labels": [
+     "속보"
+    ],
+    "view_count": 25555,
+    "summary": "미 중부사령부(CENTCOM)는 대통령의 지시로 이란 혁명수비대(IRGC)를 겨냥한 대규모 전투 작전을 개시했으며, 현재도 작전이 진행 중...",
+    "keywords": [
+     "미국 이란 전쟁"
+    ],
+    "companies": [],
+    "is_top_story": true
+   },
    {
     "keyword": "미국 이란 전쟁",
     "title": "트럼프 “이란 대규모 공격 재개 여부 아직 결정 안 해”",
@@ -5099,7 +5317,7 @@
     "labels": [
      "속보"
     ],
-    "view_count": 18345,
+    "view_count": 21514,
     "summary": "트럼프 대통령은 Axios와의 전화 인터뷰에서 이란에 대한 군사 공격 여부를 아직 결정하지 않았다고 밝힘 - 미 당국자들에 따르면 트럼프 대...",
     "keywords": [
      "미국 이란 전쟁",
@@ -5121,7 +5339,7 @@
     "labels": [
      "정보"
     ],
-    "view_count": 19404,
+    "view_count": 19725,
     "summary": "트럼프 행정부는 2027년 1월 1일부터 구리 합금을 포함한 수입 정제 구리에 15%의 관세를 부과하고, 2028년 1월 1일부터는 관세율을 3...",
     "keywords": [
      "트럼프"
@@ -5142,7 +5360,7 @@
     "labels": [
      "정보"
     ],
-    "view_count": 25540,
+    "view_count": 25817,
     "summary": "뉴욕타임스는 당국자를 인용해, 트럼프 대통령이 이란에 대한 대규모 군사 공격 재개를 진지하게 검토하고 있다고 보도함 - 트럼프 행정부 고위 ...",
     "keywords": [
      "미국 이란 전쟁",
@@ -5164,7 +5382,7 @@
     "labels": [
      "속보"
     ],
-    "view_count": 13410,
+    "view_count": 13696,
     "summary": "다리오 아모데이 앤트로픽 CEO는 X를 통해 이번 주 공격에서 피해는 면했지만, 공격 방어에는 운도 크게 따르는 만큼 조만간 보안 수준을 훨씬 ...",
     "keywords": [],
     "companies": [],
@@ -5184,90 +5402,9 @@
      "속보",
      "연준"
     ],
-    "view_count": 38030,
+    "view_count": 38287,
     "summary": "12월 FOMC 의사록에 따르면, 연준이 만장일치로 기준금리를 25bp(4.00~4.25%) 인상한 가운데 거의 모든 참석자가 현재 전망이 이어...",
     "keywords": [],
-    "companies": [],
-    "is_top_story": true
-   },
-   {
-    "keyword": "",
-    "title": "일론 머스크, 뉴욕타임스 보도 반박…\"앤트로픽이 차단한 게 아니라 내가 차단했다\"",
-    "source": "SAVE PICK",
-    "url": "https://www.saveticker.com/news/news_yquAOnKj6f8O",
-    "date": "2026-12-31",
-    "time": "03:19",
-    "published_at": "2026-12-31T03:19:02+09:00",
-    "origin": "SAVE",
-    "badge": "SAVE PICK",
-    "labels": [
-     "속보"
-    ],
-    "view_count": 18728,
-    "summary": "일론 머스크는 스페이스X가 앤트로픽의 AI를 몰래 활용해 그록을 학습시켰다는 뉴욕타임스(NYT) 보도를 짜깁기와 거짓이라며 정면 반박함 - ...",
-    "keywords": [],
-    "companies": [],
-    "is_top_story": true
-   },
-   {
-    "keyword": "",
-    "title": "(카더라) 스페이스X, 1년 넘게 앤트로픽 AI 몰래 활용해 그록 학습",
-    "source": "뉴욕타임스",
-    "url": "https://www.saveticker.com/news/news_hINgF0SCfTzz",
-    "date": "2026-12-31",
-    "time": "00:33",
-    "published_at": "2026-12-31T00:33:07+09:00",
-    "origin": "SAVE",
-    "badge": "SAVE PICK",
-    "labels": [
-     "속보"
-    ],
-    "view_count": 20300,
-    "summary": "뉴욕타임스는 전·현직 직원들을 인용해, 스페이스X가 1년 넘게 앤트로픽의 AI 모델을 몰래 활용해 자사 챗봇 '그록(Grok)'을 학습시켜 왔다...",
-    "keywords": [],
-    "companies": [],
-    "is_top_story": true
-   },
-   {
-    "keyword": "",
-    "title": "(카더라) 오라클, 오픈AI '할라페뇨' 칩 구매 위해 최대 157억 달러 차입",
-    "source": "디인포메이션",
-    "url": "https://www.saveticker.com/news/news_OGzwbisrFhUT",
-    "date": "2026-12-30",
-    "time": "15:38",
-    "published_at": "2026-12-30T15:38:44+09:00",
-    "origin": "SAVE",
-    "badge": "SAVE PICK",
-    "labels": [
-     "정보"
-    ],
-    "view_count": 15705,
-    "summary": "디인포메이션은 소식통을 인용해, 오라클이 오픈AI의 자체 설계 데이터센터용 AI 칩 '할라페뇨'를 구매하기 위해 브로드컴과 최대 157억 달러 ...",
-    "keywords": [],
-    "companies": [
-     "AVGO",
-     "NVDA"
-    ],
-    "is_top_story": true
-   },
-   {
-    "keyword": "트럼프",
-    "title": "트럼프 “쿠바와 대화 매우 잘 진행 중…모든 선택지 열어두고 있어”",
-    "source": "SAVE PICK",
-    "url": "https://www.saveticker.com/news/news_S89fHgGHNmur",
-    "date": "2026-12-30",
-    "time": "09:39",
-    "published_at": "2026-12-30T09:39:38+09:00",
-    "origin": "SAVE",
-    "badge": "SAVE PICK",
-    "labels": [
-     "정보"
-    ],
-    "view_count": 11085,
-    "summary": "트럼프 대통령은 '미주 방패(Shield of the Americas)' 회의에서 루비오 국무장관이 미국의 요구 조건을 전달하기 위해 쿠바 측과...",
-    "keywords": [
-     "트럼프"
-    ],
     "companies": [],
     "is_top_story": true
    }
@@ -5739,12 +5876,10 @@
    ]
   },
   "added": {
-   "keywords": 15,
-   "companies": 5
+   "keywords": 3,
+   "companies": 2
   },
-  "errors": [
-   "SAVE 직접 조회 불가: Cloudflare 봇 차단(Just a moment) — 익명 요청으로는 접근 불가"
-  ],
+  "errors": [],
   "site": "https://www.saveticker.com"
  },
  "filter": {

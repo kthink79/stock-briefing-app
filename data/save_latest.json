@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "source": "SAVE(세이브티커) saveticker.com",
- "fetched_at": "2027-01-02T08:37:10+09:00",
+ "fetched_at": "2027-01-02T21:36:08+09:00",
  "fetched_via": "browser-session",
  "interests": {
   "keywords": [
@@ -20,6 +20,453 @@
  "count": 40,
  "news": [
   {
+   "keyword": "미국 이란 전쟁",
+   "title": "[9보] 트럼프 대통령, 대규모 공습으로 이란 전쟁 재개… 지도자 사망했을 수도 있다고 밝혀",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_2WOckAe-hOz9",
+   "date": "2027-01-02",
+   "time": "21:21",
+   "published_at": "2027-01-02T21:21:11+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [],
+   "view_count": 515,
+   "summary": "트럼프 대통령 “하메이네이가 사망했을 가능성 ‘50대 50, 어쩌면 70대 30’” 미국, 이란 섬에 ‘모든 폭탄의 어머니’ 사용 이란,...",
+   "keywords": [
+    "미국 이란 전쟁",
+    "트럼프"
+   ],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "",
+   "title": "[로이터 뉴스 스케줄] 그리니치 표준시 오전 11시/미 동부시간 오전 6시",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_mE57Jlk3jLRi",
+   "date": "2027-01-02",
+   "time": "20:01",
+   "published_at": "2027-01-02T20:01:15+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [
+    "종합"
+   ],
+   "view_count": 72,
+   "summary": "11 AM GMT/6 AM ET 기준 로이터 텍스트 서비스의 주요 뉴스와 예정된 보도 계획은 다음과 같다. 전체 뉴스 및 행사 일정은 로이터 커...",
+   "keywords": [],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "",
+   "title": "[로이터 뉴스 스케줄] 그리니치 표준시 오전 6시/미 동부시간 오전 2시",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_ku-sXnPwGjtJ",
+   "date": "2027-01-02",
+   "time": "16:00",
+   "published_at": "2027-01-02T16:00:19+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [
+    "종합"
+   ],
+   "view_count": 181,
+   "summary": "로이터 텍스트 서비스의 주요 뉴스와 예정된 보도 계획을 그리니치표준시 오전 6시/미 동부시간 오전 2시 기준으로 전한다. 전체 뉴스 및 행사 일...",
+   "keywords": [],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "엔비디아",
+   "title": "[2보] 엔비디아 스캔들 이후 미국, 중국의 AI 칩 접근 제한",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news_6cpPsprgkrMJ",
+   "date": "2027-01-02",
+   "time": "14:33",
+   "published_at": "2027-01-02T14:33:13+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [],
+   "view_count": 1277,
+   "summary": "법안 발효 사실을 1~4문단에 반영해 기사 업데이트 첨단 칩과 칩 제조 장비에 대한 규제를 강화하는 법안 외국 기술에 크게 의존하는 중국...",
+   "keywords": [
+    "엔비디아"
+   ],
+   "companies": [
+    "NVDA",
+    "AMD",
+    "AVGO"
+   ],
+   "is_top_story": false
+  },
+  {
+   "keyword": "미국 이란 전쟁",
+   "title": "백악관, 이란 관련 기밀문건 공개",
+   "source": "SAVE PICK",
+   "url": "https://www.saveticker.com/news/news_Xgs7MEUpPcc_",
+   "date": "2027-01-02",
+   "time": "14:20",
+   "published_at": "2027-01-02T14:20:25+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "정보"
+   ],
+   "view_count": 34048,
+   "summary": "백악관은 미국이 이란에 대한 공격을 재개한 뒤인 금요일 밤(현지시간) 이란 전쟁과 관련해 기밀 해제된 4쪽 분량의 정보 문건을 공개함 - 트...",
+   "keywords": [
+    "미국 이란 전쟁"
+   ],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "미국 이란 전쟁",
+   "title": "[3보] 사우디아라비아, 이란에서 발사된 미사일 7발 요격했다고 밝혀…대응할 권리 유보",
+   "source": "로이터",
+   "url": "https://www.saveticker.com/news/news__E96AZNwT_TE",
+   "date": "2027-01-02",
+   "time": "11:58",
+   "published_at": "2027-01-02T11:58:20+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [],
+   "view_count": 427,
+   "summary": "탄도미사일 2발 추가 요격 내용 추가, 사우디 외교부 성명 1월 2일(로이터) - 사우디아라비아 국방부는 토요일 미국과 이스라엘이 이란에 대...",
+   "keywords": [
+    "미국 이란 전쟁"
+   ],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "미국 이란 전쟁",
+   "title": "트럼프 “하메네이 사살 가능성 50대 50…어쩌면 70대 30”",
+   "source": "뉴욕타임스",
+   "url": "https://www.saveticker.com/news/news_7B0fhcu8ELOu",
+   "date": "2027-01-02",
+   "time": "11:47",
+   "published_at": "2027-01-02T11:47:23+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "속보"
+   ],
+   "view_count": 27140,
+   "summary": "트럼프 대통령은 뉴욕타임스와의 통화에서 이란 최고지도자 모즈타바 하메네이와 이슬람혁명수비대(IRGC) 총사령관이 이번 공습으로 모두 사망했을 가...",
+   "keywords": [
+    "미국 이란 전쟁",
+    "트럼프"
+   ],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "미국 이란 전쟁",
+   "title": "이란 전 핵협상 수석대표, 미·이스라엘 공격으로 사망",
+   "source": "이란 프레스TV",
+   "url": "https://www.saveticker.com/news/news_PSFJ9bb0H-4e",
+   "date": "2027-01-02",
+   "time": "11:03",
+   "published_at": "2027-01-02T11:03:47+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "속보"
+   ],
+   "view_count": 48550,
+   "summary": "이란 프레스TV에 따르면, 이란의 전 핵협상 수석대표인 사이드 잘릴이 미국과 이스라엘의 공격으로 사망함",
+   "keywords": [
+    "미국 이란 전쟁"
+   ],
+   "companies": [],
+   "is_top_story": true
+  },
+  {
+   "keyword": "미국 이란 전쟁",
+   "title": "트럼프 “이란 공격 끝나려면 한참 멀었다…필요시 B-2 폭격 준비”",
+   "source": "FOX뉴스",
+   "url": "https://www.saveticker.com/news/news_1PyXA4tFB9Q2",
+   "date": "2027-01-02",
+   "time": "10:58",
+   "published_at": "2027-01-02T10:58:16+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "속보"
+   ],
+   "view_count": 32607,
+   "summary": "트럼프 대통령은 폭스뉴스 인터뷰에서 이란과의 싸움은 끝나려면 아직 한참 멀었다며, 이번 사태가 오랫동안 이어질 것이라고 밝힘 - 또한 필요할...",
+   "keywords": [
+    "미국 이란 전쟁",
+    "트럼프"
+   ],
+   "companies": [],
+   "is_top_story": true
+  },
+  {
+   "keyword": "미국 이란 전쟁",
+   "title": "트럼프 대통령, 폭스뉴스에 “이란 공격은 아직 한참 끝나지 않았다; 이란을 이기는 것이 합의하는 것보다 쉽다; 오늘 밤 B1 폭격기가 이란 공격에 사용됐고, 필요하면 B2 폭격기가 출격할 준비가 돼 있다; 끝나기 전에 미국이 픽액스 마운틴을 공격할 가능성이 매우 높다”",
+   "source": "financial-juice",
+   "url": "https://www.saveticker.com/news/news_s_J5L4kXYXH1",
+   "date": "2027-01-02",
+   "time": "10:53",
+   "published_at": "2027-01-02T10:53:21+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [
+    "속보"
+   ],
+   "view_count": 553,
+   "summary": "",
+   "keywords": [
+    "미국 이란 전쟁",
+    "트럼프"
+   ],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "미국 이란 전쟁",
+   "title": "트럼프, 이란 공격 관련 기자회견 예고…군·정보기관 수장 총출동",
+   "source": "SAVE PICK",
+   "url": "https://www.saveticker.com/news/news_CrT0L3RiOOGa",
+   "date": "2027-01-02",
+   "time": "10:25",
+   "published_at": "2027-01-02T10:25:42+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "속보"
+   ],
+   "view_count": 21658,
+   "summary": "트럼프 대통령은 현지시간으로 내일 오전 9시(한국시간 같은 날 오후 11시) 마러라고에서 이란 공격 관련 기자회견이 열 예정이라고 밝힘 - ...",
+   "keywords": [
+    "미국 이란 전쟁",
+    "트럼프"
+   ],
+   "companies": [],
+   "is_top_story": true
+  },
+  {
+   "keyword": "미국 이란 전쟁",
+   "title": "트럼프 대통령: 내일 오전 9시 마러라고에서 기자회견 예정; 케인 장군, 피트 헤그세스, CIA 국장 존 랫클리프와 국가정보국장 제이 클레이턴, 이란 공격을 논의하고 기록할 것",
+   "source": "financial-juice",
+   "url": "https://www.saveticker.com/news/news_nL8sR6sKTirw",
+   "date": "2027-01-02",
+   "time": "10:24",
+   "published_at": "2027-01-02T10:24:33+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [
+    "속보"
+   ],
+   "view_count": 74,
+   "summary": "",
+   "keywords": [
+    "미국 이란 전쟁",
+    "트럼프"
+   ],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "미국 이란 전쟁",
+   "title": "(카더라) 미 정보당국, 이란의 화학무기 사용 의도 포착…임박한 위협은 없어",
+   "source": "CNN",
+   "url": "https://www.saveticker.com/news/news_DwE1msueIEbE",
+   "date": "2027-01-02",
+   "time": "10:12",
+   "published_at": "2027-01-02T10:12:43+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "속보"
+   ],
+   "view_count": 13470,
+   "summary": "CNN은 소식통을 인용해, 미 정보당국이 최근 수개월간 수집한 첩보에서 이란이 중동과 유럽, 미국 본토의 미국 및 이스라엘 관련 목표물을 상대로...",
+   "keywords": [
+    "미국 이란 전쟁"
+   ],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "미국 이란 전쟁",
+   "title": "[종합] 미국·이스라엘, 이란 공격 재개…이란도 중동 미군기지 보복 공격",
+   "source": "블룸버그",
+   "url": "https://www.saveticker.com/news/news_qxzpoqotb0pi",
+   "date": "2027-01-02",
+   "time": "09:52",
+   "published_at": "2027-01-02T09:52:14+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "정보"
+   ],
+   "view_count": 26505,
+   "summary": "트럼프 대통령은 미국이 미사일과 드론을 동원해 이란 내 여러 목표물을 공격했다고 발표했으며, 이스라엘도 자국이 이번 공격에 참여했다고 밝힘 ...",
+   "keywords": [
+    "미국 이란 전쟁",
+    "트럼프"
+   ],
+   "companies": [],
+   "is_top_story": true
+  },
+  {
+   "keyword": "미국 이란 전쟁",
+   "title": "미군, 대통령 지시로 이란 혁명수비대 대상 대규모 전투 작전 돌입",
+   "source": "SAVE PICK",
+   "url": "https://www.saveticker.com/news/news_W9Tl29k_ViBp",
+   "date": "2027-01-02",
+   "time": "09:49",
+   "published_at": "2027-01-02T09:49:25+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "속보"
+   ],
+   "view_count": 25555,
+   "summary": "미 중부사령부(CENTCOM)는 대통령의 지시로 이란 혁명수비대(IRGC)를 겨냥한 대규모 전투 작전을 개시했으며, 현재도 작전이 진행 중...",
+   "keywords": [
+    "미국 이란 전쟁"
+   ],
+   "companies": [],
+   "is_top_story": true
+  },
+  {
+   "keyword": "미국 이란 전쟁",
+   "title": "사우디 왕세자, 트럼프 대통령의 이란 공격 재개를 만류하려 했으며 대화 장려 - 대화에 정통한 소식통",
+   "source": "financial-juice",
+   "url": "https://www.saveticker.com/news/news__m5FH3pcwB0G",
+   "date": "2027-01-02",
+   "time": "09:23",
+   "published_at": "2027-01-02T09:23:33+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [
+    "속보"
+   ],
+   "view_count": 47,
+   "summary": "",
+   "keywords": [
+    "미국 이란 전쟁",
+    "트럼프"
+   ],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "트럼프",
+   "title": "트럼프 대통령과 사우디 왕세자, 금요일 앞서 전화 통화 - 대화에 정통한 소식통",
+   "source": "financial-juice",
+   "url": "https://www.saveticker.com/news/news_HuBbW3NnEOwu",
+   "date": "2027-01-02",
+   "time": "08:45",
+   "published_at": "2027-01-02T08:45:10+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [
+    "속보"
+   ],
+   "view_count": 14,
+   "summary": "",
+   "keywords": [
+    "트럼프"
+   ],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "미국 이란 전쟁",
+   "title": "이란에 대한 트럼프 대통령: 이란이 어떤 방식으로든 역내 에너지 시설을 공격하면, 이란의 에너지와 기타 인프라 및 경제 요소가 동시에 완전히 파괴될 것",
+   "source": "financial-juice",
+   "url": "https://www.saveticker.com/news/news_NEj4EozwMDA_",
+   "date": "2027-01-02",
+   "time": "08:18",
+   "published_at": "2027-01-02T08:18:34+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [
+    "속보"
+   ],
+   "view_count": 37,
+   "summary": "",
+   "keywords": [
+    "미국 이란 전쟁",
+    "트럼프"
+   ],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "미국 이란 전쟁",
+   "title": "이란 관련 트럼프 대통령: 의회와 세계에 최근 내가 기밀 해제한 특정 정보를 검토하라고 촉구",
+   "source": "financial-juice",
+   "url": "https://www.saveticker.com/news/news_9PzDirXLkqGi",
+   "date": "2027-01-02",
+   "time": "08:18",
+   "published_at": "2027-01-02T08:18:04+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [
+    "속보"
+   ],
+   "view_count": 19,
+   "summary": "",
+   "keywords": [
+    "미국 이란 전쟁",
+    "트럼프"
+   ],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "미국 이란 전쟁",
+   "title": "이란에 관한 트럼프 대통령: 오늘 저녁 미국, 미사일·공중·드론 공격으로 이란 이슬람 공화국 타격",
+   "source": "financial-juice",
+   "url": "https://www.saveticker.com/news/news_XgqPT86YFXPk",
+   "date": "2027-01-02",
+   "time": "08:17",
+   "published_at": "2027-01-02T08:17:30+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [
+    "속보"
+   ],
+   "view_count": 18,
+   "summary": "",
+   "keywords": [
+    "미국 이란 전쟁",
+    "트럼프"
+   ],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
+   "keyword": "미국 이란 전쟁",
+   "title": "트럼프 대통령, 잠재적 공습이 임박한 가운데 이란 관련 국가안보팀과 회동 - WSJ",
+   "source": "financial-juice",
+   "url": "https://www.saveticker.com/news/news_qWcjqHpHDAqw",
+   "date": "2027-01-02",
+   "time": "07:23",
+   "published_at": "2027-01-02T07:23:46+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE",
+   "labels": [
+    "속보"
+   ],
+   "view_count": 26,
+   "summary": "",
+   "keywords": [
+    "미국 이란 전쟁",
+    "트럼프"
+   ],
+   "companies": [],
+   "is_top_story": false
+  },
+  {
    "keyword": "",
    "title": "차기 미 하원의장, 첨단 AI 모델 개발 일시 중단 촉구",
    "source": "파이낸셜타임스",
@@ -32,34 +479,12 @@
    "labels": [
     "정보"
    ],
-   "view_count": 9591,
+   "view_count": 14867,
    "summary": "하킴 제프리스 차기 미국 하원의장은 파이낸셜타임스와의 인터뷰에서 미국 국민과 인류의 안전을 최우선에 둘 수 있을 때까지 첨단 AI 모델의 개발 ...",
    "keywords": [],
    "companies": [
     "NVDA"
    ],
-   "is_top_story": false
-  },
-  {
-   "keyword": "미국 이란 전쟁",
-   "title": "트럼프 대통령, 목요일 이스라엘 총리 가디 아이젠코트와 대화: 이란 논의 - 악시오스",
-   "source": "financial-juice",
-   "url": "https://www.saveticker.com/news/news_oVVtNjQzs2wR",
-   "date": "2027-01-02",
-   "time": "02:32",
-   "published_at": "2027-01-02T02:32:15+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [
-    "속보"
-   ],
-   "view_count": 1072,
-   "summary": "",
-   "keywords": [
-    "미국 이란 전쟁",
-    "트럼프"
-   ],
-   "companies": [],
    "is_top_story": false
   },
   {
@@ -73,7 +498,7 @@
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 907,
+   "view_count": 1000,
    "summary": "첨단 칩과 칩 제조 장비 규제 강화하는 법안 해외 기술에 크게 의존하는 중국 칩 제조업체들 규제로 중국의 AI 야망이 늦춰질 수 있다 ...",
    "keywords": [],
    "companies": [
@@ -81,310 +506,6 @@
     "AMD",
     "AVGO"
    ],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "월가가 주목하는 2027년 리스크, AI 혼란부터 부채 위기까지",
-   "source": "블룸버그",
-   "url": "https://www.saveticker.com/news/news_gEDNlmRSlkRM",
-   "date": "2027-01-01",
-   "time": "19:59",
-   "published_at": "2027-01-01T19:59:56+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE PICK",
-   "labels": [
-    "정보",
-    "분석"
-   ],
-   "view_count": 8000,
-   "summary": "월가 자산운용사들은 지난해 증시 강세에도 사상 최대 규모의 AI 투자 열풍이 변곡점에 다가가고 지정학적 불안이 커지면서, 올해(2027년) 금융...",
-   "keywords": [],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "미국 이란 전쟁",
-   "title": "트럼프, 이란 추가 공습 우려 속 \"임박한 건 없어\"",
-   "source": "블룸버그",
-   "url": "https://www.saveticker.com/news/news_32XpszV4aoeC",
-   "date": "2027-01-01",
-   "time": "19:36",
-   "published_at": "2027-01-01T19:36:58+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE PICK",
-   "labels": [
-    "정보"
-   ],
-   "view_count": 3427,
-   "summary": "트럼프 대통령은 목요일 마러라고에서 열린 송년 행사에서 이란에 대한 추가 공습 가능성을 묻는 질문에 \"당장 예정된 건 없지만, 이란이 문제를 일...",
-   "keywords": [
-    "미국 이란 전쟁",
-    "트럼프"
-   ],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "[3보] 경쟁이 심화되면서 BYD, 6년 만에 가장 약한 판매 증가율 기록",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_ZZXEZR_0AWXR",
-   "date": "2027-01-01",
-   "time": "19:30",
-   "published_at": "2027-01-01T19:30:16+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [],
-   "view_count": 177,
-   "summary": "10~14문단에 새 정부 보조금과 기술 차별화에 관한 맥락 추가 12월 판매량 48만3,860대로 15.1% 증가 수출 증가율은 전년 1...",
-   "keywords": [],
-   "companies": [
-    "TSLA"
-   ],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "EU-인도네시아 무역 및 투자 협정 발효",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_0gtp-wTIUyqU",
-   "date": "2027-01-01",
-   "time": "17:52",
-   "published_at": "2027-01-01T17:52:11+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [],
-   "view_count": 69,
-   "summary": "브뤼셀, 1월 1일 (로이터) - 유럽연합의 인도네시아와의 자유무역 및 투자 보호 협정이 금요일 잠정 적용되기 시작할 것이라고 유럽연합 집행위원...",
-   "keywords": [],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "[로이터 뉴스 스케줄] 그리니치 표준시 오전 6시/미 동부시간 오전 2시",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_FNDQjTml4374",
-   "date": "2027-01-01",
-   "time": "16:01",
-   "published_at": "2027-01-01T16:01:09+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [
-    "종합"
-   ],
-   "view_count": 141,
-   "summary": "로이터 텍스트 서비스의 주요 기사와 향후 취재 계획을 그리니치표준시 오전 6시/미 동부시간 오전 2시 기준으로 전한다. 뉴스와 행사 전체 일정은...",
-   "keywords": [],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "[2보] 중국, 중국산 자동차 금지하는 미국 법에 대응 조치 약속",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_2grQsAUjFQfc",
-   "date": "2027-01-01",
-   "time": "14:00",
-   "published_at": "2027-01-01T14:00:10+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [],
-   "view_count": 836,
-   "summary": "4~7문단에서 미국 법률에 관한 배경을 추가해 계속 작성 케이시 홀 기자 상하이, 1월 1일 (로이터) - 중국은 금요일, 중국산 자동차...",
-   "keywords": [],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "트럼프",
-   "title": "중국, 중국산 자동차 금지하는 미국 법안에 대응 조치 도입 예정",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_sK9OUVeNw7UI",
-   "date": "2027-01-01",
-   "time": "13:27",
-   "published_at": "2027-01-01T13:27:09+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [],
-   "view_count": 498,
-   "summary": "더 많은 구독자에게 재전송 상하이, 1월 1일 (로이터) - 중국 상무부 대변인은 금요일, 도널드 트럼프 대통령이 이번 주 서명해 법률로 제...",
-   "keywords": [
-    "트럼프"
-   ],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "트럼프",
-   "title": "[수정] [2보] 새 트럼프 대통령 소비자 감시기구 수장, 기관 직원 감축 계획 철회…이메일에 따르면",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_W72KVuJKNK7d",
-   "date": "2027-01-01",
-   "time": "11:48",
-   "published_at": "2027-01-01T11:48:12+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [],
-   "view_count": 325,
-   "summary": "여섯 번째 문단에서 누락된 단어를 추가하도록 정정 수백 명의 기관 직원이 이미 떠났다 결정으로 계류 중인 소송이 무의미해질 수 있다 ...",
-   "keywords": [
-    "트럼프"
-   ],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "트럼프",
-   "title": "트럼프 대통령: 캐나다와 합의할 가능성 높아",
-   "source": "financial-juice",
-   "url": "https://www.saveticker.com/news/news_N43DCNcuYXJ-",
-   "date": "2027-01-01",
-   "time": "10:56",
-   "published_at": "2027-01-01T10:56:09+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [
-    "속보"
-   ],
-   "view_count": 1814,
-   "summary": "",
-   "keywords": [
-    "트럼프"
-   ],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "대만 라이 총통: 내각 개편은 긴급한 우선 과제가 아니며 현재 고려 대상도 아니다",
-   "source": "financial-juice",
-   "url": "https://www.saveticker.com/news/news_LFBuY_m5sy7u",
-   "date": "2027-01-01",
-   "time": "09:58",
-   "published_at": "2027-01-01T09:58:09+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [
-    "속보"
-   ],
-   "view_count": 541,
-   "summary": "",
-   "keywords": [],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "트럼프",
-   "title": "[5보] 미국, 캐나다산 자동차 관세 인상…무역전쟁 격화",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_i2dxGGKmJ-Ab",
-   "date": "2027-01-01",
-   "time": "09:31",
-   "published_at": "2027-01-01T09:31:14+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [],
-   "view_count": 396,
-   "summary": "새 관세율 35%로 설정, 트럼프 대통령이 앞서 위협한 50%보다 낮아 캐나다의 카니, 조치가 ‘전적으로 부당하다’고 비판 백악관, 캐나...",
-   "keywords": [
-    "트럼프"
-   ],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "아시아와 AI가 더 많은 자본을 끌어들이면서 국부펀드가 미국 투자를 축소",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_uiVo_aRmzmXC",
-   "date": "2027-01-01",
-   "time": "09:00",
-   "published_at": "2027-01-01T09:00:13+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [],
-   "view_count": 236,
-   "summary": "2026년 미국, 국영 투자자 자금 1070억 달러 유치…2025년 1320억 달러에서 감소 AI를 포함한 기술 투자는 623억 달러로 급증...",
-   "keywords": [],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "메타, 텍사스주와 개인정보 유출 분쟁 합의…8년간 1억 5천만 달러 분할 지급",
-   "source": "블룸버그",
-   "url": "https://www.saveticker.com/news/news_1ltfbMJYzCon",
-   "date": "2027-01-01",
-   "time": "08:38",
-   "published_at": "2027-01-01T08:38:35+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [],
-   "view_count": 340,
-   "summary": "메타가 페이스북 이용자 수천만 명의 개인정보가 유출된 ‘케임브리지 애널리티카’ 사건과 관련해 텍사스주에 1억 5천만 달러를 지급하기로 합의함 ...",
-   "keywords": [],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "트럼프",
-   "title": "트럼프, 캐나다산 자동차·부품에 35% 관세 예고…시행일은 미정",
-   "source": "블룸버그",
-   "url": "https://www.saveticker.com/news/news_z3MMcfBIe1S3",
-   "date": "2027-01-01",
-   "time": "08:37",
-   "published_at": "2027-01-01T08:37:08+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE PICK",
-   "labels": [
-    "정보"
-   ],
-   "view_count": 5465,
-   "summary": "트럼프 대통령이 캐나다산 자동차 관세율을 기존 25%에서 35%로 인상하고, 그동안 무관세였던 캐나다산 자동차 부품에도 35%의 관세를 새로 부...",
-   "keywords": [
-    "트럼프"
-   ],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "SAVE 마감 리포트｜ 26년 12월 31일 (목) - 텍스트",
-   "source": "SAVE PICK",
-   "url": "https://www.saveticker.com/news/news_e3XYMoR35rvN",
-   "date": "2027-01-01",
-   "time": "08:25",
-   "published_at": "2027-01-01T08:25:30+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE PICK",
-   "labels": [
-    "종합"
-   ],
-   "view_count": 4881,
-   "summary": "금일 미국 증시는 하락 마감했습니다. 유가와 구리 가격이 동반 급등한 데다 미 국채금리까지 오르면서 미국 증시는 한 해 마지막 거래일 기준...",
-   "keywords": [],
-   "companies": [],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "[곡물] 대두, 원유와 함께 상승하며 연간 상승폭 확대; 옥수수·밀은 하락",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_QUs_Oq6v6O5b",
-   "date": "2027-01-01",
-   "time": "07:47",
-   "published_at": "2027-01-01T07:47:33+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [
-    "시황/분석"
-   ],
-   "view_count": 83,
-   "summary": "곡물-대두, 원유와 함께 상승하며 연간 상승폭 확대; 옥수수·밀은 하락 대두, 2026년 21% 상승; 밀 8% 상승, 옥수수 0.4% 상승 ...",
-   "keywords": [],
-   "companies": [],
    "is_top_story": false
   },
   {
@@ -400,7 +521,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 18345,
+   "view_count": 21514,
    "summary": "트럼프 대통령은 Axios와의 전화 인터뷰에서 이란에 대한 군사 공격 여부를 아직 결정하지 않았다고 밝힘 - 미 당국자들에 따르면 트럼프 대...",
    "keywords": [
     "미국 이란 전쟁",
@@ -420,7 +541,7 @@
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 237,
+   "view_count": 239,
    "summary": "라스베이거스, 2026년 12월 31일 /PRNewswire/ -- 인공지능(“AI”) 데이터센터 기업인 Hyperscale Data, Inc....",
    "keywords": [],
    "companies": [
@@ -441,7 +562,7 @@
    "labels": [
     "정보"
    ],
-   "view_count": 19404,
+   "view_count": 19725,
    "summary": "트럼프 행정부는 2027년 1월 1일부터 구리 합금을 포함한 수입 정제 구리에 15%의 관세를 부과하고, 2028년 1월 1일부터는 관세율을 3...",
    "keywords": [
     "트럼프"
@@ -462,7 +583,7 @@
    "labels": [
     "정보"
    ],
-   "view_count": 25540,
+   "view_count": 25817,
    "summary": "뉴욕타임스는 당국자를 인용해, 트럼프 대통령이 이란에 대한 대규모 군사 공격 재개를 진지하게 검토하고 있다고 보도함 - 트럼프 행정부 고위 ...",
    "keywords": [
     "미국 이란 전쟁",
@@ -484,7 +605,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 13410,
+   "view_count": 13696,
    "summary": "다리오 아모데이 앤트로픽 CEO는 X를 통해 이번 주 공격에서 피해는 면했지만, 공격 방어에는 운도 크게 따르는 만큼 조만간 보안 수준을 훨씬 ...",
    "keywords": [],
    "companies": [],
@@ -504,7 +625,7 @@
     "속보",
     "연준"
    ],
-   "view_count": 38030,
+   "view_count": 38287,
    "summary": "12월 FOMC 의사록에 따르면, 연준이 만장일치로 기준금리를 25bp(4.00~4.25%) 인상한 가운데 거의 모든 참석자가 현재 전망이 이어...",
    "keywords": [],
    "companies": [],
@@ -523,7 +644,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 18728,
+   "view_count": 18960,
    "summary": "일론 머스크는 스페이스X가 앤트로픽의 AI를 몰래 활용해 그록을 학습시켰다는 뉴욕타임스(NYT) 보도를 짜깁기와 거짓이라며 정면 반박함 - ...",
    "keywords": [],
    "companies": [],
@@ -540,7 +661,7 @@
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 315,
+   "view_count": 316,
    "summary": "12월 30일(로이터) - 뉴욕타임스는 수요일, 일론 머스크의 스페이스X SPCX.O 엔지니어들이 앤트로픽 ANT.O의 인공지능 모델을 은밀히 ...",
    "keywords": [],
    "companies": [
@@ -561,7 +682,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 20300,
+   "view_count": 20421,
    "summary": "뉴욕타임스는 전·현직 직원들을 인용해, 스페이스X가 1년 넘게 앤트로픽의 AI 모델을 몰래 활용해 자사 챗봇 '그록(Grok)'을 학습시켜 왔다...",
    "keywords": [],
    "companies": [],
@@ -578,8 +699,8 @@
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 639,
-   "summary": "SK하이닉스와 애널리스트의 의견 추가\\n\\n\\n서울, 12월 30일 (로이터) - 한국 반도체 제조업체 SK하이닉스 000660.KS는 AI 주도 수...",
+   "view_count": 645,
+   "summary": "SK하이닉스와 애널리스트의 의견 추가 서울, 12월 30일 (로이터) - 한국 반도체 제조업체 SK하이닉스 000660.KS는 AI 주도 수...",
    "keywords": [],
    "companies": [
     "000660"
@@ -599,7 +720,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 14604,
+   "view_count": 14645,
    "summary": "SK하이닉스는 메모리 반도체 생산을 위해 네덜란드 ASML로부터 약 9조 3,135억 원 규모의 심자외선(DUV) 노광장비를 도입하기로 했다고 ...",
    "keywords": [],
    "companies": [
@@ -620,7 +741,7 @@
    "labels": [
     "정보"
    ],
-   "view_count": 2537,
+   "view_count": 2550,
    "summary": "파이낸셜타임스(FT)는 중국으로 밀반입된 엔비디아 반도체를 유통하는 업체들이 자금력과 컴퓨팅 자원, 업계 인맥을 발판 삼아 AI 소프트웨어와 데...",
    "keywords": [
     "엔비디아"
@@ -643,34 +764,13 @@
    "labels": [
     "정보"
    ],
-   "view_count": 15705,
+   "view_count": 15753,
    "summary": "디인포메이션은 소식통을 인용해, 오라클이 오픈AI의 자체 설계 데이터센터용 AI 칩 '할라페뇨'를 구매하기 위해 브로드컴과 최대 157억 달러 ...",
    "keywords": [],
    "companies": [
     "AVGO",
     "NVDA"
    ],
-   "is_top_story": true
-  },
-  {
-   "keyword": "트럼프",
-   "title": "트럼프 “쿠바와 대화 매우 잘 진행 중…모든 선택지 열어두고 있어”",
-   "source": "SAVE PICK",
-   "url": "https://www.saveticker.com/news/news_S89fHgGHNmur",
-   "date": "2026-12-30",
-   "time": "09:39",
-   "published_at": "2026-12-30T09:39:38+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE PICK",
-   "labels": [
-    "정보"
-   ],
-   "view_count": 11085,
-   "summary": "트럼프 대통령은 '미주 방패(Shield of the Americas)' 회의에서 루비오 국무장관이 미국의 요구 조건을 전달하기 위해 쿠바 측과...",
-   "keywords": [
-    "트럼프"
-   ],
-   "companies": [],
    "is_top_story": true
   },
   {
@@ -686,7 +786,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 18129,
+   "view_count": 18149,
    "summary": "로이터 통신은 업계 관계자들을 인용해, 엔비디아 고객사들이 구글과 AMD의 AI 반도체를 대안으로 검토하는 데 점차 적극적인 모습을 보이고 있다...",
    "keywords": [
     "엔비디아"
@@ -708,8 +808,8 @@
    "origin": "SAVE",
    "badge": "SAVE",
    "labels": [],
-   "view_count": 340,
-   "summary": "엔비디아 칩 고객들, 구글과 AMD를 대안으로 논의할 의향이 점점 커져, 소식통 전해\\n\\n\\n소규모 클라우드 기업들은 경쟁 프로세서를 택하면 엔비디...",
+   "view_count": 342,
+   "summary": "엔비디아 칩 고객들, 구글과 AMD를 대안으로 논의할 의향이 점점 커져, 소식통 전해 소규모 클라우드 기업들은 경쟁 프로세서를 택하면 엔비디...",
    "keywords": [
     "엔비디아"
    ],
@@ -763,71 +863,117 @@
     "AMD"
    ],
    "is_top_story": false
-  },
-  {
-   "keyword": "엔비디아",
-   "title": "엔비디아 칩 고객들, 구글과 어드밴스드 마이크로 디바이스를 대안으로 논의할 의향 점점 커져, 소식통 전해",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_MhrHj3zZbkzI",
-   "date": "2026-12-30",
-   "time": "02:01",
-   "published_at": "2026-12-30T02:01:12+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [
-    "속보"
-   ],
-   "view_count": 199,
-   "summary": "",
-   "keywords": [
-    "엔비디아"
-   ],
-   "companies": [
-    "NVDA",
-    "AMD"
-   ],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "[7보] 민주당이 규제를 추진하는 가운데 미국 의회에 출석할 AI 업계 수장들 중 머스크와 올트먼",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_vSvZu2qfnqx9",
-   "date": "2026-12-30",
-   "time": "01:12",
-   "published_at": "2026-12-30T01:12:32+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [],
-   "view_count": 198,
-   "summary": "9번째 문단에 논평 응답 추가 안하타 루프라이 기자 12월 29일 (로이터) - 일론 머스크, 샘 올트먼, 다리오 아모데이는 미국 주요 ...",
-   "keywords": [],
-   "companies": [
-    "NVDA"
-   ],
-   "is_top_story": false
-  },
-  {
-   "keyword": "",
-   "title": "[2보] 메가딜이 2027년까지 글로벌 M&A 급증을 이끌 것이라고 은행가들 말해",
-   "source": "로이터",
-   "url": "https://www.saveticker.com/news/news_vRG0p3Ww05YS",
-   "date": "2026-12-29",
-   "time": "23:44",
-   "published_at": "2026-12-29T23:44:25+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE",
-   "labels": [],
-   "view_count": 236,
-   "summary": "글로벌 M&A 규모, 12월 29일까지 15% 증가한 5조 2000억 달러 2026년 국경 간 거래 26% 증가한 1조 7600억 달러 ...",
-   "keywords": [],
-   "companies": [
-    "NVDA"
-   ],
-   "is_top_story": false
   }
  ],
  "top_stories": [
+  {
+   "keyword": "미국 이란 전쟁",
+   "title": "이란 전 핵협상 수석대표, 미·이스라엘 공격으로 사망",
+   "source": "이란 프레스TV",
+   "url": "https://www.saveticker.com/news/news_PSFJ9bb0H-4e",
+   "date": "2027-01-02",
+   "time": "11:03",
+   "published_at": "2027-01-02T11:03:47+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "속보"
+   ],
+   "view_count": 48550,
+   "summary": "이란 프레스TV에 따르면, 이란의 전 핵협상 수석대표인 사이드 잘릴이 미국과 이스라엘의 공격으로 사망함",
+   "keywords": [
+    "미국 이란 전쟁"
+   ],
+   "companies": [],
+   "is_top_story": true
+  },
+  {
+   "keyword": "미국 이란 전쟁",
+   "title": "트럼프 “이란 공격 끝나려면 한참 멀었다…필요시 B-2 폭격 준비”",
+   "source": "FOX뉴스",
+   "url": "https://www.saveticker.com/news/news_1PyXA4tFB9Q2",
+   "date": "2027-01-02",
+   "time": "10:58",
+   "published_at": "2027-01-02T10:58:16+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "속보"
+   ],
+   "view_count": 32607,
+   "summary": "트럼프 대통령은 폭스뉴스 인터뷰에서 이란과의 싸움은 끝나려면 아직 한참 멀었다며, 이번 사태가 오랫동안 이어질 것이라고 밝힘 - 또한 필요할...",
+   "keywords": [
+    "미국 이란 전쟁",
+    "트럼프"
+   ],
+   "companies": [],
+   "is_top_story": true
+  },
+  {
+   "keyword": "미국 이란 전쟁",
+   "title": "트럼프, 이란 공격 관련 기자회견 예고…군·정보기관 수장 총출동",
+   "source": "SAVE PICK",
+   "url": "https://www.saveticker.com/news/news_CrT0L3RiOOGa",
+   "date": "2027-01-02",
+   "time": "10:25",
+   "published_at": "2027-01-02T10:25:42+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "속보"
+   ],
+   "view_count": 21658,
+   "summary": "트럼프 대통령은 현지시간으로 내일 오전 9시(한국시간 같은 날 오후 11시) 마러라고에서 이란 공격 관련 기자회견이 열 예정이라고 밝힘 - ...",
+   "keywords": [
+    "미국 이란 전쟁",
+    "트럼프"
+   ],
+   "companies": [],
+   "is_top_story": true
+  },
+  {
+   "keyword": "미국 이란 전쟁",
+   "title": "[종합] 미국·이스라엘, 이란 공격 재개…이란도 중동 미군기지 보복 공격",
+   "source": "블룸버그",
+   "url": "https://www.saveticker.com/news/news_qxzpoqotb0pi",
+   "date": "2027-01-02",
+   "time": "09:52",
+   "published_at": "2027-01-02T09:52:14+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "정보"
+   ],
+   "view_count": 26505,
+   "summary": "트럼프 대통령은 미국이 미사일과 드론을 동원해 이란 내 여러 목표물을 공격했다고 발표했으며, 이스라엘도 자국이 이번 공격에 참여했다고 밝힘 ...",
+   "keywords": [
+    "미국 이란 전쟁",
+    "트럼프"
+   ],
+   "companies": [],
+   "is_top_story": true
+  },
+  {
+   "keyword": "미국 이란 전쟁",
+   "title": "미군, 대통령 지시로 이란 혁명수비대 대상 대규모 전투 작전 돌입",
+   "source": "SAVE PICK",
+   "url": "https://www.saveticker.com/news/news_W9Tl29k_ViBp",
+   "date": "2027-01-02",
+   "time": "09:49",
+   "published_at": "2027-01-02T09:49:25+09:00",
+   "origin": "SAVE",
+   "badge": "SAVE PICK",
+   "labels": [
+    "속보"
+   ],
+   "view_count": 25555,
+   "summary": "미 중부사령부(CENTCOM)는 대통령의 지시로 이란 혁명수비대(IRGC)를 겨냥한 대규모 전투 작전을 개시했으며, 현재도 작전이 진행 중...",
+   "keywords": [
+    "미국 이란 전쟁"
+   ],
+   "companies": [],
+   "is_top_story": true
+  },
   {
    "keyword": "미국 이란 전쟁",
    "title": "트럼프 “이란 대규모 공격 재개 여부 아직 결정 안 해”",
@@ -841,7 +987,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 18345,
+   "view_count": 21514,
    "summary": "트럼프 대통령은 Axios와의 전화 인터뷰에서 이란에 대한 군사 공격 여부를 아직 결정하지 않았다고 밝힘 - 미 당국자들에 따르면 트럼프 대...",
    "keywords": [
     "미국 이란 전쟁",
@@ -863,7 +1009,7 @@
    "labels": [
     "정보"
    ],
-   "view_count": 19404,
+   "view_count": 19725,
    "summary": "트럼프 행정부는 2027년 1월 1일부터 구리 합금을 포함한 수입 정제 구리에 15%의 관세를 부과하고, 2028년 1월 1일부터는 관세율을 3...",
    "keywords": [
     "트럼프"
@@ -884,7 +1030,7 @@
    "labels": [
     "정보"
    ],
-   "view_count": 25540,
+   "view_count": 25817,
    "summary": "뉴욕타임스는 당국자를 인용해, 트럼프 대통령이 이란에 대한 대규모 군사 공격 재개를 진지하게 검토하고 있다고 보도함 - 트럼프 행정부 고위 ...",
    "keywords": [
     "미국 이란 전쟁",
@@ -906,7 +1052,7 @@
    "labels": [
     "속보"
    ],
-   "view_count": 13410,
+   "view_count": 13696,
    "summary": "다리오 아모데이 앤트로픽 CEO는 X를 통해 이번 주 공격에서 피해는 면했지만, 공격 방어에는 운도 크게 따르는 만큼 조만간 보안 수준을 훨씬 ...",
    "keywords": [],
    "companies": [],
@@ -926,90 +1072,9 @@
     "속보",
     "연준"
    ],
-   "view_count": 38030,
+   "view_count": 38287,
    "summary": "12월 FOMC 의사록에 따르면, 연준이 만장일치로 기준금리를 25bp(4.00~4.25%) 인상한 가운데 거의 모든 참석자가 현재 전망이 이어...",
    "keywords": [],
-   "companies": [],
-   "is_top_story": true
-  },
-  {
-   "keyword": "",
-   "title": "일론 머스크, 뉴욕타임스 보도 반박…\"앤트로픽이 차단한 게 아니라 내가 차단했다\"",
-   "source": "SAVE PICK",
-   "url": "https://www.saveticker.com/news/news_yquAOnKj6f8O",
-   "date": "2026-12-31",
-   "time": "03:19",
-   "published_at": "2026-12-31T03:19:02+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE PICK",
-   "labels": [
-    "속보"
-   ],
-   "view_count": 18728,
-   "summary": "일론 머스크는 스페이스X가 앤트로픽의 AI를 몰래 활용해 그록을 학습시켰다는 뉴욕타임스(NYT) 보도를 짜깁기와 거짓이라며 정면 반박함 - ...",
-   "keywords": [],
-   "companies": [],
-   "is_top_story": true
-  },
-  {
-   "keyword": "",
-   "title": "(카더라) 스페이스X, 1년 넘게 앤트로픽 AI 몰래 활용해 그록 학습",
-   "source": "뉴욕타임스",
-   "url": "https://www.saveticker.com/news/news_hINgF0SCfTzz",
-   "date": "2026-12-31",
-   "time": "00:33",
-   "published_at": "2026-12-31T00:33:07+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE PICK",
-   "labels": [
-    "속보"
-   ],
-   "view_count": 20300,
-   "summary": "뉴욕타임스는 전·현직 직원들을 인용해, 스페이스X가 1년 넘게 앤트로픽의 AI 모델을 몰래 활용해 자사 챗봇 '그록(Grok)'을 학습시켜 왔다...",
-   "keywords": [],
-   "companies": [],
-   "is_top_story": true
-  },
-  {
-   "keyword": "",
-   "title": "(카더라) 오라클, 오픈AI '할라페뇨' 칩 구매 위해 최대 157억 달러 차입",
-   "source": "디인포메이션",
-   "url": "https://www.saveticker.com/news/news_OGzwbisrFhUT",
-   "date": "2026-12-30",
-   "time": "15:38",
-   "published_at": "2026-12-30T15:38:44+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE PICK",
-   "labels": [
-    "정보"
-   ],
-   "view_count": 15705,
-   "summary": "디인포메이션은 소식통을 인용해, 오라클이 오픈AI의 자체 설계 데이터센터용 AI 칩 '할라페뇨'를 구매하기 위해 브로드컴과 최대 157억 달러 ...",
-   "keywords": [],
-   "companies": [
-    "AVGO",
-    "NVDA"
-   ],
-   "is_top_story": true
-  },
-  {
-   "keyword": "트럼프",
-   "title": "트럼프 “쿠바와 대화 매우 잘 진행 중…모든 선택지 열어두고 있어”",
-   "source": "SAVE PICK",
-   "url": "https://www.saveticker.com/news/news_S89fHgGHNmur",
-   "date": "2026-12-30",
-   "time": "09:39",
-   "published_at": "2026-12-30T09:39:38+09:00",
-   "origin": "SAVE",
-   "badge": "SAVE PICK",
-   "labels": [
-    "정보"
-   ],
-   "view_count": 11085,
-   "summary": "트럼프 대통령은 '미주 방패(Shield of the Americas)' 회의에서 루비오 국무장관이 미국의 요구 조건을 전달하기 위해 쿠바 측과...",
-   "keywords": [
-    "트럼프"
-   ],
    "companies": [],
    "is_top_story": true
   }
